@@ -1,0 +1,230 @@
+{
+  "APPLE_01": {
+    "search_queries": [
+      "What are Apple's key environmental progress highlights?",
+      "Conceptual query – “Apple’s overall environmental sustainability achievements and milestones”",
+      "Evidence‑focused query – “Apple carbon‑neutral targets reached, renewable‑energy percentages, waste‑reduction metrics, and recycled‑material usage figures”",
+      "Terminology‑focused query – “Apple green initiatives, climate‑impact reduction programs, circular‑economy efforts, e‑waste recycling rates”"
+    ],
+    "phrase_queries": [
+      "“carbon‑neutral operations”",
+      "“100 % renewable energy”",
+      "“recycled material usage”",
+      "“closed‑loop supply chain”",
+      "“environmental progress report”"
+    ]
+  },
+  "APPLE_02": {
+    "search_queries": [
+      "How much has Apple reduced its greenhouse gas emissions compared with 2015?",
+      "Conceptual query: Apple’s overall progress in lowering its carbon emissions since the 2015 baseline.",
+      "Evidence‑focused query: Quantitative change (percentage or absolute reduction) in Apple’s Scope 1, 2 and 3 greenhouse‑gas emissions from 2015 to the most recent reporting year.",
+      "Terminology‑focused query: Apple carbon‑footprint reduction, emissions intensity, GHG mitigation metrics, renewable‑energy procurement, climate‑action reporting."
+    ],
+    "phrase_queries": [
+      "“reduced greenhouse gas emissions since 2015”",
+      "“Apple’s carbon footprint compared with 2015 baseline”",
+      "“Scope 1, 2 and 3 emissions data”",
+      "“percentage decline in Apple’s emissions”",
+      "“Apple climate report emissions reduction”"
+    ]
+  },
+  "APPLE_03": {
+    "search_queries": [
+      "What is Apple's 2030 carbon neutrality commitment?",
+      "Conceptual query: Apple’s overall strategy and roadmap for reaching carbon neutrality by 2030.",
+      "Evidence‑focused query: Specific 2030 carbon‑neutrality targets, milestones, and measurable results announced by Apple.",
+      "Terminology‑focused query: Apple net‑zero 2030 plan, greenhouse‑gas (GHG) emissions reductions, Scope 1/2/3 commitments, science‑based targets."
+    ],
+    "phrase_queries": [
+      "“carbon neutral by 2030”",
+      "“Apple climate roadmap”",
+      "“100 % renewable energy for operations”",
+      "“Scope 3 emissions reduction”",
+      "“science‑based target”"
+    ]
+  },
+  "APPLE_04": {
+    "search_queries": [
+      "What progress has Apple made in using recycled materials?",
+      "Apple’s overall strategy and recent advancements in integrating recycled materials across its product portfolio.",
+      "Quantitative data on the proportion of recycled content (e.g., aluminum, plastics, rare‑earth elements) used in Apple devices and accessories since 2020.",
+      "Terminology such as “circular economy,” “reclaimed materials,” “recycled aluminum,” “Apple Supplier Clean Materials Program,” and “Daisy recycling robot.”"
+    ],
+    "phrase_queries": [
+      "“recycled aluminum enclosure”",
+      "“100 % recycled rare‑earth magnets”",
+      "“Apple Daisy recycling robot”",
+      "“circular material usage goal 2025”",
+      "“environmental progress report 2023”"
+    ]
+  },
+  "APPLE_05": {
+    "search_queries": [
+      "How does Apple address emissions across its supply chain?",
+      "Conceptual query: Apple’s overall strategy for reducing greenhouse‑gas emissions throughout its global supply chain.",
+      "Evidence‑focused query: Quantitative data on Apple’s supplier‑level carbon‑intensity, renewable‑energy procurement percentages, and emissions‑reduction milestones.",
+      "Terminology‑focused query: Apple “Scope 3” emissions, Supplier Clean Energy Program, carbon‑neutral manufacturing initiatives, and greenhouse‑gas inventory methodology."
+    ],
+    "phrase_queries": [
+      "“Apple Supplier Clean Energy Program”",
+      "“carbon‑neutral supply chain”",
+      "“Scope 3 emissions reduction target”",
+      "“renewable energy procurement for suppliers”",
+      "“GHG emissions metrics for Apple’s manufacturing partners”"
+    ]
+  },
+  "TESLA_01": {
+    "search_queries": [
+      "How much CO2e emissions did Tesla customers avoid in 2023?",
+      "Total CO2e emissions avoided by Tesla vehicle owners in 2023",
+      "Tesla customer CO2e emissions reduction metric",
+      "Tesla fleet 2023 avoided greenhouse gas emissions (CO2e)"
+    ],
+    "phrase_queries": [
+      "“CO2e emissions avoided in 2023”",
+      "“Tesla customers avoided emissions”",
+      "“2023 emissions reduction by Tesla owners”",
+      "“avoided greenhouse gas emissions”",
+      "“Tesla vehicle emissions savings 2023”"
+    ]
+  },
+  "TESLA_02": {
+    "search_queries": [
+      "How does Tesla contribute to reducing greenhouse gas emissions?",
+      "How Tesla’s products, manufacturing processes, and energy initiatives contribute to the mitigation of greenhouse gas emissions.",
+      "Quantitative data on Tesla’s carbon‑intensity reductions, such as lifecycle emissions of its vehicles, renewable energy usage, and reported CO₂ savings.",
+      "Terminology related to electric‑vehicle carbon footprints, battery‑production emissions, renewable energy integration, and zero‑emission transportation."
+    ],
+    "phrase_queries": [
+      "“electric vehicle fleet emissions”",
+      "“lifecycle carbon emissions”",
+      "“renewable energy sourcing”",
+      "“battery recycling program”",
+      "“zero‑emission vehicle target”"
+    ]
+  },
+  "TESLA_03": {
+    "search_queries": [
+      "What is Tesla's approach to sustainable manufacturing?",
+      "Conceptual query: Tesla's sustainable manufacturing strategy and guiding principles",
+      "Evidence‑focused query: Tesla metrics on renewable energy usage, waste reduction, and carbon‑emission reductions in its factories",
+      "Terminology‑focused query: Tesla circular‑economy practices, closed‑loop recycling, and green production processes"
+    ],
+    "phrase_queries": [
+      "“zero‑emission vehicle production”",
+      "“Gigafactory renewable energy integration”",
+      "“material recycling and reuse program”",
+      "“carbon‑neutral manufacturing goal”",
+      "“energy‑efficient assembly line design”"
+    ]
+  },
+  "TESLA_04": {
+    "search_queries": [
+      "How does Tesla's energy storage business support the transition to sustainable energy?",
+      "How do Tesla’s energy‑storage solutions enable a broader transition to sustainable energy systems?",
+      "What deployment figures, capacity growth statistics, and measurable impacts does Tesla report for its Powerwall, Powerpack, and Megapack products?",
+      "Tesla Powerwall / Powerpack / Megapack terminology, grid‑scale battery storage, virtual power plant concepts, and related alternative terms."
+    ],
+    "phrase_queries": [
+      "“grid‑scale battery installations”",
+      "“renewable energy curtailment reduction”",
+      "“Tesla Megapack capacity expansion”",
+      "“behind‑the‑meter storage adoption”",
+      "“virtual power plant aggregation”"
+    ]
+  },
+  "TESLA_05": {
+    "search_queries": [
+      "What environmental benefits does Tesla associate with its electric vehicles?",
+      "Conceptual query: environmental advantages of Tesla electric vehicles",
+      "Evidence‑focused query: Tesla reported reductions in CO₂ emissions per vehicle compared with internal‑combustion models",
+      "Terminology‑focused query: Tesla sustainability metrics, zero‑tailpipe emissions, lifecycle greenhouse‑gas impact"
+    ],
+    "phrase_queries": [
+      "“zero tailpipe emissions”",
+      "“reduced carbon footprint”",
+      "“energy efficiency improvements”",
+      "“renewable energy integration”",
+      "“lifecycle emissions analysis”"
+    ]
+  },
+  "MICROSOFT_01": {
+    "search_queries": [
+      "What were Microsoft's major business highlights in fiscal year 2024?",
+      "Conceptual query: Microsoft fiscal year 2024 business highlights and overall performance overview",
+      "Evidence‑focused query: Microsoft FY 2024 revenue, operating income, and segment results (Azure, Office, LinkedIn, Gaming) figures",
+      "Terminology‑focused query: Microsoft FY 2024 financial summary, cloud services growth, enterprise software earnings, digital advertising revenue"
+    ],
+    "phrase_queries": [
+      "“Fiscal year 2024 revenue”",
+      "“Azure cloud services revenue growth”",
+      "“Gaming segment performance FY 2024”",
+      "“LinkedIn revenue FY 2024”",
+      "“Operating income increased year‑over‑year”"
+    ]
+  },
+  "MICROSOFT_02": {
+    "search_queries": [
+      "What role did AI play in Microsoft's business strategy?",
+      "How Microsoft incorporated artificial intelligence into its overarching business strategy.",
+      "Specific AI initiatives, investments, and measurable outcomes (e.g., revenue, market share) reported by Microsoft.",
+      "Terminology such as “AI‑driven product roadmap,” “machine‑learning services,” “cognitive computing strategy,” and related synonyms used by Microsoft."
+    ],
+    "phrase_queries": [
+      "“AI‑powered cloud services”",
+      "“Microsoft AI research investments”",
+      "“integration of AI into Office suite”",
+      "“strategic AI partnerships”",
+      "“AI revenue contribution”"
+    ]
+  },
+  "MICROSOFT_03": {
+    "search_queries": [
+      "What are Microsoft's main operating segments?",
+      "Conceptual query: Microsoft corporate structure and primary operating segments",
+      "Evidence‑focused query: Microsoft segment revenue and performance metrics by operating division",
+      "Terminology‑focused query: Microsoft “Productivity and Business Processes”, “Intelligent Cloud”, “More Personal Computing” segment definitions"
+    ],
+    "phrase_queries": [
+      "“operating segments”",
+      "“Productivity and Business Processes”",
+      "“Intelligent Cloud”",
+      "“More Personal Computing”",
+      "“segment revenue breakdown”"
+    ]
+  },
+  "MICROSOFT_04": {
+    "search_queries": [
+      "How did Microsoft's cloud business contribute to its performance?",
+      "Conceptual query: Impact of Microsoft’s cloud services on the company’s overall financial performance.",
+      "Evidence‑focused query: Microsoft Azure revenue growth and its proportion of total earnings in recent fiscal periods.",
+      "Terminology‑focused query: Contribution of the cloud computing segment (Azure, Microsoft Cloud, cloud operating income) to Microsoft’s results."
+    ],
+    "phrase_queries": [
+      "“Azure revenue increased”",
+      "“cloud segment accounted for”",
+      "“cloud services drove earnings”",
+      "“growth in cloud operating margin”",
+      "“cloud business contributed to total revenue”"
+    ]
+  },
+  "MICROSOFT_05": {
+    "search_queries": [
+      "What were Microsoft's major financial performance highlights?",
+      "Conceptual query describing the information requested:",
+      "“Microsoft’s overall financial performance summary for the most recent fiscal year”",
+      "Evidence‑focused query targeting relevant facts, metrics, achievements, results, or outcomes:",
+      "“Microsoft revenue, net income, and earnings‑per‑share figures for FY2023 (or latest fiscal year)”",
+      "Terminology‑focused query using important subject concepts and alternative terminology:",
+      "“Microsoft fiscal results, operating margin, cloud segment growth, GAAP earnings, and free cash flow”"
+    ],
+    "phrase_queries": [
+      "“record revenue”",
+      "“net income of $X billion”",
+      "“earnings per share (EPS) of $X”",
+      "“cloud services revenue growth”",
+      "“operating margin improvement”"
+    ]
+  }
+}

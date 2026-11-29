@@ -1,0 +1,2287 @@
+{
+    "configuration": {
+        "question_count": 15,
+        "top_k": 20,
+        "candidate_limit": 20,
+        "rrf_constant": 60,
+        "phrase_queries": [],
+        "methods": [
+            "vector_only",
+            "keyword_only",
+            "hybrid_rrf"
+        ]
+    },
+    "aggregate_metrics": {
+        "vector_only": {
+            "recall@5": 0.5071428571428571,
+            "precision@5": 0.45333333333333337,
+            "ndcg@5": 0.5042268331145219,
+            "recall@10": 0.7233333333333333,
+            "precision@10": 0.3466666666666667,
+            "ndcg@10": 0.5840450937329428,
+            "recall@20": 0.8614285714285714,
+            "precision@20": 0.21666666666666667,
+            "ndcg@20": 0.6500044896681566,
+            "mrr": 0.6411111111111112
+        },
+        "keyword_or": {
+            "recall@5": 0.3003968253968254,
+            "precision@5": 0.28,
+            "ndcg@5": 0.3761170899606056,
+            "recall@10": 0.5188888888888888,
+            "precision@10": 0.25333333333333335,
+            "ndcg@10": 0.46514608065646545,
+            "recall@20": 0.7098412698412698,
+            "precision@20": 0.18333333333333332,
+            "ndcg@20": 0.5512324051425672,
+            "mrr": 0.674074074074074
+        },
+        "keyword_and": {
+            "recall@5": 0.08968253968253967,
+            "precision@5": 0.09333333333333332,
+            "ndcg@5": 0.11989843140896839,
+            "recall@10": 0.08968253968253967,
+            "precision@10": 0.04666666666666666,
+            "ndcg@10": 0.10832895087162982,
+            "recall@20": 0.08968253968253967,
+            "precision@20": 0.02333333333333333,
+            "ndcg@20": 0.10832895087162982,
+            "mrr": 0.2
+        },
+        "keyword_natural": {
+            "recall@5": 0.08968253968253967,
+            "precision@5": 0.09333333333333332,
+            "ndcg@5": 0.11989843140896839,
+            "recall@10": 0.08968253968253967,
+            "precision@10": 0.04666666666666666,
+            "ndcg@10": 0.10832895087162982,
+            "recall@20": 0.08968253968253967,
+            "precision@20": 0.02333333333333333,
+            "ndcg@20": 0.10832895087162982,
+            "mrr": 0.2
+        },
+        "hybrid_rrf": {
+            "recall@5": 0.5195238095238095,
+            "precision@5": 0.5066666666666666,
+            "ndcg@5": 0.5570191019746205,
+            "recall@10": 0.87,
+            "precision@10": 0.44,
+            "ndcg@10": 0.7003050442944166,
+            "recall@20": 0.9255555555555556,
+            "precision@20": 0.23666666666666666,
+            "ndcg@20": 0.7252335627157767,
+            "mrr": 0.6694444444444444
+        }
+    },
+    "question_results": [
+        {
+            "question_id": "APPLE_01",
+            "document": "Apple",
+            "question": "What are Apple's key environmental progress highlights?",
+            "relevant_count": 6,
+            "methods": {
+                "vector_only": {
+                    "retrieved_chunk_ids": [
+                        4215,
+                        3823,
+                        3824,
+                        3931,
+                        4174,
+                        3835,
+                        4206,
+                        4172,
+                        4119,
+                        4102,
+                        3822,
+                        3959,
+                        4098,
+                        4171,
+                        4188,
+                        3912,
+                        4165,
+                        3925,
+                        4235,
+                        3962
+                    ],
+                    "metrics": {
+                        "recall@5": 0.3333333333333333,
+                        "precision@5": 0.4,
+                        "ndcg@5": 0.38356636737133565,
+                        "recall@10": 0.3333333333333333,
+                        "precision@10": 0.2,
+                        "ndcg@10": 0.34222207292834145,
+                        "recall@20": 0.3333333333333333,
+                        "precision@20": 0.1,
+                        "ndcg@20": 0.34222207292834145,
+                        "mrr": 0.5
+                    }
+                },
+                "keyword_or": {
+                    "retrieved_chunk_ids": [
+                        3867,
+                        3853,
+                        3900,
+                        4082,
+                        4079,
+                        4092,
+                        3988,
+                        3919,
+                        4112,
+                        4215,
+                        4091,
+                        3874,
+                        4118,
+                        3869,
+                        4149,
+                        3821,
+                        3851,
+                        4017,
+                        3822,
+                        3938
+                    ],
+                    "metrics": {
+                        "recall@5": 0.3333333333333333,
+                        "precision@5": 0.4,
+                        "ndcg@5": 0.5087403079104241,
+                        "recall@10": 0.3333333333333333,
+                        "precision@10": 0.2,
+                        "ndcg@10": 0.45390362024822023,
+                        "recall@20": 0.3333333333333333,
+                        "precision@20": 0.1,
+                        "ndcg@20": 0.45390362024822023,
+                        "mrr": 1.0
+                    }
+                },
+                "keyword_and": {
+                    "retrieved_chunk_ids": [],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.0,
+                        "precision@10": 0.0,
+                        "ndcg@10": 0.0,
+                        "recall@20": 0.0,
+                        "precision@20": 0.0,
+                        "ndcg@20": 0.0,
+                        "mrr": 0.0
+                    }
+                },
+                "keyword_natural": {
+                    "retrieved_chunk_ids": [],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.0,
+                        "precision@10": 0.0,
+                        "ndcg@10": 0.0,
+                        "recall@20": 0.0,
+                        "precision@20": 0.0,
+                        "ndcg@20": 0.0,
+                        "mrr": 0.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_chunk_ids": [
+                        4215,
+                        3822,
+                        3867,
+                        3823,
+                        3853,
+                        3824,
+                        3900,
+                        3931,
+                        4082,
+                        4174,
+                        4079,
+                        3835,
+                        4092,
+                        4206,
+                        3988,
+                        4172,
+                        3919,
+                        4119,
+                        4112,
+                        4102
+                    ],
+                    "metrics": {
+                        "recall@5": 0.3333333333333333,
+                        "precision@5": 0.4,
+                        "ndcg@5": 0.3156484524795145,
+                        "recall@10": 0.6666666666666666,
+                        "precision@10": 0.4,
+                        "ndcg@10": 0.49028159835055946,
+                        "recall@20": 0.6666666666666666,
+                        "precision@20": 0.2,
+                        "ndcg@20": 0.49028159835055946,
+                        "mrr": 0.3333333333333333
+                    }
+                }
+            }
+        },
+        {
+            "question_id": "APPLE_02",
+            "document": "Apple",
+            "question": "How much has Apple reduced its greenhouse gas emissions compared with 2015?",
+            "relevant_count": 2,
+            "methods": {
+                "vector_only": {
+                    "retrieved_chunk_ids": [
+                        4119,
+                        3855,
+                        4165,
+                        3949,
+                        3823,
+                        3835,
+                        3939,
+                        4224,
+                        3827,
+                        4102,
+                        4189,
+                        4162,
+                        4215,
+                        4226,
+                        3822,
+                        4158,
+                        4099,
+                        4228,
+                        4196,
+                        4172
+                    ],
+                    "metrics": {
+                        "recall@5": 1.0,
+                        "precision@5": 0.4,
+                        "ndcg@5": 0.6240505200038379,
+                        "recall@10": 1.0,
+                        "precision@10": 0.2,
+                        "ndcg@10": 0.6240505200038379,
+                        "recall@20": 1.0,
+                        "precision@20": 0.1,
+                        "ndcg@20": 0.6240505200038379,
+                        "mrr": 0.5
+                    }
+                },
+                "keyword_or": {
+                    "retrieved_chunk_ids": [
+                        3828,
+                        3949,
+                        3835,
+                        3865,
+                        4229,
+                        3940,
+                        3938,
+                        3849,
+                        3823,
+                        4175,
+                        4165,
+                        3970,
+                        3825,
+                        4172,
+                        3930,
+                        3861,
+                        3863,
+                        3907,
+                        3858,
+                        4162
+                    ],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.5,
+                        "precision@10": 0.1,
+                        "ndcg@10": 0.18457569677956817,
+                        "recall@20": 0.5,
+                        "precision@20": 0.05,
+                        "ndcg@20": 0.18457569677956817,
+                        "mrr": 0.1111111111111111
+                    }
+                },
+                "keyword_and": {
+                    "retrieved_chunk_ids": [],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.0,
+                        "precision@10": 0.0,
+                        "ndcg@10": 0.0,
+                        "recall@20": 0.0,
+                        "precision@20": 0.0,
+                        "ndcg@20": 0.0,
+                        "mrr": 0.0
+                    }
+                },
+                "keyword_natural": {
+                    "retrieved_chunk_ids": [],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.0,
+                        "precision@10": 0.0,
+                        "ndcg@10": 0.0,
+                        "recall@20": 0.0,
+                        "precision@20": 0.0,
+                        "ndcg@20": 0.0,
+                        "mrr": 0.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_chunk_ids": [
+                        3949,
+                        3835,
+                        4165,
+                        3823,
+                        4162,
+                        4172,
+                        4119,
+                        3828,
+                        3855,
+                        3865,
+                        4229,
+                        3940,
+                        3939,
+                        3938,
+                        4224,
+                        3849,
+                        3827,
+                        4102,
+                        4175,
+                        4189
+                    ],
+                    "metrics": {
+                        "recall@5": 0.5,
+                        "precision@5": 0.2,
+                        "ndcg@5": 0.2640681225725909,
+                        "recall@10": 1.0,
+                        "precision@10": 0.2,
+                        "ndcg@10": 0.448643819352159,
+                        "recall@20": 1.0,
+                        "precision@20": 0.1,
+                        "ndcg@20": 0.448643819352159,
+                        "mrr": 0.25
+                    }
+                }
+            }
+        },
+        {
+            "question_id": "APPLE_03",
+            "document": "Apple",
+            "question": "What is Apple's 2030 carbon neutrality commitment?",
+            "relevant_count": 4,
+            "methods": {
+                "vector_only": {
+                    "retrieved_chunk_ids": [
+                        3835,
+                        3823,
+                        3847,
+                        4102,
+                        4119,
+                        3830,
+                        4098,
+                        3839,
+                        3925,
+                        3949,
+                        4101,
+                        3850,
+                        4228,
+                        4100,
+                        3955,
+                        3836,
+                        4099,
+                        3953,
+                        3824,
+                        4103
+                    ],
+                    "metrics": {
+                        "recall@5": 0.5,
+                        "precision@5": 0.4,
+                        "ndcg@5": 0.5855700749881525,
+                        "recall@10": 0.75,
+                        "precision@10": 0.3,
+                        "ndcg@10": 0.7246262544989281,
+                        "recall@20": 1.0,
+                        "precision@20": 0.2,
+                        "ndcg@20": 0.8301218387340384,
+                        "mrr": 1.0
+                    }
+                },
+                "keyword_or": {
+                    "retrieved_chunk_ids": [
+                        3847,
+                        3846,
+                        3852,
+                        3837,
+                        3839,
+                        3835,
+                        3830,
+                        3960,
+                        3863,
+                        4225,
+                        3887,
+                        4231,
+                        3913,
+                        3823,
+                        4114,
+                        3850,
+                        4099,
+                        3899,
+                        3849,
+                        3822
+                    ],
+                    "metrics": {
+                        "recall@5": 0.25,
+                        "precision@5": 0.2,
+                        "ndcg@5": 0.3903800499921017,
+                        "recall@10": 0.75,
+                        "precision@10": 0.3,
+                        "ndcg@10": 0.6595629128335778,
+                        "recall@20": 1.0,
+                        "precision@20": 0.2,
+                        "ndcg@20": 0.7550696036962857,
+                        "mrr": 1.0
+                    }
+                },
+                "keyword_and": {
+                    "retrieved_chunk_ids": [
+                        3835,
+                        3846,
+                        3847,
+                        3823,
+                        3830,
+                        3839,
+                        4114,
+                        3863
+                    ],
+                    "metrics": {
+                        "recall@5": 0.75,
+                        "precision@5": 0.6,
+                        "ndcg@5": 0.7365896932159578,
+                        "recall@10": 0.75,
+                        "precision@10": 0.3,
+                        "ndcg@10": 0.7365896932159578,
+                        "recall@20": 0.75,
+                        "precision@20": 0.15,
+                        "ndcg@20": 0.7365896932159578,
+                        "mrr": 1.0
+                    }
+                },
+                "keyword_natural": {
+                    "retrieved_chunk_ids": [
+                        3835,
+                        3846,
+                        3847,
+                        3823,
+                        3830,
+                        3839,
+                        4114,
+                        3863
+                    ],
+                    "metrics": {
+                        "recall@5": 0.75,
+                        "precision@5": 0.6,
+                        "ndcg@5": 0.7365896932159578,
+                        "recall@10": 0.75,
+                        "precision@10": 0.3,
+                        "ndcg@10": 0.7365896932159578,
+                        "recall@20": 0.75,
+                        "precision@20": 0.15,
+                        "ndcg@20": 0.7365896932159578,
+                        "mrr": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_chunk_ids": [
+                        3847,
+                        3835,
+                        3839,
+                        3830,
+                        3823,
+                        3850,
+                        4099,
+                        3846,
+                        3852,
+                        4102,
+                        3837,
+                        4119,
+                        4098,
+                        3960,
+                        3925,
+                        3863,
+                        3949,
+                        4225,
+                        4101,
+                        3887
+                    ],
+                    "metrics": {
+                        "recall@5": 0.75,
+                        "precision@5": 0.6,
+                        "ndcg@5": 0.8048099750039491,
+                        "recall@10": 1.0,
+                        "precision@10": 0.4,
+                        "ndcg@10": 0.9438661545147247,
+                        "recall@20": 1.0,
+                        "precision@20": 0.2,
+                        "ndcg@20": 0.9438661545147247,
+                        "mrr": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "question_id": "APPLE_04",
+            "document": "Apple",
+            "question": "What progress has Apple made in using recycled materials?",
+            "relevant_count": 6,
+            "methods": {
+                "vector_only": {
+                    "retrieved_chunk_ids": [
+                        3825,
+                        4226,
+                        3831,
+                        3866,
+                        3881,
+                        4216,
+                        3876,
+                        3829,
+                        3879,
+                        3867,
+                        3964,
+                        3827,
+                        4049,
+                        3835,
+                        3883,
+                        3990,
+                        3991,
+                        3864,
+                        3869,
+                        3984
+                    ],
+                    "metrics": {
+                        "recall@5": 0.3333333333333333,
+                        "precision@5": 0.4,
+                        "ndcg@5": 0.4703652827859579,
+                        "recall@10": 0.6666666666666666,
+                        "precision@10": 0.4,
+                        "ndcg@10": 0.6080041919044564,
+                        "recall@20": 1.0,
+                        "precision@20": 0.3,
+                        "ndcg@20": 0.7597945153868144,
+                        "mrr": 1.0
+                    }
+                },
+                "keyword_or": {
+                    "retrieved_chunk_ids": [
+                        3825,
+                        3849,
+                        3878,
+                        3875,
+                        3876,
+                        4049,
+                        3874,
+                        3867,
+                        3827,
+                        3861,
+                        3829,
+                        3881,
+                        4216,
+                        3869,
+                        4201,
+                        4030,
+                        3846,
+                        4227,
+                        3986,
+                        3886
+                    ],
+                    "metrics": {
+                        "recall@5": 0.3333333333333333,
+                        "precision@5": 0.4,
+                        "ndcg@5": 0.4703652827859579,
+                        "recall@10": 0.6666666666666666,
+                        "precision@10": 0.4,
+                        "ndcg@10": 0.6062178429497025,
+                        "recall@20": 1.0,
+                        "precision@20": 0.3,
+                        "ndcg@20": 0.7654460767607139,
+                        "mrr": 1.0
+                    }
+                },
+                "keyword_and": {
+                    "retrieved_chunk_ids": [
+                        3825,
+                        3849
+                    ],
+                    "metrics": {
+                        "recall@5": 0.16666666666666666,
+                        "precision@5": 0.2,
+                        "ndcg@5": 0.3391602052736161,
+                        "recall@10": 0.16666666666666666,
+                        "precision@10": 0.1,
+                        "ndcg@10": 0.3026024134988135,
+                        "recall@20": 0.16666666666666666,
+                        "precision@20": 0.05,
+                        "ndcg@20": 0.3026024134988135,
+                        "mrr": 1.0
+                    }
+                },
+                "keyword_natural": {
+                    "retrieved_chunk_ids": [
+                        3825,
+                        3849
+                    ],
+                    "metrics": {
+                        "recall@5": 0.16666666666666666,
+                        "precision@5": 0.2,
+                        "ndcg@5": 0.3391602052736161,
+                        "recall@10": 0.16666666666666666,
+                        "precision@10": 0.1,
+                        "ndcg@10": 0.3026024134988135,
+                        "recall@20": 0.16666666666666666,
+                        "precision@20": 0.05,
+                        "ndcg@20": 0.3026024134988135,
+                        "mrr": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_chunk_ids": [
+                        3825,
+                        3876,
+                        3881,
+                        3867,
+                        4216,
+                        4049,
+                        3829,
+                        3827,
+                        3869,
+                        4226,
+                        3849,
+                        3831,
+                        3878,
+                        3866,
+                        3875,
+                        3874,
+                        3879,
+                        3861,
+                        3964,
+                        3835
+                    ],
+                    "metrics": {
+                        "recall@5": 0.6666666666666666,
+                        "precision@5": 0.8,
+                        "ndcg@5": 0.8687949224876582,
+                        "recall@10": 1.0,
+                        "precision@10": 0.6,
+                        "ndcg@10": 0.961701088650451,
+                        "recall@20": 1.0,
+                        "precision@20": 0.3,
+                        "ndcg@20": 0.961701088650451,
+                        "mrr": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "question_id": "APPLE_05",
+            "document": "Apple",
+            "question": "How does Apple address emissions across its supply chain?",
+            "relevant_count": 7,
+            "methods": {
+                "vector_only": {
+                    "retrieved_chunk_ids": [
+                        3947,
+                        3839,
+                        4119,
+                        4189,
+                        3835,
+                        3840,
+                        3916,
+                        4165,
+                        4224,
+                        4227,
+                        3907,
+                        3823,
+                        4223,
+                        4102,
+                        4226,
+                        4172,
+                        3834,
+                        4166,
+                        3939,
+                        4174
+                    ],
+                    "metrics": {
+                        "recall@5": 0.2857142857142857,
+                        "precision@5": 0.4,
+                        "ndcg@5": 0.5531464700081437,
+                        "recall@10": 0.42857142857142855,
+                        "precision@10": 0.3,
+                        "ndcg@10": 0.5462169152524982,
+                        "recall@20": 0.7142857142857143,
+                        "precision@20": 0.25,
+                        "ndcg@20": 0.6971738021478985,
+                        "mrr": 1.0
+                    }
+                },
+                "keyword_or": {
+                    "retrieved_chunk_ids": [
+                        3947,
+                        3849,
+                        3843,
+                        3900,
+                        3922,
+                        3823,
+                        3949,
+                        3839,
+                        3937,
+                        3899,
+                        3840,
+                        4034,
+                        3907,
+                        3953,
+                        3957,
+                        3913,
+                        4093,
+                        3858,
+                        3844,
+                        3938
+                    ],
+                    "metrics": {
+                        "recall@5": 0.42857142857142855,
+                        "precision@5": 0.6,
+                        "ndcg@5": 0.7227265726449519,
+                        "recall@10": 0.7142857142857143,
+                        "precision@10": 0.5,
+                        "ndcg@10": 0.7703689102037633,
+                        "recall@20": 1.0,
+                        "precision@20": 0.35,
+                        "ndcg@20": 0.9192398652293237,
+                        "mrr": 1.0
+                    }
+                },
+                "keyword_and": {
+                    "retrieved_chunk_ids": [
+                        3849,
+                        3947,
+                        3843,
+                        3922,
+                        3900
+                    ],
+                    "metrics": {
+                        "recall@5": 0.42857142857142855,
+                        "precision@5": 0.6,
+                        "ndcg@5": 0.7227265726449519,
+                        "recall@10": 0.42857142857142855,
+                        "precision@10": 0.3,
+                        "ndcg@10": 0.5857421563596759,
+                        "recall@20": 0.42857142857142855,
+                        "precision@20": 0.15,
+                        "ndcg@20": 0.5857421563596759,
+                        "mrr": 1.0
+                    }
+                },
+                "keyword_natural": {
+                    "retrieved_chunk_ids": [
+                        3849,
+                        3947,
+                        3843,
+                        3922,
+                        3900
+                    ],
+                    "metrics": {
+                        "recall@5": 0.42857142857142855,
+                        "precision@5": 0.6,
+                        "ndcg@5": 0.7227265726449519,
+                        "recall@10": 0.42857142857142855,
+                        "precision@10": 0.3,
+                        "ndcg@10": 0.5857421563596759,
+                        "recall@20": 0.42857142857142855,
+                        "precision@20": 0.15,
+                        "ndcg@20": 0.5857421563596759,
+                        "mrr": 1.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_chunk_ids": [
+                        3947,
+                        3839,
+                        3840,
+                        3823,
+                        3907,
+                        3849,
+                        4119,
+                        3843,
+                        4189,
+                        3900,
+                        3835,
+                        3922,
+                        3916,
+                        3949,
+                        4165,
+                        4224,
+                        3937,
+                        4227,
+                        3899,
+                        4034
+                    ],
+                    "metrics": {
+                        "recall@5": 0.7142857142857143,
+                        "precision@5": 1.0,
+                        "ndcg@5": 1.0,
+                        "recall@10": 1.0,
+                        "precision@10": 0.7,
+                        "ndcg@10": 0.9950883841893561,
+                        "recall@20": 1.0,
+                        "precision@20": 0.35,
+                        "ndcg@20": 0.9950883841893561,
+                        "mrr": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "question_id": "TESLA_01",
+            "document": "Tesla",
+            "question": "How much CO2e emissions did Tesla customers avoid in 2023?",
+            "relevant_count": 1,
+            "methods": {
+                "vector_only": {
+                    "retrieved_chunk_ids": [
+                        4303,
+                        4308,
+                        4309,
+                        4314,
+                        4299,
+                        4310,
+                        4322,
+                        4312,
+                        4296,
+                        4300,
+                        4313,
+                        4333,
+                        4297,
+                        4311,
+                        4316,
+                        4317,
+                        4328,
+                        4306,
+                        4319,
+                        4298
+                    ],
+                    "metrics": {
+                        "recall@5": 1.0,
+                        "precision@5": 0.2,
+                        "ndcg@5": 0.38685280723454163,
+                        "recall@10": 1.0,
+                        "precision@10": 0.1,
+                        "ndcg@10": 0.38685280723454163,
+                        "recall@20": 1.0,
+                        "precision@20": 0.05,
+                        "ndcg@20": 0.38685280723454163,
+                        "mrr": 0.2
+                    }
+                },
+                "keyword_or": {
+                    "retrieved_chunk_ids": [
+                        4303,
+                        4299,
+                        4310,
+                        4314,
+                        4296,
+                        4319,
+                        4308,
+                        4305,
+                        4313,
+                        4323,
+                        4302,
+                        4301,
+                        4309,
+                        4330,
+                        4322,
+                        4316,
+                        4307,
+                        4311
+                    ],
+                    "metrics": {
+                        "recall@5": 1.0,
+                        "precision@5": 0.2,
+                        "ndcg@5": 0.6309297535714575,
+                        "recall@10": 1.0,
+                        "precision@10": 0.1,
+                        "ndcg@10": 0.6309297535714575,
+                        "recall@20": 1.0,
+                        "precision@20": 0.05,
+                        "ndcg@20": 0.6309297535714575,
+                        "mrr": 0.5
+                    }
+                },
+                "keyword_and": {
+                    "retrieved_chunk_ids": [],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.0,
+                        "precision@10": 0.0,
+                        "ndcg@10": 0.0,
+                        "recall@20": 0.0,
+                        "precision@20": 0.0,
+                        "ndcg@20": 0.0,
+                        "mrr": 0.0
+                    }
+                },
+                "keyword_natural": {
+                    "retrieved_chunk_ids": [],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.0,
+                        "precision@10": 0.0,
+                        "ndcg@10": 0.0,
+                        "recall@20": 0.0,
+                        "precision@20": 0.0,
+                        "ndcg@20": 0.0,
+                        "mrr": 0.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_chunk_ids": [
+                        4303,
+                        4299,
+                        4314,
+                        4308,
+                        4310,
+                        4296,
+                        4309,
+                        4313,
+                        4322,
+                        4319,
+                        4316,
+                        4311,
+                        4312,
+                        4305,
+                        4300,
+                        4323,
+                        4302,
+                        4333,
+                        4301,
+                        4297
+                    ],
+                    "metrics": {
+                        "recall@5": 1.0,
+                        "precision@5": 0.2,
+                        "ndcg@5": 0.6309297535714575,
+                        "recall@10": 1.0,
+                        "precision@10": 0.1,
+                        "ndcg@10": 0.6309297535714575,
+                        "recall@20": 1.0,
+                        "precision@20": 0.05,
+                        "ndcg@20": 0.6309297535714575,
+                        "mrr": 0.5
+                    }
+                }
+            }
+        },
+        {
+            "question_id": "TESLA_02",
+            "document": "Tesla",
+            "question": "How does Tesla contribute to reducing greenhouse gas emissions?",
+            "relevant_count": 6,
+            "methods": {
+                "vector_only": {
+                    "retrieved_chunk_ids": [
+                        4309,
+                        4303,
+                        4308,
+                        4310,
+                        4333,
+                        4296,
+                        4300,
+                        4322,
+                        4297,
+                        4314,
+                        4301,
+                        4302,
+                        4323,
+                        4307,
+                        4319,
+                        4313,
+                        4295,
+                        4306,
+                        4312,
+                        4305
+                    ],
+                    "metrics": {
+                        "recall@5": 0.3333333333333333,
+                        "precision@5": 0.4,
+                        "ndcg@5": 0.38356636737133565,
+                        "recall@10": 0.5,
+                        "precision@10": 0.3,
+                        "ndcg@10": 0.4500112274528524,
+                        "recall@20": 0.8333333333333334,
+                        "precision@20": 0.25,
+                        "ndcg@20": 0.611873552097192,
+                        "mrr": 0.5
+                    }
+                },
+                "keyword_or": {
+                    "retrieved_chunk_ids": [
+                        4296,
+                        4309,
+                        4307,
+                        4319,
+                        4310,
+                        4330,
+                        4303,
+                        4305,
+                        4308,
+                        4314,
+                        4322,
+                        4327,
+                        4302,
+                        4301,
+                        4323,
+                        4313,
+                        4324,
+                        4315
+                    ],
+                    "metrics": {
+                        "recall@5": 0.3333333333333333,
+                        "precision@5": 0.4,
+                        "ndcg@5": 0.5087403079104241,
+                        "recall@10": 0.6666666666666666,
+                        "precision@10": 0.4,
+                        "ndcg@10": 0.6458634946379493,
+                        "recall@20": 0.8333333333333334,
+                        "precision@20": 0.25,
+                        "ndcg@20": 0.7233170106997888,
+                        "mrr": 1.0
+                    }
+                },
+                "keyword_and": {
+                    "retrieved_chunk_ids": [],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.0,
+                        "precision@10": 0.0,
+                        "ndcg@10": 0.0,
+                        "recall@20": 0.0,
+                        "precision@20": 0.0,
+                        "ndcg@20": 0.0,
+                        "mrr": 0.0
+                    }
+                },
+                "keyword_natural": {
+                    "retrieved_chunk_ids": [],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.0,
+                        "precision@10": 0.0,
+                        "ndcg@10": 0.0,
+                        "recall@20": 0.0,
+                        "precision@20": 0.0,
+                        "ndcg@20": 0.0,
+                        "mrr": 0.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_chunk_ids": [
+                        4309,
+                        4296,
+                        4303,
+                        4310,
+                        4308,
+                        4307,
+                        4319,
+                        4322,
+                        4314,
+                        4301,
+                        4302,
+                        4305,
+                        4323,
+                        4313,
+                        4333,
+                        4330,
+                        4300,
+                        4297,
+                        4327,
+                        4295
+                    ],
+                    "metrics": {
+                        "recall@5": 0.5,
+                        "precision@5": 0.6,
+                        "ndcg@5": 0.5147714448836774,
+                        "recall@10": 0.8333333333333334,
+                        "precision@10": 0.5,
+                        "ndcg@10": 0.6545455346922242,
+                        "recall@20": 0.8333333333333334,
+                        "precision@20": 0.25,
+                        "ndcg@20": 0.6545455346922242,
+                        "mrr": 0.5
+                    }
+                }
+            }
+        },
+        {
+            "question_id": "TESLA_03",
+            "document": "Tesla",
+            "question": "What is Tesla's approach to sustainable manufacturing?",
+            "relevant_count": 6,
+            "methods": {
+                "vector_only": {
+                    "retrieved_chunk_ids": [
+                        4313,
+                        4310,
+                        4307,
+                        4333,
+                        4303,
+                        4322,
+                        4308,
+                        4319,
+                        4300,
+                        4309,
+                        4323,
+                        4295,
+                        4301,
+                        4304,
+                        4297,
+                        4302,
+                        4314,
+                        4306,
+                        4329,
+                        4305
+                    ],
+                    "metrics": {
+                        "recall@5": 0.16666666666666666,
+                        "precision@5": 0.2,
+                        "ndcg@5": 0.16958010263680806,
+                        "recall@10": 0.6666666666666666,
+                        "precision@10": 0.4,
+                        "ndcg@10": 0.4307327952405442,
+                        "recall@20": 1.0,
+                        "precision@20": 0.3,
+                        "ndcg@20": 0.5876646945089795,
+                        "mrr": 0.3333333333333333
+                    }
+                },
+                "keyword_or": {
+                    "retrieved_chunk_ids": [
+                        4325,
+                        4304,
+                        4295,
+                        4305,
+                        4302,
+                        4301,
+                        4307,
+                        4310,
+                        4324,
+                        4300,
+                        4329
+                    ],
+                    "metrics": {
+                        "recall@5": 0.16666666666666666,
+                        "precision@5": 0.2,
+                        "ndcg@5": 0.21398626473452756,
+                        "recall@10": 0.6666666666666666,
+                        "precision@10": 0.4,
+                        "ndcg@10": 0.487049205971125,
+                        "recall@20": 0.6666666666666666,
+                        "precision@20": 0.2,
+                        "ndcg@20": 0.487049205971125,
+                        "mrr": 0.5
+                    }
+                },
+                "keyword_and": {
+                    "retrieved_chunk_ids": [],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.0,
+                        "precision@10": 0.0,
+                        "ndcg@10": 0.0,
+                        "recall@20": 0.0,
+                        "precision@20": 0.0,
+                        "ndcg@20": 0.0,
+                        "mrr": 0.0
+                    }
+                },
+                "keyword_natural": {
+                    "retrieved_chunk_ids": [],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.0,
+                        "precision@10": 0.0,
+                        "ndcg@10": 0.0,
+                        "recall@20": 0.0,
+                        "precision@20": 0.0,
+                        "ndcg@20": 0.0,
+                        "mrr": 0.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_chunk_ids": [
+                        4310,
+                        4307,
+                        4295,
+                        4304,
+                        4301,
+                        4300,
+                        4302,
+                        4305,
+                        4329,
+                        4313,
+                        4325,
+                        4333,
+                        4303,
+                        4322,
+                        4308,
+                        4319,
+                        4324,
+                        4309,
+                        4323,
+                        4297
+                    ],
+                    "metrics": {
+                        "recall@5": 0.5,
+                        "precision@5": 0.6,
+                        "ndcg@5": 0.4912596920895758,
+                        "recall@10": 0.6666666666666666,
+                        "precision@10": 0.4,
+                        "ndcg@10": 0.5460963797517798,
+                        "recall@20": 1.0,
+                        "precision@20": 0.3,
+                        "ndcg@20": 0.692982288470361,
+                        "mrr": 0.5
+                    }
+                }
+            }
+        },
+        {
+            "question_id": "TESLA_04",
+            "document": "Tesla",
+            "question": "How does Tesla's energy storage business support the transition to sustainable energy?",
+            "relevant_count": 4,
+            "methods": {
+                "vector_only": {
+                    "retrieved_chunk_ids": [
+                        4333,
+                        4310,
+                        4308,
+                        4323,
+                        4313,
+                        4300,
+                        4303,
+                        4307,
+                        4295,
+                        4297,
+                        4309,
+                        4304,
+                        4322,
+                        4312,
+                        4314,
+                        4301,
+                        4311,
+                        4296,
+                        4319,
+                        4306
+                    ],
+                    "metrics": {
+                        "recall@5": 0.5,
+                        "precision@5": 0.4,
+                        "ndcg@5": 0.36331756126716835,
+                        "recall@10": 1.0,
+                        "precision@10": 0.4,
+                        "ndcg@10": 0.5936788073725308,
+                        "recall@20": 1.0,
+                        "precision@20": 0.2,
+                        "ndcg@20": 0.5936788073725308,
+                        "mrr": 0.3333333333333333
+                    }
+                },
+                "keyword_or": {
+                    "retrieved_chunk_ids": [
+                        4295,
+                        4325,
+                        4310,
+                        4301,
+                        4302,
+                        4307,
+                        4304,
+                        4305,
+                        4297,
+                        4300,
+                        4330,
+                        4322,
+                        4323,
+                        4306,
+                        4333,
+                        4308,
+                        4313,
+                        4324
+                    ],
+                    "metrics": {
+                        "recall@5": 0.25,
+                        "precision@5": 0.2,
+                        "ndcg@5": 0.3903800499921017,
+                        "recall@10": 0.5,
+                        "precision@10": 0.2,
+                        "ndcg@10": 0.5078961547485289,
+                        "recall@20": 1.0,
+                        "precision@20": 0.2,
+                        "ndcg@20": 0.7059359842294586,
+                        "mrr": 1.0
+                    }
+                },
+                "keyword_and": {
+                    "retrieved_chunk_ids": [],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.0,
+                        "precision@10": 0.0,
+                        "ndcg@10": 0.0,
+                        "recall@20": 0.0,
+                        "precision@20": 0.0,
+                        "ndcg@20": 0.0,
+                        "mrr": 0.0
+                    }
+                },
+                "keyword_natural": {
+                    "retrieved_chunk_ids": [],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.0,
+                        "precision@10": 0.0,
+                        "ndcg@10": 0.0,
+                        "recall@20": 0.0,
+                        "precision@20": 0.0,
+                        "ndcg@20": 0.0,
+                        "mrr": 0.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_chunk_ids": [
+                        4310,
+                        4295,
+                        4307,
+                        4333,
+                        4300,
+                        4323,
+                        4308,
+                        4304,
+                        4301,
+                        4297,
+                        4313,
+                        4322,
+                        4306,
+                        4325,
+                        4302,
+                        4303,
+                        4305,
+                        4309,
+                        4330,
+                        4312
+                    ],
+                    "metrics": {
+                        "recall@5": 0.25,
+                        "precision@5": 0.2,
+                        "ndcg@5": 0.24630238874073,
+                        "recall@10": 1.0,
+                        "precision@10": 0.4,
+                        "ndcg@10": 0.6283303929311413,
+                        "recall@20": 1.0,
+                        "precision@20": 0.2,
+                        "ndcg@20": 0.6283303929311413,
+                        "mrr": 0.5
+                    }
+                }
+            }
+        },
+        {
+            "question_id": "TESLA_05",
+            "document": "Tesla",
+            "question": "What environmental benefits does Tesla associate with its electric vehicles?",
+            "relevant_count": 5,
+            "methods": {
+                "vector_only": {
+                    "retrieved_chunk_ids": [
+                        4310,
+                        4303,
+                        4333,
+                        4300,
+                        4314,
+                        4308,
+                        4322,
+                        4309,
+                        4297,
+                        4319,
+                        4313,
+                        4306,
+                        4323,
+                        4316,
+                        4311,
+                        4296,
+                        4307,
+                        4295,
+                        4317,
+                        4312
+                    ],
+                    "metrics": {
+                        "recall@5": 0.6,
+                        "precision@5": 0.6,
+                        "ndcg@5": 0.6992148198508501,
+                        "recall@10": 1.0,
+                        "precision@10": 0.5,
+                        "ndcg@10": 0.922123517673256,
+                        "recall@20": 1.0,
+                        "precision@20": 0.25,
+                        "ndcg@20": 0.922123517673256,
+                        "mrr": 1.0
+                    }
+                },
+                "keyword_or": {
+                    "retrieved_chunk_ids": [
+                        4308,
+                        4310,
+                        4303,
+                        4300,
+                        4309,
+                        4301,
+                        4319,
+                        4302,
+                        4330,
+                        4322,
+                        4314,
+                        4316,
+                        4333,
+                        4297,
+                        4313,
+                        4317,
+                        4323,
+                        4296
+                    ],
+                    "metrics": {
+                        "recall@5": 0.8,
+                        "precision@5": 0.8,
+                        "ndcg@5": 0.8687949224876582,
+                        "recall@10": 0.8,
+                        "precision@10": 0.4,
+                        "ndcg@10": 0.8687949224876582,
+                        "recall@20": 1.0,
+                        "precision@20": 0.25,
+                        "ndcg@20": 0.9556056987235845,
+                        "mrr": 1.0
+                    }
+                },
+                "keyword_and": {
+                    "retrieved_chunk_ids": [],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.0,
+                        "precision@10": 0.0,
+                        "ndcg@10": 0.0,
+                        "recall@20": 0.0,
+                        "precision@20": 0.0,
+                        "ndcg@20": 0.0,
+                        "mrr": 0.0
+                    }
+                },
+                "keyword_natural": {
+                    "retrieved_chunk_ids": [],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.0,
+                        "precision@10": 0.0,
+                        "ndcg@10": 0.0,
+                        "recall@20": 0.0,
+                        "precision@20": 0.0,
+                        "ndcg@20": 0.0,
+                        "mrr": 0.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_chunk_ids": [
+                        4310,
+                        4303,
+                        4308,
+                        4300,
+                        4309,
+                        4333,
+                        4314,
+                        4322,
+                        4319,
+                        4297,
+                        4313,
+                        4316,
+                        4323,
+                        4296,
+                        4317,
+                        4301,
+                        4302,
+                        4330,
+                        4306,
+                        4311
+                    ],
+                    "metrics": {
+                        "recall@5": 0.8,
+                        "precision@5": 0.8,
+                        "ndcg@5": 0.8687949224876582,
+                        "recall@10": 1.0,
+                        "precision@10": 0.5,
+                        "ndcg@10": 0.9668342083190152,
+                        "recall@20": 1.0,
+                        "precision@20": 0.25,
+                        "ndcg@20": 0.9668342083190152,
+                        "mrr": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "question_id": "MICROSOFT_01",
+            "document": "Microsoft",
+            "question": "What were Microsoft's major business highlights in fiscal year 2024?",
+            "relevant_count": 5,
+            "methods": {
+                "vector_only": {
+                    "retrieved_chunk_ids": [
+                        4455,
+                        4335,
+                        4457,
+                        4373,
+                        4403,
+                        4596,
+                        4681,
+                        4647,
+                        4591,
+                        4534,
+                        4451,
+                        4456,
+                        4464,
+                        4600,
+                        4615,
+                        4611,
+                        4657,
+                        4546,
+                        4639,
+                        4541
+                    ],
+                    "metrics": {
+                        "recall@5": 0.4,
+                        "precision@5": 0.4,
+                        "ndcg@5": 0.38356636737133565,
+                        "recall@10": 0.6,
+                        "precision@10": 0.3,
+                        "ndcg@10": 0.49055949973859936,
+                        "recall@20": 0.6,
+                        "precision@20": 0.15,
+                        "ndcg@20": 0.49055949973859936,
+                        "mrr": 0.5
+                    }
+                },
+                "keyword_or": {
+                    "retrieved_chunk_ids": [
+                        4474,
+                        4638,
+                        4464,
+                        4622,
+                        4599,
+                        4471,
+                        4457,
+                        4613,
+                        4618,
+                        4594,
+                        4463,
+                        4660,
+                        4394,
+                        4645,
+                        4372,
+                        4646,
+                        4610,
+                        4392,
+                        4647,
+                        4609
+                    ],
+                    "metrics": {
+                        "recall@5": 0.2,
+                        "precision@5": 0.2,
+                        "ndcg@5": 0.3391602052736161,
+                        "recall@10": 0.4,
+                        "precision@10": 0.2,
+                        "ndcg@10": 0.45221360703148816,
+                        "recall@20": 0.6,
+                        "precision@20": 0.15,
+                        "ndcg@20": 0.5306878893025946,
+                        "mrr": 1.0
+                    }
+                },
+                "keyword_and": {
+                    "retrieved_chunk_ids": [],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.0,
+                        "precision@10": 0.0,
+                        "ndcg@10": 0.0,
+                        "recall@20": 0.0,
+                        "precision@20": 0.0,
+                        "ndcg@20": 0.0,
+                        "mrr": 0.0
+                    }
+                },
+                "keyword_natural": {
+                    "retrieved_chunk_ids": [],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.0,
+                        "precision@10": 0.0,
+                        "ndcg@10": 0.0,
+                        "recall@20": 0.0,
+                        "precision@20": 0.0,
+                        "ndcg@20": 0.0,
+                        "mrr": 0.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_chunk_ids": [
+                        4457,
+                        4464,
+                        4647,
+                        4455,
+                        4474,
+                        4335,
+                        4638,
+                        4373,
+                        4622,
+                        4403,
+                        4599,
+                        4596,
+                        4471,
+                        4681,
+                        4613,
+                        4591,
+                        4618,
+                        4534,
+                        4594,
+                        4451
+                    ],
+                    "metrics": {
+                        "recall@5": 0.6,
+                        "precision@5": 0.6,
+                        "ndcg@5": 0.639945385422766,
+                        "recall@10": 0.8,
+                        "precision@10": 0.4,
+                        "ndcg@10": 0.7607566881222602,
+                        "recall@20": 0.8,
+                        "precision@20": 0.2,
+                        "ndcg@20": 0.7607566881222602,
+                        "mrr": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "question_id": "MICROSOFT_02",
+            "document": "Microsoft",
+            "question": "What role did AI play in Microsoft's business strategy?",
+            "relevant_count": 8,
+            "methods": {
+                "vector_only": {
+                    "retrieved_chunk_ids": [
+                        4433,
+                        4377,
+                        4347,
+                        4379,
+                        4376,
+                        4335,
+                        4341,
+                        4432,
+                        4384,
+                        4336,
+                        4399,
+                        4389,
+                        4382,
+                        4387,
+                        4344,
+                        4383,
+                        4473,
+                        4339,
+                        4354,
+                        4381
+                    ],
+                    "metrics": {
+                        "recall@5": 0.5,
+                        "precision@5": 0.8,
+                        "ndcg@5": 0.6608397947263839,
+                        "recall@10": 0.75,
+                        "precision@10": 0.6,
+                        "ndcg@10": 0.6569572885799752,
+                        "recall@20": 1.0,
+                        "precision@20": 0.4,
+                        "ndcg@20": 0.7777804923170814,
+                        "mrr": 0.5
+                    }
+                },
+                "keyword_or": {
+                    "retrieved_chunk_ids": [
+                        4380,
+                        4377,
+                        4348,
+                        4378,
+                        4389,
+                        4381,
+                        4408,
+                        4434,
+                        4432,
+                        4376,
+                        4341,
+                        4346,
+                        4390,
+                        4340,
+                        4382,
+                        4360,
+                        4401,
+                        4347,
+                        4344,
+                        4379
+                    ],
+                    "metrics": {
+                        "recall@5": 0.125,
+                        "precision@5": 0.2,
+                        "ndcg@5": 0.21398626473452756,
+                        "recall@10": 0.5,
+                        "precision@10": 0.4,
+                        "ndcg@10": 0.39894926493855754,
+                        "recall@20": 1.0,
+                        "precision@20": 0.4,
+                        "ndcg@20": 0.6451637729754532,
+                        "mrr": 0.5
+                    }
+                },
+                "keyword_and": {
+                    "retrieved_chunk_ids": [],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.0,
+                        "precision@10": 0.0,
+                        "ndcg@10": 0.0,
+                        "recall@20": 0.0,
+                        "precision@20": 0.0,
+                        "ndcg@20": 0.0,
+                        "mrr": 0.0
+                    }
+                },
+                "keyword_natural": {
+                    "retrieved_chunk_ids": [],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.0,
+                        "precision@10": 0.0,
+                        "ndcg@10": 0.0,
+                        "recall@20": 0.0,
+                        "precision@20": 0.0,
+                        "ndcg@20": 0.0,
+                        "mrr": 0.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_chunk_ids": [
+                        4377,
+                        4376,
+                        4389,
+                        4432,
+                        4341,
+                        4347,
+                        4379,
+                        4381,
+                        4382,
+                        4344,
+                        4433,
+                        4380,
+                        4348,
+                        4378,
+                        4335,
+                        4408,
+                        4434,
+                        4384,
+                        4336,
+                        4399
+                    ],
+                    "metrics": {
+                        "recall@5": 0.5,
+                        "precision@5": 0.8,
+                        "ndcg@5": 0.830419897363192,
+                        "recall@10": 1.0,
+                        "precision@10": 0.8,
+                        "ndcg@10": 0.9466454870600813,
+                        "recall@20": 1.0,
+                        "precision@20": 0.4,
+                        "ndcg@20": 0.9466454870600813,
+                        "mrr": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "question_id": "MICROSOFT_03",
+            "document": "Microsoft",
+            "question": "What are Microsoft's main operating segments?",
+            "relevant_count": 4,
+            "methods": {
+                "vector_only": {
+                    "retrieved_chunk_ids": [
+                        4403,
+                        4441,
+                        4640,
+                        4641,
+                        4379,
+                        4402,
+                        4473,
+                        4385,
+                        4472,
+                        4433,
+                        4455,
+                        4681,
+                        4382,
+                        4380,
+                        4335,
+                        4642,
+                        4421,
+                        4422,
+                        4341,
+                        4596
+                    ],
+                    "metrics": {
+                        "recall@5": 0.75,
+                        "precision@5": 0.6,
+                        "ndcg@5": 0.75369761125927,
+                        "recall@10": 0.75,
+                        "precision@10": 0.3,
+                        "ndcg@10": 0.75369761125927,
+                        "recall@20": 0.75,
+                        "precision@20": 0.15,
+                        "ndcg@20": 0.75369761125927,
+                        "mrr": 1.0
+                    }
+                },
+                "keyword_or": {
+                    "retrieved_chunk_ids": [
+                        4438,
+                        4414,
+                        4442,
+                        4428,
+                        4423,
+                        4620,
+                        4430,
+                        4621,
+                        4613,
+                        4526,
+                        4454,
+                        4622,
+                        4564,
+                        4562,
+                        4418,
+                        4509,
+                        4470,
+                        4472,
+                        4455,
+                        4334
+                    ],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.0,
+                        "precision@10": 0.0,
+                        "ndcg@10": 0.0,
+                        "recall@20": 0.0,
+                        "precision@20": 0.0,
+                        "ndcg@20": 0.0,
+                        "mrr": 0.0
+                    }
+                },
+                "keyword_and": {
+                    "retrieved_chunk_ids": [],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.0,
+                        "precision@10": 0.0,
+                        "ndcg@10": 0.0,
+                        "recall@20": 0.0,
+                        "precision@20": 0.0,
+                        "ndcg@20": 0.0,
+                        "mrr": 0.0
+                    }
+                },
+                "keyword_natural": {
+                    "retrieved_chunk_ids": [],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.0,
+                        "precision@10": 0.0,
+                        "ndcg@10": 0.0,
+                        "recall@20": 0.0,
+                        "precision@20": 0.0,
+                        "ndcg@20": 0.0,
+                        "mrr": 0.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_chunk_ids": [
+                        4472,
+                        4455,
+                        4403,
+                        4438,
+                        4441,
+                        4414,
+                        4640,
+                        4442,
+                        4641,
+                        4428,
+                        4379,
+                        4423,
+                        4402,
+                        4620,
+                        4473,
+                        4430,
+                        4385,
+                        4621,
+                        4613,
+                        4433
+                    ],
+                    "metrics": {
+                        "recall@5": 0.25,
+                        "precision@5": 0.2,
+                        "ndcg@5": 0.19519002499605084,
+                        "recall@10": 0.75,
+                        "precision@10": 0.3,
+                        "ndcg@10": 0.4428328130831785,
+                        "recall@20": 0.75,
+                        "precision@20": 0.15,
+                        "ndcg@20": 0.4428328130831785,
+                        "mrr": 0.3333333333333333
+                    }
+                }
+            }
+        },
+        {
+            "question_id": "MICROSOFT_04",
+            "document": "Microsoft",
+            "question": "How did Microsoft's cloud business contribute to its performance?",
+            "relevant_count": 7,
+            "methods": {
+                "vector_only": {
+                    "retrieved_chunk_ids": [
+                        4382,
+                        4457,
+                        4473,
+                        4647,
+                        4342,
+                        4456,
+                        4459,
+                        4416,
+                        4379,
+                        4385,
+                        4413,
+                        4432,
+                        4335,
+                        4387,
+                        4420,
+                        4465,
+                        4472,
+                        4412,
+                        4476,
+                        4417
+                    ],
+                    "metrics": {
+                        "recall@5": 0.5714285714285714,
+                        "precision@5": 0.8,
+                        "ndcg@5": 0.8687949224876582,
+                        "recall@10": 0.5714285714285714,
+                        "precision@10": 0.4,
+                        "ndcg@10": 0.7041249493150388,
+                        "recall@20": 0.8571428571428571,
+                        "precision@20": 0.3,
+                        "ndcg@20": 0.8456556660804975,
+                        "mrr": 1.0
+                    }
+                },
+                "keyword_or": {
+                    "retrieved_chunk_ids": [
+                        4638,
+                        4465,
+                        4474,
+                        4412,
+                        4390,
+                        4467,
+                        4645,
+                        4464,
+                        4641,
+                        4475,
+                        4402,
+                        4459,
+                        4382,
+                        4380,
+                        4463,
+                        4646,
+                        4432,
+                        4391,
+                        4378,
+                        4647
+                    ],
+                    "metrics": {
+                        "recall@5": 0.2857142857142857,
+                        "precision@5": 0.4,
+                        "ndcg@5": 0.38356636737133565,
+                        "recall@10": 0.2857142857142857,
+                        "precision@10": 0.2,
+                        "ndcg@10": 0.31086582344538494,
+                        "recall@20": 0.7142857142857143,
+                        "precision@20": 0.25,
+                        "ndcg@20": 0.5115618989509343,
+                        "mrr": 0.5
+                    }
+                },
+                "keyword_and": {
+                    "retrieved_chunk_ids": [],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.0,
+                        "precision@10": 0.0,
+                        "ndcg@10": 0.0,
+                        "recall@20": 0.0,
+                        "precision@20": 0.0,
+                        "ndcg@20": 0.0,
+                        "mrr": 0.0
+                    }
+                },
+                "keyword_natural": {
+                    "retrieved_chunk_ids": [],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.0,
+                        "precision@10": 0.0,
+                        "ndcg@10": 0.0,
+                        "recall@20": 0.0,
+                        "precision@20": 0.0,
+                        "ndcg@20": 0.0,
+                        "mrr": 0.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_chunk_ids": [
+                        4382,
+                        4465,
+                        4459,
+                        4412,
+                        4647,
+                        4432,
+                        4638,
+                        4457,
+                        4473,
+                        4474,
+                        4342,
+                        4390,
+                        4456,
+                        4467,
+                        4645,
+                        4416,
+                        4464,
+                        4379,
+                        4641,
+                        4385
+                    ],
+                    "metrics": {
+                        "recall@5": 0.42857142857142855,
+                        "precision@5": 0.6,
+                        "ndcg@5": 0.6843515475204855,
+                        "recall@10": 1.0,
+                        "precision@10": 0.7,
+                        "ndcg@10": 0.9014705255149352,
+                        "recall@20": 1.0,
+                        "precision@20": 0.35,
+                        "ndcg@20": 0.9014705255149352,
+                        "mrr": 1.0
+                    }
+                }
+            }
+        },
+        {
+            "question_id": "MICROSOFT_05",
+            "document": "Microsoft",
+            "question": "What were Microsoft's major financial performance highlights?",
+            "relevant_count": 6,
+            "methods": {
+                "vector_only": {
+                    "retrieved_chunk_ids": [
+                        4335,
+                        4464,
+                        4681,
+                        4455,
+                        4472,
+                        4638,
+                        4647,
+                        4403,
+                        4473,
+                        4457,
+                        4591,
+                        4463,
+                        4663,
+                        4465,
+                        4368,
+                        4433,
+                        4477,
+                        4596,
+                        4600,
+                        4639
+                    ],
+                    "metrics": {
+                        "recall@5": 0.3333333333333333,
+                        "precision@5": 0.4,
+                        "ndcg@5": 0.27727342735504823,
+                        "recall@10": 0.8333333333333334,
+                        "precision@10": 0.5,
+                        "ndcg@10": 0.5268179475394716,
+                        "recall@20": 0.8333333333333334,
+                        "precision@20": 0.25,
+                        "ndcg@20": 0.5268179475394716,
+                        "mrr": 0.25
+                    }
+                },
+                "keyword_or": {
+                    "retrieved_chunk_ids": [
+                        4651,
+                        4489,
+                        4463,
+                        4638,
+                        4671,
+                        4672,
+                        4531,
+                        4402,
+                        4662,
+                        4369,
+                        4556,
+                        4337,
+                        4670,
+                        4666,
+                        4668,
+                        4516,
+                        4650,
+                        4488,
+                        4517,
+                        4665
+                    ],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.0,
+                        "precision@10": 0.0,
+                        "ndcg@10": 0.0,
+                        "recall@20": 0.0,
+                        "precision@20": 0.0,
+                        "ndcg@20": 0.0,
+                        "mrr": 0.0
+                    }
+                },
+                "keyword_and": {
+                    "retrieved_chunk_ids": [],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.0,
+                        "precision@10": 0.0,
+                        "ndcg@10": 0.0,
+                        "recall@20": 0.0,
+                        "precision@20": 0.0,
+                        "ndcg@20": 0.0,
+                        "mrr": 0.0
+                    }
+                },
+                "keyword_natural": {
+                    "retrieved_chunk_ids": [],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.0,
+                        "precision@10": 0.0,
+                        "ndcg@10": 0.0,
+                        "recall@20": 0.0,
+                        "precision@20": 0.0,
+                        "ndcg@20": 0.0,
+                        "mrr": 0.0
+                    }
+                },
+                "hybrid_rrf": {
+                    "retrieved_chunk_ids": [
+                        4638,
+                        4463,
+                        4335,
+                        4651,
+                        4464,
+                        4489,
+                        4681,
+                        4455,
+                        4472,
+                        4671,
+                        4672,
+                        4647,
+                        4531,
+                        4403,
+                        4402,
+                        4473,
+                        4662,
+                        4457,
+                        4369,
+                        4591
+                    ],
+                    "metrics": {
+                        "recall@5": 0.0,
+                        "precision@5": 0.0,
+                        "ndcg@5": 0.0,
+                        "recall@10": 0.3333333333333333,
+                        "precision@10": 0.2,
+                        "ndcg@10": 0.1865528363129254,
+                        "recall@20": 0.8333333333333334,
+                        "precision@20": 0.25,
+                        "ndcg@20": 0.41359470391474357,
+                        "mrr": 0.125
+                    }
+                }
+            }
+        }
+    ]
+}

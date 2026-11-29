@@ -1,0 +1,3552 @@
+Embedding model initialized successfully!
+
+====================================================================================================
+Question ID: APPLE_01
+Document: Apple
+Question: What are Apple's key environmental progress highlights?
+====================================================================================================
+
+Rank: 1
+Chunk ID: 4215
+Page: 111
+RRF Score: 0.030679
+--------------------------------------------------------------------------------
+Report notes
+About this report
+This report is published annually and focuses primarily on fiscal
+year activities. This report addresses environmental impacts and
+activities at Apple facilities (corporate offices, data centers, and
+retail stores), as well as the life cycle impacts of our products,
+including in the manufacturing, transportation, use, and end-
+of-life phases. To provide feedback on this report, please
+contact environment-report@apple.com. Reporting year
+We track our environmental progress based on Apple’s fiscal year. All references to a year throughout the report refer to Apple’s fiscal
+years, unless “calendar year” is specified. Apple’s fiscal year is the
+52- or 53-week period that ends on the last Saturday of September. Data assurance
+We obtain third-party verification for some of the information in
+this report from Apex Companies and the Fraunhofer Institute in
+Germany (as denoted in Appendix C).
+
+Rank: 2
+Chunk ID: 3822
+Page: 2
+RRF Score: 0.026743
+--------------------------------------------------------------------------------
+Contents
+Environmental
+Initiatives
+Apple 2030
+11 Journey to Apple 2030
+12 Approach
+15 Design and materials
+24 Electricity
+32 Direct emissions
+35 Carbon removal
+Resources
+39 Approach
+40 Product longevity
+45 Material recovery
+48 Water
+52 Zero waste
+Smarter Chemistry
+58 Approach
+59 Mapping
+61 Assessment
+63 Innovation
+Introduction
+3 Reflections from Lisa Jackson
+4 Report highlights
+5 Goals and progress
+Engagement and
+Advocacy
+67 Approach
+68 Listening to a range of voices
+69 Achieving change together
+73 Supporting communities
+worldwide
+Data
+77 Greenhouse gas emissions
+78 High quality carbon certificates
+79 Carbon footprint by product
+81 Energy
+82 Resources
+83 Normalizing factors
+Appendix
+85 A : Corporate facilities energy supplement
+94 B: Apple’s life cycle assessment methodology
+96 C: Assurance and review statements
+107 D : Environment, Health and Safety Policy
+109 E: ISO 14001 certification
+111 Report notes
+112 End notes
+
+Rank: 3
+Chunk ID: 3867
+Page: 17
+RRF Score: 0.016393
+--------------------------------------------------------------------------------
+Prioritizing our efforts
+We’re making progress toward our goal of sourcing
+only recycled or renewable materials in our products:
+In 2023, 22 percent of the materials contained in
+products that were shipped to stores and customers
+came from recycled or renewable sources.28
+And we’re on track to meet our key material goals. By 2025, we plan to:
+• Use 100 percent recycled cobalt in all
+Apple-designed batteries.29
+• Use 100 percent recycled tin soldering and
+100 percent recycled gold plating in all Apple-
+designed rigid and flexible printed circuit boards.30
+• Use 100 percent recycled rare earth elements
+in all magnets across all products.31
+Our efforts focus on 15 materials that we’ve
+prioritized based on a broad range of environmental,
+social, and supply chain impacts. (These are outlined
+in detail in our Material Impact Profiles white paper.32)
+Some of the materials prioritized through this process
+include lower-mass but higher-impact materials like
+gold.
+
+Rank: 4
+Chunk ID: 3823
+Page: 3
+RRF Score: 0.016129
+--------------------------------------------------------------------------------
+Reflections
+Apple’s commitment to climate action has
+never been more clear. Thanks to the hard work of teams across our company, we’ve
+reduced our emissions by over 55 percent since 2015. We’ve
+crossed key milestones on our environmental journey. And we’re
+rising to the generational challenge of climate change by working
+with companies and communities that span the globe. Apple 2030 is our commitment to be carbon neutral for our entire
+footprint by the end of the decade. We’ll get there by innovating
+at every stage of the product lifecycle — from how they’re made,
+to what they’re made from. That starts with bringing new clean energy online across our supply
+chain. Today, more than 320 suppliers have committed to using
+renewable electricity for Apple production. With over 16 gigawatts
+already online, they’re avoiding more than 18 million metric tons
+of greenhouse gas emissions.
+
+Rank: 5
+Chunk ID: 3853
+Page: 13
+RRF Score: 0.016129
+--------------------------------------------------------------------------------
+And
+we’re committed to disclosing our carbon footprint
+as well as our climate strategy and progress. This
+means sharing both challenges and successes. Our
+annual Environmental Progress Report, as well as
+our response to the global disclosure nonprofit CDP,
+provide details on our progress. Transparency and disclosure are essential not only for
+sharing our climate strategy and progress but also for
+sending clear signals and inviting others to work with
+us. And progress needs to include low-income and
+historically marginalized communities that too often
+bear the brunt of climate change. We’re pursuing
+ways to directly support these communities in our
+climate programs. To learn more about our work, read
+our feature on our Power for Impact program and our
+feature on our Impact Accelerator program. To see our progress
+toward our 2030 goal,
+see our Journey to Apple
+2030 timeline. In our latest Annual Green
+Bond Impact Report (PDF),
+we share progress on the
+projects funded in 2023.
+
+Rank: 6
+Chunk ID: 3824
+Page: 3
+RRF Score: 0.015873
+--------------------------------------------------------------------------------
+Our teams and suppliers are a part of so many communities,
+so Apple’s work to protect the planet takes us around the world. That’s why we’re partnering directly with communities and local
+organizations to support environmental solutions where they’re
+needed most. In 2023, that meant expanding our Power for Impact
+program to bring clean energy to underserved communities in
+Nepal and Colombia, and supporting programs that increase
+access to safe water and sanitation in India. We’re also building our products with more recycled and renewable
+material than ever — work that helps to drive down our carbon
+footprint. Our customers play an important role in this effort. When you participate in the Apple Trade-In program, you’re helping
+to bring us closer to the day our products will be made without
+taking anything from the Earth. The proof is in our products. Last year, more than 20 percent of
+the materials we shipped in Apple products came from recycled
+sources.
+
+Rank: 7
+Chunk ID: 3900
+Page: 24
+RRF Score: 0.015873
+--------------------------------------------------------------------------------
+Managing energy use and
+efficiency potential
+Designing, operating, and maintaining our
+facilities to reduce our operational impact,
+and auditing across our operations and supply
+chain to drive efficiency by conserving and
+reducing energy use
+Using 100 percent renewable electricity
+for our corporate operations
+Continuing to generate and source the
+electricity for our data centers, retail stores,
+and offices, as we have since January 2018
+Transitioning our supply chain
+to renewable energy
+Making progress toward transitioning our
+entire manufacturing supply chain, as well
+as supporting suppliers in adopting renewable
+energy technologies and helping drive
+environmental action in our suppliers’ regions
+Focusing on product use
+Increasing our products’ energy efficiency
+to drive down emissions from product use,
+and taking steps to address the emissions
+that remain
+Seeking renewable sources
+with positive impact
+Prioritizing energy supply options
+that achieve positive environmental
+and social b
+
+Rank: 8
+Chunk ID: 3931
+Page: 30
+RRF Score: 0.015625
+--------------------------------------------------------------------------------
+Beyond the work that we do on our products, we
+collaborate with others to continue advancing
+climate-smart decision-making for customers
+across their household energy usage, as well as for
+our employees and partners. As an example, Apple
+has joined the CoolClimate Network, a research
+partnership of the University of California, Berkeley,
+that motivates and empowers individuals and
+organizations to make low-carbon choices. Apple is investing in renewable energy worldwide — including this large-scale solar project in Brown County,
+Texas — to help address the electricity customers use to charge their Apple devices. Apple 2030
+Resources
+Smarter Chemistry
+
+Rank: 9
+Chunk ID: 4082
+Page: 68
+RRF Score: 0.015625
+--------------------------------------------------------------------------------
+Listening to a range of voices
+We learn from diverse communities
+that are devoted to environmental
+stewardship. We approach these
+conversations to gather learnings
+and thoughtfully engage with those
+who bring a range of perspectives
+and understanding of the issues
+that matter. Our conversations with stakeholders are
+fundamental to our environmental efforts. The communities that we engage with help shape
+how we evaluate global and regional regulations,
+approaches, and the promise of emerging
+technologies. As we implement what we’ve
+learned, we incorporate feedback on our progress
+— including aligning with new standards and best
+practices or exploring the potential impact that
+cutting-edge research can have on our operations. We consult with the scientific community to better
+understand emerging approaches, technologies,
+and tools that can support our environmental
+goals.
+
+Rank: 10
+Chunk ID: 4174
+Page: 97
+RRF Score: 0.015385
+--------------------------------------------------------------------------------
+Review of Apple information systems for  collection, aggregation, analysis and internal
+verification and review of environmental data.
+
+====================================================================================================
+Question ID: APPLE_02
+Document: Apple
+Question: How much has Apple reduced its greenhouse gas emissions compared with 2015?
+====================================================================================================
+
+Rank: 1
+Chunk ID: 3949
+Page: 35
+RRF Score: 0.031754
+--------------------------------------------------------------------------------
+Carbon removal
+Science shows that limiting the
+planet’s warming to 1.5° C will
+require both deeply decarbonizing
+industrial emissions over the
+next 30 years and significantly
+ramping up carbon removal to
+address the surplus carbon dioxide
+(CO2) already in the atmosphere. To catalyze efforts to reach a 1.5° C
+pathway, Apple is scaling up carbon
+removal solutions, beginning with
+those that are available today,
+while exploring the solutions
+of the future. Approach
+Apple is unequivocal in our priority: Emissions
+reductions take precedence over carbon removal. We’re striving to reduce direct greenhouse gas
+emissions in our facilities, and we’re supporting
+emissions reductions in our supply chain through
+process innovation, direct emissions abatement,
+and transitioning to clean energy. But even with
+these comprehensive measures, some emissions
+in our value chain can’t yet be avoided. We aim to reduce emissions by 75 percent
+compared with our 2015 footprint by 2030.
+
+Rank: 2
+Chunk ID: 3835
+Page: 7
+RRF Score: 0.031025
+--------------------------------------------------------------------------------
+Apple 2030
+Apple 2030 is our commitment to be carbon
+neutral for our entire carbon footprint. Our
+journey to 2030 is focused on first reducing
+our scope 1, 2, and 3 greenhouse gas emissions
+by 75 percent compared with 2015, and
+investing in high-quality carbon removal
+solutions for the remaining emissions.
+Design and materials
+Electricity17
+Direct emissions
+Carbon removal
+Resources
+We aim to make durable, long-lasting products
+and enhance material recovery. And we’re
+committed to stewarding water resources
+and eliminating waste sent to landfills.
+Product longevity
+Material recovery
+Water
+Zero waste
+Smarter Chemistry
+Through chemistry innovation and material
+selection, we design our products to be safer
+for anyone who assembles, uses, or recycles
+them — and to be better for the environment.
+Mapping
+Assessment
+Innovation
+Environmental Initiatives
+Apple 2030
+Resources
+Smarter Chemistry
+
+Rank: 3
+Chunk ID: 4165
+Page: 95
+RRF Score: 0.029958
+--------------------------------------------------------------------------------
+Appendix B
+Apple’s life cycle assessment methodology
+When conducting a product life cycle assessment
+(LCA), we calculate greenhouse gas emissions using
+the 100-year time horizon global warming potentials
+(GWP100) from the 2023 IPCC Sixth Assessment
+Report (AR6),1 including biogenic carbon. There is inherent uncertainty in modeling greenhouse
+gas emissions due primarily to data limitations. For the top component contributors to Apple’s
+greenhouse gas emissions, Apple addresses
+this uncertainty by developing detailed process-
+based environmental models with Apple-specific
+parameters. For the remaining elements of Apple’s
+carbon footprint, we rely on industry average data
+and assumptions. The following details the five steps we use
+to conduct our LCA:
+To model the
+manufacturing phase
+We use part-by-part measurements
+of the entire product along with data
+on part production.
+
+Rank: 4
+Chunk ID: 3823
+Page: 3
+RRF Score: 0.029877
+--------------------------------------------------------------------------------
+Reflections
+Apple’s commitment to climate action has
+never been more clear. Thanks to the hard work of teams across our company, we’ve
+reduced our emissions by over 55 percent since 2015. We’ve
+crossed key milestones on our environmental journey. And we’re
+rising to the generational challenge of climate change by working
+with companies and communities that span the globe. Apple 2030 is our commitment to be carbon neutral for our entire
+footprint by the end of the decade. We’ll get there by innovating
+at every stage of the product lifecycle — from how they’re made,
+to what they’re made from. That starts with bringing new clean energy online across our supply
+chain. Today, more than 320 suppliers have committed to using
+renewable electricity for Apple production. With over 16 gigawatts
+already online, they’re avoiding more than 18 million metric tons
+of greenhouse gas emissions.
+
+Rank: 5
+Chunk ID: 4162
+Page: 93
+RRF Score: 0.026389
+--------------------------------------------------------------------------------
+As of 2023 , all the electricity
+associated with Apple’s load at our third-party
+computing vendors is matched with 100 percent
+clean energy. 10  We calculate default utility emissions to
+provide baseline emissions of what our carbon
+footprint would have been without the use of
+renewable energy. This allows us to demonstrate
+the savings resulting from our renewable
+energy program. 11  Apple’s greenhouse gas emissions are
+calculated using the World Resources Institute
+Greenhouse Gas Protocol methodology for
+calculating market-based emissions. 12  We calculate our progress toward our
+100 percent renewable energy goal on a
+calendar-year basis, while the numbers
+reported in this table are based on fiscal year. Beginning January 1, 2018, all the electricity use
+at our colocation facilities is from 100 percent
+renewable energy. 13  Over the past few years, we’ve been installing
+submeters in colocation facilities to better track
+electricity usage.
+
+Rank: 6
+Chunk ID: 4172
+Page: 97
+RRF Score: 0.026014
+--------------------------------------------------------------------------------
+Scope of Work
+Apple requested Apex to include in its independent review the following (Subject Matter):
+▪ Assurance of select environmental data and information included in  the Report for the fiscal
+year 2023 reporting period (September 25, 2022 through September 30, 2023), specifically, in
+accordance with Apple’s definitions and World Resources Institute (WRI)/World Business
+Council for Sustainable Development (WBCSD) Greenhouse Gas Protocol:
+o Energy: Direct (Million Therms) and Indirect (Million kilowatt hours (mkWh))
+o Renewable Energy (mkWh)
+o Water Withdrawal (Million Gallons)
+o Greenhouse Gas (GHG) Emissions: Direct Scope 1 emissions by weight, Indirect Scope 2
+emissions by weight , Indirect Scope 3  emissions by weight  (Purchased Goods and
+Services, Fuel and Energy Related Activities, Employee Commute and Business Travel)
+(Metric Tonnes of Carbon Dioxide equivalent)
+o Apple Comprehensive Carbon Footprint
+o Waste Quantities and Disposition (Metric Tonnes)
+o Paper Quantities (M
+
+Rank: 7
+Chunk ID: 4119
+Page: 77
+RRF Score: 0.016393
+--------------------------------------------------------------------------------
+• Totals might not add up due to rounding. 1 Apple’s carbon footprint boundary is aligned
+with the Greenhouse Gas (GHG) Protocol
+framework and includes emissions that are
+material and relevant to Apple, where data is
+available. Apple’s carbon footprint includes
+direct scope 1 emissions; indirect scope 2
+emissions from purchased electricity, steam,
+heating, and cooling; and indirect scope 3
+emissions from purchased goods and services,
+transportation and distribution, business travel,
+employee commute, product use, and end of life. 2 Apple is carbon neutral for corporate emissions
+as of April 2020. Beginning in fiscal year 2022,
+we’ve expanded our footprint boundary to
+include scope 3 emissions associated with
+work from home, third-party cloud services,
+electricity transmission and distribution losses,
+and upstream impacts from scope 1 fuels. 3  Emissions from R&D processes and
+refrigerant leaks.
+
+Rank: 8
+Chunk ID: 3828
+Page: 4
+RRF Score: 0.016393
+--------------------------------------------------------------------------------
+More than 320 suppliers
+committed to renewable
+electricity
+As of March 2024, more than 320 suppliers
+have committed to sourcing renewable
+electricity for Apple production, representing
+95 percent of our direct supplier spend. We’ve accelerated progress with a mandate
+in our Supplier Code of Conduct for all direct
+suppliers to transition to renewable energy
+in the manufacturing of Apple products. Read more on page 27. Launched Grid Forecast
+In the contiguous United States, we
+introduced Grid Forecast, a new tool
+in the Home app on Apple devices. This tool shows customers when cleaner
+electricity is available from the grid,
+empowering them with information
+to help reduce greenhouse gas emissions. Read more on page 30. Reduced our overall
+emissions by more
+than 55 percent
+We reduced our overall greenhouse gas
+emissions across scopes 1, 2, and 3 by
+more than 55 percent compared with our
+2015 baseline year — not including offsets.1
+In that same time period, revenue grew
+by 64 percent.
+
+Rank: 9
+Chunk ID: 3855
+Page: 14
+RRF Score: 0.016129
+--------------------------------------------------------------------------------
+In 2023, we estimate that our
+environmental programs avoided
+31 million metric tons of emissions across
+all scopes. Initiatives that we’ve been
+growing for years continue to yield clear
+results, including sourcing 100 percent
+renewable energy for our facilities,
+transitioning suppliers to renewable
+energy, and using low-carbon materials
+in products.26 While our revenue has grown
+by more than 64 percent since 2015, our
+gross emissions have decreased by more
+than 55 percent. * Net greenhouse gas emissions
+represents our total gross
+footprint minus carbon offsets. Percentages shown for each
+emissions category represent
+the share of Apple’s gross
+footprint. Totals add up to
+more than 100 percent due
+to rounding. ** Low-carbon materials
+represents emissions savings
+from transitioning to recycled
+materials in our products and
+using low-carbon aluminum, as
+described on page 33. † Clean energy represents
+savings from clean energy
+procured by Apple or its
+suppliers.
+
+Rank: 10
+Chunk ID: 3865
+Page: 16
+RRF Score: 0.015625
+--------------------------------------------------------------------------------
+These emissions reduction
+efforts have reduced our aluminum-related emissions
+by 68 percent since 2015 and now represent
+less than 9 percent of our product manufacturing
+footprint, compared with 27 percent in 2015. In 2023, we expanded our use of certified recycled
+cobalt, steel, gold, and aluminum — materials that
+typically have significant carbon footprints. We
+introduced 100 percent certified recycled cobalt for
+the first time in the battery of Apple Watch
+and iPhone.27 And we increased the content of
+certified recycled gold across all product lines —
+from 4 percent in 2022 to approximately 25 percent
+in 2023. This includes everything from the gold
+plating on multiple printed circuit boards to new
+applications such as the USB-C connector
+on iPhone 15. 68%
+Switching to recycled and
+low-carbon aluminum has
+decreased our greenhouse
+gas emissions associated
+with aluminum by
+68 percent since 2015.
+
+====================================================================================================
+Question ID: APPLE_03
+Document: Apple
+Question: What is Apple's 2030 carbon neutrality commitment?
+====================================================================================================
+
+Rank: 1
+Chunk ID: 3847
+Page: 12
+RRF Score: 0.032266
+--------------------------------------------------------------------------------
+Approach
+Apple 2030
+We have an ambitious commitment
+and a science-based plan to reach
+our Apple 2030 goal. We’re focused
+on achieving reductions wherever
+possible, using approaches that
+offer clear evidence for a way
+forward while seeking to catalyze
+industry-wide change. This begins with working to achieve carbon
+neutrality across our entire carbon footprint by 2030,
+setting ambitious targets to reduce our emissions
+by 75 percent. We prioritize carbon reductions,
+but for emissions that can’t be mitigated using
+existing solutions we invest in high-quality carbon
+removal projects. Our goal to be carbon neutral extends to our
+entire carbon footprint and is consistent with the
+Intergovernmental Panel on Climate Change’s (IPCC)
+recommendation for global carbon neutrality.24
+We’re also committed to working toward reaching
+a 90 percent reduction in emissions from our 2015
+baseline by 2050. Attaining deep decarbonization
+will require a collective, worldwide effort.
+
+Rank: 2
+Chunk ID: 3835
+Page: 7
+RRF Score: 0.031545
+--------------------------------------------------------------------------------
+Apple 2030
+Apple 2030 is our commitment to be carbon
+neutral for our entire carbon footprint. Our
+journey to 2030 is focused on first reducing
+our scope 1, 2, and 3 greenhouse gas emissions
+by 75 percent compared with 2015, and
+investing in high-quality carbon removal
+solutions for the remaining emissions.
+Design and materials
+Electricity17
+Direct emissions
+Carbon removal
+Resources
+We aim to make durable, long-lasting products
+and enhance material recovery. And we’re
+committed to stewarding water resources
+and eliminating waste sent to landfills.
+Product longevity
+Material recovery
+Water
+Zero waste
+Smarter Chemistry
+Through chemistry innovation and material
+selection, we design our products to be safer
+for anyone who assembles, uses, or recycles
+them — and to be better for the environment.
+Mapping
+Assessment
+Innovation
+Environmental Initiatives
+Apple 2030
+Resources
+Smarter Chemistry
+
+Rank: 3
+Chunk ID: 3839
+Page: 10
+RRF Score: 0.030090
+--------------------------------------------------------------------------------
+Apple 2030
+Resources
+Smarter Chemistry
+Decarbonizing our value chain
+Electricity
+Electricity for manufacturing and charging devices
+represents the largest source of Apple’s emissions
+across all product lines. Achieving carbon neutrality
+for our entire carbon footprint requires a transition
+to 100 percent clean energy and significant energy
+reductions throughout our supplier facilities. We launched the Supplier Clean Energy Program in
+2015 to advance renewable energy throughout our
+manufacturing supply chain. As of March 2024, more
+than 320 global suppliers — representing 95 percent
+of Apple’s direct manufacturing spend — have joined
+the program. These suppliers have committed to
+using 100 percent renewable electricity for all their
+Apple production by the end of this decade. The
+success of this initiative has led to the next phase
+of our efforts toward achieving a carbon neutral
+supply chain by 2030.
+
+Rank: 4
+Chunk ID: 3830
+Page: 5
+RRF Score: 0.030077
+--------------------------------------------------------------------------------
+Goals Progress Highlights
+Become carbon neutral for
+our corporate operations. Achieved We achieved carbon neutrality
+in 2020 by expanding energy
+efficiency initiatives, sourcing
+100 percent renewable
+electricity for Apple facilities,
+and investing in high-quality
+carbon credits to offset the
+remaining hard-to-decarbonize
+corporate emissions. Achieve carbon neutrality for
+our entire carbon footprint
+by 2030 — reducing related
+emissions by 75 percent
+compared with 2015.6
+Ongoing Since 2015, we’ve reduced
+emissions by over 55 percent
+across our value chain. Transition our entire
+value chain, including
+manufacturing and product
+use, to 100 percent clean
+electricity by 2030.7
+Ongoing As of March 2024, more than
+320 suppliers have committed
+to use 100 renewable energy
+for their Apple production.
+
+Rank: 5
+Chunk ID: 3823
+Page: 3
+RRF Score: 0.029643
+--------------------------------------------------------------------------------
+Reflections
+Apple’s commitment to climate action has
+never been more clear. Thanks to the hard work of teams across our company, we’ve
+reduced our emissions by over 55 percent since 2015. We’ve
+crossed key milestones on our environmental journey. And we’re
+rising to the generational challenge of climate change by working
+with companies and communities that span the globe. Apple 2030 is our commitment to be carbon neutral for our entire
+footprint by the end of the decade. We’ll get there by innovating
+at every stage of the product lifecycle — from how they’re made,
+to what they’re made from. That starts with bringing new clean energy online across our supply
+chain. Today, more than 320 suppliers have committed to using
+renewable electricity for Apple production. With over 16 gigawatts
+already online, they’re avoiding more than 18 million metric tons
+of greenhouse gas emissions.
+
+Rank: 6
+Chunk ID: 3850
+Page: 12
+RRF Score: 0.027047
+--------------------------------------------------------------------------------
+This started with our transition to sourcing
+100 percent renewable electricity at our offices, retail
+stores, and data centers, which we achieved in 2018. And in 2020, we achieved carbon neutrality for our
+corporate emissions.25
+Apple 2030
+Resources
+Smarter Chemistry
+
+Rank: 7
+Chunk ID: 4099
+Page: 72
+RRF Score: 0.025974
+--------------------------------------------------------------------------------
+2018 (U.S.): Apple filed comments to the Federal
+Energy Regulatory Commission (FERC) urging it
+not to finalize a rule that would subsidize fossil fuels,
+which would limit the ability of renewables
+to compete in the electricity market. FERC chose
+not to finalize that rule. 2020 (EU): Apple called on European leaders to
+increase their climate ambition to achieve targets
+of at least 55 percent greenhouse gas emissions
+reductions by 2030 and carbon neutrality by
+2050. The EU adopted these targets. 2021 (U.S.): Apple was one of the first large,
+public U.S. companies to call on the U.S. Securities and Exchange Commission to require
+disclosures of global greenhouse gases across
+all emissions scopes. 2021 (Vietnam): Apple and other companies
+vocalized support to the government of Vietnam
+for an ambitious Power Development Plan (PDP)
+prioritizing clean energy.
+
+Rank: 8
+Chunk ID: 3846
+Page: 11
+RRF Score: 0.016129
+--------------------------------------------------------------------------------
+Where
+we’ve been
+Where
+we’re going
+2023
+activities
+2015 2018 2020 20252022 2023 2030
+Achieved
+Carbon
+neutrality
+for our corporate
+operations and
+announced
+2030 targets
+22%
+of the material
+shipped in
+products came
+from recycled
+or renewable
+sources19
+70%+
+reduction
+in average
+product energy
+use since 2008
+20%
+reduction in
+emissions from
+transporting
+products
+compared
+to 2022
+12.8M
+devices and
+accessories sent
+to new users
+for reuse from
+programs like
+Apple Trade In
+and AppleCare
+Goal
+Transition
+to 100% fiber-based
+packaging by 202520
+320+
+suppliers are
+committed to
+using 100%
+renewable energy
+for all Apple-
+related production
+by 2030
+Launched
+Supplier Clean
+Energy and Energy
+Efficiency Programs
+established to partner
+with global suppliers
+to reduce the energy
+used to manufacture
+Apple products
+Journey to Apple 2030
+Achieved
+100% renewable
+electricity
+generated or
+sourced for
+our corporate
+operations
+Apple 2030
+To be carbon
+neutral for
+our entire
+footprint
+by 2030
+Codified
+100% renewable
+
+Rank: 9
+Chunk ID: 3852
+Page: 13
+RRF Score: 0.015873
+--------------------------------------------------------------------------------
+Historical emissions
+Avoided emissions
+Gross emissions
+Emissions offset
+Emissions range from
+modeling uncertainty*
+Projected emissions
+(illustrative only)
+Projected gross emissions
+Projected emissions offset
+Million metric tons
+CO2e per fiscal year
+Gross emissions
+Carbon offsets/removal
+Net emissions
+38.4
+38.4
+––
+2015
+25.1
+25.1
+–
+2019
+2030
+40
+20
+0 Goal
+To be carbon
+neutral for our
+entire footprint
+Goal
+75% reduction
+in gross
+emissions
+from 2015
+APPLE’S PROGRESS TOWARD CARBON NEUTRALITY
+16.1
+15.6
+0.5
+2023
+Clear principles guide this work. Our emissions
+reduction targets are aligned with what current
+climate science shows is necessary to help limit
+warming to 1.5° C. We calculate our footprint across
+our value chain to include both direct and product-
+related emissions — from sourcing materials through
+end of life. We use the results of our detailed carbon
+accounting to adjust our Apple 2030 roadmap, which
+lays out our plan to become carbon neutral.
+
+Rank: 10
+Chunk ID: 4102
+Page: 72
+RRF Score: 0.015625
+--------------------------------------------------------------------------------
+2022 (U.S.): Apple, along with Meta and Google,
+advocated for greatly expanded renewable
+generation to achieve a 70 percent emissions
+reduction in North Carolina by intervening in the
+state’s Carbon Plan proceeding. 2023 (U.S.): Apple supported California’s Climate
+Corporate Data Accountability Act (SB 253),
+writing a letter affirming the policy in the final
+stages of negotiations. 2023 (Global): Apple joined the global
+3xRenewables campaign calling for a tripling
+of global renewable energy capacity by 2030. 2023 (U.S.): Apple submitted comments to
+support the EPA’s proposed rule to regulate
+greenhouse gas emissions from existing coal power
+plants and new and existing natural gas plants. KEY MILESTONES
+Apple’s climate policy advocacy
+2018 (Japan): Apple filed comments with the
+Japanese government calling for the development
+of a robust and verifiable renewable energy
+trading system. 2018 (U.S.): Apple filed comments to the U.S.
+
+====================================================================================================
+Question ID: APPLE_04
+Document: Apple
+Question: What progress has Apple made in using recycled materials?
+====================================================================================================
+
+Rank: 1
+Chunk ID: 3825
+Page: 3
+RRF Score: 0.032787
+--------------------------------------------------------------------------------
+MacBook Air is our first product made with more than
+50 percent recycled material, and we’re making important strides
+across all of our products. The iPhone 15 lineup, Apple Watch
+Series 9, and Apple Watch Ultra 2 use 100 percent recycled cobalt in
+their batteries. More than 99 percent of the tungsten in our products
+comes from recycled sources. And we’re driving innovation
+around the world to improve the way our industry recycles
+and recovers materials. We’re also finding new and better ways to get Apple products into
+people’s hands. It’s not just trains, planes, and automobiles —
+increasingly, we’re shipping Apple products on the open seas,
+because ocean freight can reduce emissions by as much as
+95 percent compared to air transport. And we continue to restore
+our planet’s ecosystems — like the Atlantic Forest, which stretches
+from Brazil to Paraguay — that play a key role in removing carbon
+from the atmosphere. What does all this work add up to? Progress.
+
+Rank: 2
+Chunk ID: 3876
+Page: 18
+RRF Score: 0.030310
+--------------------------------------------------------------------------------
+• We’re committed to using 100 percent recycled gold plating in all Apple-designed rigid and flexible printed circuit boards by
+2025.36 All gold in Apple products is responsibly sourced, whether it’s primary or recycled. For more information, see our Conflict
+Minerals Report. Lithium
+Regulatory barriers
+Availability and access
+Scale
+• In 2023, 24 percent of the lithium, allocated using mass balance, shipped in our batteries came from certified recycled sources,
+including post-industrial scrap and post-consumer scrap from end-of-life batteries — a first for Apple. PROGRESS ACROSS OUR 15 PRIORITY MATERIALS
+Tantalum
+Regulatory barriers
+Availability and access
+Supply chains
+• We’re actively investigating recovery approaches from end-of-life electronics to develop further use of recycled material
+for capacitors.
+
+Rank: 3
+Chunk ID: 3881
+Page: 19
+RRF Score: 0.029274
+--------------------------------------------------------------------------------
+Increasing recycled content in
+our products
+We’re progressing toward our goal of relying solely
+on responsibly sourced recycled or renewable
+materials for our products and packaging. The source
+of the materials we rely on matters to us — we value
+materials that don’t deplete the earth’s resources. In 2023 we accomplished the following first-time
+material achievements:
+• In Apple Watch Ultra 2, when paired with Alpine
+Loop or Trail loop, we used 95 percent recycled
+titanium in the enclosure. • Across our iPhone 15 lineup, we used 100 percent
+recycled gold in the USB-C connector and in the
+wire of all cameras. • Across our iPhone 15 lineup, we used 100 percent
+recycled copper wire in the T aptic Engine and
+100 percent recycled copper foil in the main logic
+board and MagSafe inductive charger.
+
+Rank: 4
+Chunk ID: 3867
+Page: 17
+RRF Score: 0.028992
+--------------------------------------------------------------------------------
+Prioritizing our efforts
+We’re making progress toward our goal of sourcing
+only recycled or renewable materials in our products:
+In 2023, 22 percent of the materials contained in
+products that were shipped to stores and customers
+came from recycled or renewable sources.28
+And we’re on track to meet our key material goals. By 2025, we plan to:
+• Use 100 percent recycled cobalt in all
+Apple-designed batteries.29
+• Use 100 percent recycled tin soldering and
+100 percent recycled gold plating in all Apple-
+designed rigid and flexible printed circuit boards.30
+• Use 100 percent recycled rare earth elements
+in all magnets across all products.31
+Our efforts focus on 15 materials that we’ve
+prioritized based on a broad range of environmental,
+social, and supply chain impacts. (These are outlined
+in detail in our Material Impact Profiles white paper.32)
+Some of the materials prioritized through this process
+include lower-mass but higher-impact materials like
+gold.
+
+Rank: 5
+Chunk ID: 4216
+Page: 111
+RRF Score: 0.028850
+--------------------------------------------------------------------------------
+Data in this report, including
+data or verification from third parties, reflects estimates using
+methodologies and assumptions believed to be reasonable and
+accurate. Those estimates, methodologies, and assumptions may
+change in the future as a result of new information or subsequent
+developments, or they ultimately may prove to be inaccurate. In addition, the bulk of Apple’s recycled content data is certified and
+thus verified by a third party. Less than 5 percent of the total mass
+shipped in Apple products in fiscal year 2023 is recycled content
+data that is either supplier verified, meaning it has been reported
+by the supplier and cross-checked by Apple, or supplier reported,
+meaning it has been reported by the supplier based on production
+and allocation values. In all cases, Apple defines recycled content in
+alignment with ISO 14021. Product claims are made as of the launch
+date of those individual products, and they are accurate as of
+product launch.
+
+Rank: 6
+Chunk ID: 4049
+Page: 59
+RRF Score: 0.028850
+--------------------------------------------------------------------------------
+And we examine the effects of material chemistries
+across a product’s life — from design and
+manufacturing to the customer experience and,
+ultimately, recycling and recovery. This information
+guides our decisions when it comes to health and
+environmental risks. The changes we’re making
+have an impact beyond our footprint and across
+our industry, supporting our efforts to build
+responsible circular economies at scale. Manufacturing
+Apple requires suppliers to
+manage materials and chemicals
+and helps them switch to
+safer alternatives. Recycling
+Recyclers can recover
+materials that are safer for
+use in new products. Product use
+Customers use products
+made with smarter materials. Product design
+Apple uses our Regulated
+Substances Specification (RSS) to
+drive our internal teams and supply
+chain partners to select materials that
+meet our requirements. PRODUCT LIFE CYCLE
+Smarter chemistry matters at every
+stage in the product life cycle
+Apple 2030
+Resources
+Smarter Chemistry
+
+Rank: 7
+Chunk ID: 3829
+Page: 4
+RRF Score: 0.028790
+--------------------------------------------------------------------------------
+We estimate that we’ve
+avoided 31 million metric tons of emissions
+through reduction efforts like transitioning our
+supply chain to renewable electricity
+and sourcing recycled content. Read more on page 14. Increased our use of
+recycled materials
+We’re making steady progress on our
+journey toward using only recycled and
+renewable materials in our products. In 2023, 22 percent of the materials
+we shipped in Apple products came
+from recycled sources.4 This includes,
+99 percent of tungsten, 71 percent of
+aluminum, 52 percent of cobalt, 25 percent
+of gold, and 24 percent of lithium
+in our products.5
+Read more on page 17. Advocated for
+reporting transparency
+As part of our commitment to
+greenhouse gas emissions disclosures,
+we endorsed the landmark California
+Climate Corporate Data Accountability
+Act (CA SB 253) to improve transparency
+and drive progress in the fight against
+climate change. Read more on page 71.
+
+Rank: 8
+Chunk ID: 3827
+Page: 4
+RRF Score: 0.028382
+--------------------------------------------------------------------------------
+Report highlights
+Introduced our most
+significant product emissions
+reductions to-date
+Innovations in design and clean energy drove
+dramatic reductions in greenhouse gas emissions
+for the fall Apple Watch lineup — the most significant
+from our business-as-usual scenario.2 This included
+100 percent clean energy for manufacturing and
+product use, 30 percent recycled and renewable
+material by weight, and 50 percent shipping without
+the use of air transportation.3
+Read more on page 9. MacBook Air is the
+first Apple product
+made with 50 percent
+recycled content
+This includes 100 percent recycled
+aluminum in the enclosure, 100 percent
+recycled rare earth elements in all
+magnets and, in another first for Apple,
+100 percent recycled copper in the main
+logic board. Read more on page 16.
+
+Rank: 9
+Chunk ID: 3869
+Page: 17
+RRF Score: 0.026172
+--------------------------------------------------------------------------------
+This process allows
+us to scale our use of materials that are better for
+the environment and safer for use in our products. Recycled material is certified by third parties to a
+recycled content standard that conforms with ISO
+14021. Total recycled content numbers also include
+supplier reported recycled content checked by
+Apple but not third-party certified. Our teams are overcoming obstacles to creating
+closed loop supply chains, including material
+performance and traceability. This is possible
+through our work with a diverse group of
+partners. For example, we were able to design
+an alloy containing 100 percent recycled aluminum
+that meets our rigorous design performance
+standards. And we’ve improved our ability
+to track key materials within our supply chain. Barriers to our progress remain — including
+challenges within our control and those outside
+our direct influence. Addressing these requires
+a collective response.
+
+Rank: 10
+Chunk ID: 4226
+Page: 112
+RRF Score: 0.016129
+--------------------------------------------------------------------------------
+Less than 3 percent of the total
+mass shipped in Apple products in fiscal year 2023 contained
+recycled content that is either supplier verified, meaning it has been
+reported by the supplier and cross-checked by Apple, or supplier
+reported, meaning it has been reported by the supplier based
+on production and allocation values. In all cases, Apple defines
+recycled content in alignment with ISO 14021. We do not currently
+17  Renewable electricity refers to fossil fuel–free sources of
+energy from renewable sources, like wind, solar, and low-impact
+hydroelectricity projects. Clean electricity refers to both renewable
+electricity as well as other projects that Apple considers “low
+carbon” but not “renewable,” like nuclear and large-impact
+hydroelectricity projects.
+
+====================================================================================================
+Question ID: APPLE_05
+Document: Apple
+Question: How does Apple address emissions across its supply chain?
+====================================================================================================
+
+Rank: 1
+Chunk ID: 3947
+Page: 34
+RRF Score: 0.032787
+--------------------------------------------------------------------------------
+We continue to launch supplier programs targeted
+at addressing direct emissions from energy
+and processes that produce Apple products. The manufacturing of Apple products accounts
+for 59 percent of our gross carbon footprint. This includes emissions from fuel combustion;
+heating, ventilation, and air conditioning (HVAC);
+refrigeration; fluorinated gases; and other physical
+or chemical processes (excluding transportation). These sources vary widely and require use of
+diverse technologies and solutions to abate. Apple’s approach is to identify process carbon
+emission hot spots across our supply chain —
+like the use of fluorinated gases in display and
+semiconductor manufacturing — and launch
+targeted programs to address these carbon
+hotspots in partnership with our suppliers,
+governments, and industry stakeholders. 25%
+All packaging for Apple
+Watch Series 9 and
+Apple Watch SE models
+introduced a new smaller
+shape that allows for at
+least 25 percent more
+devices per shipment.
+
+Rank: 2
+Chunk ID: 3839
+Page: 10
+RRF Score: 0.030835
+--------------------------------------------------------------------------------
+Apple 2030
+Resources
+Smarter Chemistry
+Decarbonizing our value chain
+Electricity
+Electricity for manufacturing and charging devices
+represents the largest source of Apple’s emissions
+across all product lines. Achieving carbon neutrality
+for our entire carbon footprint requires a transition
+to 100 percent clean energy and significant energy
+reductions throughout our supplier facilities. We launched the Supplier Clean Energy Program in
+2015 to advance renewable energy throughout our
+manufacturing supply chain. As of March 2024, more
+than 320 global suppliers — representing 95 percent
+of Apple’s direct manufacturing spend — have joined
+the program. These suppliers have committed to
+using 100 percent renewable electricity for all their
+Apple production by the end of this decade. The
+success of this initiative has led to the next phase
+of our efforts toward achieving a carbon neutral
+supply chain by 2030.
+
+Rank: 3
+Chunk ID: 3840
+Page: 10
+RRF Score: 0.029236
+--------------------------------------------------------------------------------
+To rapidly scale and accelerate the progress
+of the Supplier Clean Energy Program, Apple
+updated the Supplier Code of Conduct to require
+all direct suppliers to transition to renewable
+energy in the manufacturing of Apple products. The codification of this requirement is the next
+step in our decarbonization journey and a sign
+of our commitment to integrate supply chain
+decarbonization into our core business decision-
+making. We hope that our approach can serve
+as a model that other companies can follow. We’re also working to address emissions from
+product use through investments in renewable
+energy so that every watt of electricity associated
+with our customers’ product use is matched by
+clean electricity. We’re prioritizing product efficiency
+to reduce the electricity use of our products. We’ve also introduced Grid Forecast, a tool in the
+Home app that informs U.S.-based users when their
+power grid has cleaner energy available for use.
+
+Rank: 4
+Chunk ID: 3823
+Page: 3
+RRF Score: 0.029040
+--------------------------------------------------------------------------------
+Reflections
+Apple’s commitment to climate action has
+never been more clear. Thanks to the hard work of teams across our company, we’ve
+reduced our emissions by over 55 percent since 2015. We’ve
+crossed key milestones on our environmental journey. And we’re
+rising to the generational challenge of climate change by working
+with companies and communities that span the globe. Apple 2030 is our commitment to be carbon neutral for our entire
+footprint by the end of the decade. We’ll get there by innovating
+at every stage of the product lifecycle — from how they’re made,
+to what they’re made from. That starts with bringing new clean energy online across our supply
+chain. Today, more than 320 suppliers have committed to using
+renewable electricity for Apple production. With over 16 gigawatts
+already online, they’re avoiding more than 18 million metric tons
+of greenhouse gas emissions.
+
+Rank: 5
+Chunk ID: 3907
+Page: 26
+RRF Score: 0.027783
+--------------------------------------------------------------------------------
+Improving energy efficiency
+in our supply chain
+The manufacturing of Apple products accounts
+for 59 percent of our gross carbon footprint. To
+address this impact, we collaborate closely with our
+suppliers to prioritize energy reductions. Together,
+we work to use clean energy as efficiently as possible
+at every point in our supply chain, supporting the
+creation of more efficient factories all over the world. The Supplier Energy Efficiency Program, launched
+in 2015, helps our suppliers optimize their energy
+use. Implementing energy efficiencies reduces the
+energy intensity of manufacturing, which translates
+to reduced greenhouse gas emissions. We provide technical and planning support to
+suppliers as they build more energy-efficient
+systems. We support our suppliers by helping them
+recognize optimization opportunities and identify
+solutions through energy assessments.
+
+Rank: 6
+Chunk ID: 3849
+Page: 12
+RRF Score: 0.016129
+--------------------------------------------------------------------------------
+Design and materials
+Designing products and
+manufacturing processes to be
+less carbon intensive through
+thoughtful material selection,
+increased material efficiency,
+greater product energy
+efficiency, the use of recycled
+and renewable materials in our
+products and packaging, and
+enhanced material recovery
+Electricity
+Increasing energy efficiency at
+our facilities and in our supply
+chain, and transitioning the
+electricity in our entire product
+value chain — including
+manufacturing and our
+customers’ product use — to
+100 percent clean electricity
+by 2030
+Direct emissions
+Reducing direct greenhouse
+gas emissions in our facilities
+and our supply chain through
+process innovation, emissions
+abatement, and shifting away
+from fossil fuels
+Carbon removal
+In parallel with our emissions
+reduction efforts, scaling up
+investments in carbon removal
+projects, including nature-based
+solutions that protect and
+restore ecosystems around
+the world
+>75 percent
+emissions reduction
+<25 percent of
+footprint
+
+
+Rank: 7
+Chunk ID: 4119
+Page: 77
+RRF Score: 0.015873
+--------------------------------------------------------------------------------
+• Totals might not add up due to rounding. 1 Apple’s carbon footprint boundary is aligned
+with the Greenhouse Gas (GHG) Protocol
+framework and includes emissions that are
+material and relevant to Apple, where data is
+available. Apple’s carbon footprint includes
+direct scope 1 emissions; indirect scope 2
+emissions from purchased electricity, steam,
+heating, and cooling; and indirect scope 3
+emissions from purchased goods and services,
+transportation and distribution, business travel,
+employee commute, product use, and end of life. 2 Apple is carbon neutral for corporate emissions
+as of April 2020. Beginning in fiscal year 2022,
+we’ve expanded our footprint boundary to
+include scope 3 emissions associated with
+work from home, third-party cloud services,
+electricity transmission and distribution losses,
+and upstream impacts from scope 1 fuels. 3  Emissions from R&D processes and
+refrigerant leaks.
+
+Rank: 8
+Chunk ID: 3843
+Page: 10
+RRF Score: 0.015873
+--------------------------------------------------------------------------------
+Our approach is to identify process emissions across
+our supply chain, like the use of fluorinated gases
+in display and semiconductor manufacturing, and
+launch targeted programs to address these emissions
+in partnership with our suppliers, governments, and
+industry stakeholders. We continue to launch supplier
+programs targeting emissions from manufacturing
+operations and facilities used to produce Apple
+products, like the Supplier Energy Efficiency Program
+launched in 2015 to help our suppliers optimize their
+energy use. Transportation
+In 2023, transporting our products to customers
+accounted for 9 percent of our gross carbon
+footprint. To address the emissions from
+transportation, we’re shifting more product volume
+to shipping modes that are less carbon intensive
+than air transport, such as ocean or rail. Shipping the
+same Apple product by ocean generates 95 percent
+fewer emissions than shipping it by air, based on our
+carbon footprint methodology.
+
+Rank: 9
+Chunk ID: 4189
+Page: 103
+RRF Score: 0.015625
+--------------------------------------------------------------------------------
+Our Findings
+Apex verified the following indicators for Apple’s Fiscal Year 2023 reporting period (September 25, 2022
+through September 30, 2023):
+Parameter Quantity Units Boundary / Protocol
+Clean Energy Use 25.54 Million megawatt
+hours (mMWh)
+Apple suppliers / Apple
+Internal Protocol
+Avoided GHG Emissions 18.51 Million metric tons
+of carbon dioxide
+equivalent
+(mMtCO2e)
+Apple suppliers / Apple
+Internal Protocol
+Operational Capacity 16,552 Megawatts (MWac) Apple suppliers / Apple
+Internal Protocol
+Our Conclusion
+Based on the assurance process and procedures conducted, we conclude that:
+• Nothing has come to our attention to indicate that the reviewed Clean Energy Use, Avoided
+GHG Emissions, and Operational Capacity assertions  within the scope of our verification  are
+inaccurate and the information included therein is not fairly stated and have not been prepared
+in accordance with Apple’s stated protocols for the Supplier Clean Energy Program; and
+• Apple has established appropriate sy
+
+Rank: 10
+Chunk ID: 3900
+Page: 24
+RRF Score: 0.015625
+--------------------------------------------------------------------------------
+Managing energy use and
+efficiency potential
+Designing, operating, and maintaining our
+facilities to reduce our operational impact,
+and auditing across our operations and supply
+chain to drive efficiency by conserving and
+reducing energy use
+Using 100 percent renewable electricity
+for our corporate operations
+Continuing to generate and source the
+electricity for our data centers, retail stores,
+and offices, as we have since January 2018
+Transitioning our supply chain
+to renewable energy
+Making progress toward transitioning our
+entire manufacturing supply chain, as well
+as supporting suppliers in adopting renewable
+energy technologies and helping drive
+environmental action in our suppliers’ regions
+Focusing on product use
+Increasing our products’ energy efficiency
+to drive down emissions from product use,
+and taking steps to address the emissions
+that remain
+Seeking renewable sources
+with positive impact
+Prioritizing energy supply options
+that achieve positive environmental
+and social b
+
+====================================================================================================
+Question ID: TESLA_01
+Document: Tesla
+Question: How much CO2e emissions did Tesla customers avoid in 2023?
+====================================================================================================
+
+Rank: 1
+Chunk ID: 4303
+Page: 10
+RRF Score: 0.032787
+--------------------------------------------------------------------------------
+EV Emissions Avoided Over Time
+10Impact Report 2023
+Each T esla on the Road Avoids
+About 51 T ons o
+f CO2e
+Impact Report 2023 Environment
+Each Tesla on the Road Avoids
+About 51 Tons of C02e
+EV Emissions Avoided Over Time
+(U.S.; mt C02e)
+20
+10
+0
+-10
+-20
+-30
+-40
+-50
+-60
+Manufacturing Phase 1 2 3 4 5 6 7 8 9
+After 17 years of driving, a Tesla vehicle will avoid approximately 51
+metric tons of C02e. Charging EVs becomes greener over time as
+electricity generation becomes cleaner. By comparison, the carbon
+impact of ICE vehicles remains the same every year of use.
+This year, we updated our avoided emissions calculation methodology using a global model with more
+primary GHG emissions data collected from our suppliers.
+10
+- EV Emissions - ICE Emissions - Cumulative Emissions Avoided
+10 11 12 13 14 15 16 17 Years
+
+Rank: 2
+Chunk ID: 4299
+Page: 6
+RRF Score: 0.031514
+--------------------------------------------------------------------------------
+6Impact Report 2023
+In 2023, our customers avoided releasing
+ov
+er  into the
+atmosphere by using our products. ​
+20 million metric tons of CO2e
+20M
+Impact Report 2023 Introduction
+In 2023, our customers avoided releasing
+over 20 million metric tons of C02e into the
+atmosphere by using our products.
+6
+
+Rank: 3
+Chunk ID: 4314
+Page: 21
+RRF Score: 0.031250
+--------------------------------------------------------------------------------
+21Impact Report 2023
+Suited to Every Lifestyle
+13,768
+Average Annual Miles Driven
+Impact Report 2023 Product
+Suited to Every Lifestyle
+Our data show that our customers drive Tesla
+vehicles more than the average vehicle in the U.S.,
+suggesting our customers use their Tesla as their
+primary vehicle.
+Furthermore, Model Y was the best-selling vehicle
+of any kind globally in 2023.
+Average Annual Miles Driven
+(United States)
+13,768
+Model Y
+11,142
+Average Vehicle
+21
+
+Rank: 4
+Chunk ID: 4308
+Page: 15
+RRF Score: 0.031054
+--------------------------------------------------------------------------------
+Generating More Electricity
+Than is Consumed
+15Impact Report 2023
+In 2023, Tesla solar owners generated
+enough zero-emissions electricity to power
+all Tesla locations, including manufacturing,
+support, research, sales, service and
+delivery locations— more than three times.
+
+Rank: 5
+Chunk ID: 4310
+Page: 17
+RRF Score: 0.031025
+--------------------------------------------------------------------------------
+17Impact Report 2023
+More efficient vehicles equals less lifetime energy use.
+Tesla vehicles are among the most efficient EVs built
+to date, meaning they need to be charged less often,
+generate fewer emissions per mile driven and result in
+greater savings for customers. ​ Model Y All-Wheel
+Drive achieves 3.8 EPA miles/kWh—making it the most
+efficient electric SUV ever made. ​
+Our Supercharger network is the largest fast-charging
+network in the world. We are opening our network to
+non-Tesla drivers to further accelerate the transition to
+a sustainable energy economy.
+, achieved through a combination of
+on-site resources and annual renewable matching.
+The global Supercharger network was 100%
+renewable in 2023
+Model Y
+3.8
+EV Powertrain Efficiency
+We Make the Most
+Efficient Electric SUV
+on the Road
+
+Rank: 6
+Chunk ID: 4296
+Page: 3
+RRF Score: 0.029877
+--------------------------------------------------------------------------------
+3Impact Report 2023
+T ackling Climate Change
+Global Greenhouse Gas (GHG) Emissions
+by
+Economic Sector
+31 % 15 % 19 % 6 % 13 %15 %
+Impact Report 2023 Introduction
+Tackling Climate Change
+We are dedicated to solving the problems that
+have a meaningful impact on the emissions from
+GHG-intensive sectors and segments.
+Global Greenhouse Gas (GHG) Emissions
+by Economic Sector
+e Tesla-related sectors
+Electricity/Heat Transportation
+Note: Percentages may not add up to 100% due to rounding.
+Industrial Processes Agriculture, Land Use
+Change and Forestry
+Building
+3
+Other
+
+Rank: 7
+Chunk ID: 4309
+Page: 16
+RRF Score: 0.029572
+--------------------------------------------------------------------------------
+16Impact Report 2023
+Reducing Water
+Consumpt
+ion
+2.48
+Water Use per Vehicle Produced by Tesla
+Is
+Coming Down Over Time
+Impact Report 2023 Environment
+Reducing Water
+Consumption
+We've reduced water use per vehicle by nearly
+25% over the last five years and we achieve one of
+the lowest water withdrawals per vehicle produced
+in the industry.
+Water Use per Vehicle Produced by Tesla
+Is Coming Down Over Time
+m3 of Water per Vehicle Produced
+3.37
+Industry Avg
+(Latest)
+3.27
+Tesla
+(2018)
+2.48
+Tesla
+(2023)
+16
+
+Rank: 8
+Chunk ID: 4313
+Page: 20
+RRF Score: 0.028577
+--------------------------------------------------------------------------------
+We Make Affordable
+Products Tha
+t People Love
+We Make Affordable
+Products That People Love
+Many people are unlikely to buy products just
+because they have a low lifetime carbon
+footprint. They need to be better in every way­
+more affordable, more reliable, safer and more
+fun. We are not just trying to build "green"
+products; we are committed to building the best
+products, period.
+We support our customers with a full ecosystem
+throughout their ownership-from sales through
+delivery and service-to ensure we provide the
+best possible experience.
+8 Connect with a Tesla Advisor to learn more.
+
+Rank: 9
+Chunk ID: 4322
+Page: 28
+RRF Score: 0.028259
+--------------------------------------------------------------------------------
+28Impact Report 2023
+7 .3
+T esla
+59.5
+U.S.
+Setting a High Standard
+for Fir
+e Safety​
+Vehicle Fires per Billion Miles Driven
+Learn more by reading our Vehicle Safety Report
+Impact Report 2023 Product
+Setting a High Standard
+for Fire Safety
+Ensuring that the risk of fire for EVs and energy storage
+products is as low as possible is critical for mass
+adoption. Safety is always our priority and we continue to
+review, test and update our safety requirements and
+procedures ahead of industry standards.
+Our latest data show that vehicle fires for Tesla vehicles
+are eight-times less likely than the U.S. average.
+Tesla
+7.3
+Vehicle Fires per Billion Miles Driven
+2022
+U.S.
+59.5
+28
+
+Rank: 10
+Chunk ID: 4319
+Page: 25
+RRF Score: 0.027810
+--------------------------------------------------------------------------------
+38Impact Report 2023
+T esla's Safety Score Be ta
+Incentivizes Safer Driving
+25
+Collision Rate
+Safer Driving, Higher Safety Scores,
+Fe
+wer Collisions
+Impact Report 2023 Product
+Tes la's Safety ScoreBeta
+lncentivizes Safer Driving
+Tesla vehicles are engineered to be some of the
+safest in the world.
+We believe the best crash is no crash and are focused
+on enhancing avoidance mitigations and active
+safety improvements in our vehicles. We also
+incentivize safe driving through our Safety ScoreBeta
+in the Tesla Insurance program. Safer driving-based
+on actual driving behavior-leads to a better score,
+fewer collisions and lower premiums.
+All our safety features come standard in all Tesla
+vehicles, and safety is enhanced when driver-assist
+technologies are engaged.
+Safer Driving, Higher Safety Scores,
+Fewer Collisions
+Safety Score 8eta
+91-100
+81-90
+71-80
+61-70
+0-60
+Collision Rate
+0
+25
+
+====================================================================================================
+Question ID: TESLA_02
+Document: Tesla
+Question: How does Tesla contribute to reducing greenhouse gas emissions?
+====================================================================================================
+
+Rank: 1
+Chunk ID: 4309
+Page: 16
+RRF Score: 0.032522
+--------------------------------------------------------------------------------
+16Impact Report 2023
+Reducing Water
+Consumpt
+ion
+2.48
+Water Use per Vehicle Produced by Tesla
+Is
+Coming Down Over Time
+Impact Report 2023 Environment
+Reducing Water
+Consumption
+We've reduced water use per vehicle by nearly
+25% over the last five years and we achieve one of
+the lowest water withdrawals per vehicle produced
+in the industry.
+Water Use per Vehicle Produced by Tesla
+Is Coming Down Over Time
+m3 of Water per Vehicle Produced
+3.37
+Industry Avg
+(Latest)
+3.27
+Tesla
+(2018)
+2.48
+Tesla
+(2023)
+16
+
+Rank: 2
+Chunk ID: 4296
+Page: 3
+RRF Score: 0.031545
+--------------------------------------------------------------------------------
+3Impact Report 2023
+T ackling Climate Change
+Global Greenhouse Gas (GHG) Emissions
+by
+Economic Sector
+31 % 15 % 19 % 6 % 13 %15 %
+Impact Report 2023 Introduction
+Tackling Climate Change
+We are dedicated to solving the problems that
+have a meaningful impact on the emissions from
+GHG-intensive sectors and segments.
+Global Greenhouse Gas (GHG) Emissions
+by Economic Sector
+e Tesla-related sectors
+Electricity/Heat Transportation
+Note: Percentages may not add up to 100% due to rounding.
+Industrial Processes Agriculture, Land Use
+Change and Forestry
+Building
+3
+Other
+
+Rank: 3
+Chunk ID: 4303
+Page: 10
+RRF Score: 0.031054
+--------------------------------------------------------------------------------
+EV Emissions Avoided Over Time
+10Impact Report 2023
+Each T esla on the Road Avoids
+About 51 T ons o
+f CO2e
+Impact Report 2023 Environment
+Each Tesla on the Road Avoids
+About 51 Tons of C02e
+EV Emissions Avoided Over Time
+(U.S.; mt C02e)
+20
+10
+0
+-10
+-20
+-30
+-40
+-50
+-60
+Manufacturing Phase 1 2 3 4 5 6 7 8 9
+After 17 years of driving, a Tesla vehicle will avoid approximately 51
+metric tons of C02e. Charging EVs becomes greener over time as
+electricity generation becomes cleaner. By comparison, the carbon
+impact of ICE vehicles remains the same every year of use.
+This year, we updated our avoided emissions calculation methodology using a global model with more
+primary GHG emissions data collected from our suppliers.
+10
+- EV Emissions - ICE Emissions - Cumulative Emissions Avoided
+10 11 12 13 14 15 16 17 Years
+
+Rank: 4
+Chunk ID: 4310
+Page: 17
+RRF Score: 0.031010
+--------------------------------------------------------------------------------
+17Impact Report 2023
+More efficient vehicles equals less lifetime energy use.
+Tesla vehicles are among the most efficient EVs built
+to date, meaning they need to be charged less often,
+generate fewer emissions per mile driven and result in
+greater savings for customers. ​ Model Y All-Wheel
+Drive achieves 3.8 EPA miles/kWh—making it the most
+efficient electric SUV ever made. ​
+Our Supercharger network is the largest fast-charging
+network in the world. We are opening our network to
+non-Tesla drivers to further accelerate the transition to
+a sustainable energy economy.
+, achieved through a combination of
+on-site resources and annual renewable matching.
+The global Supercharger network was 100%
+renewable in 2023
+Model Y
+3.8
+EV Powertrain Efficiency
+We Make the Most
+Efficient Electric SUV
+on the Road
+
+Rank: 5
+Chunk ID: 4308
+Page: 15
+RRF Score: 0.030366
+--------------------------------------------------------------------------------
+Generating More Electricity
+Than is Consumed
+15Impact Report 2023
+In 2023, Tesla solar owners generated
+enough zero-emissions electricity to power
+all Tesla locations, including manufacturing,
+support, research, sales, service and
+delivery locations— more than three times.
+
+Rank: 6
+Chunk ID: 4307
+Page: 14
+RRF Score: 0.029387
+--------------------------------------------------------------------------------
+14Impact Report 2023
+We Build Efficient Factories
+Reducing energy
+consumpt
+ion
+35  %
+Sourcing
+rene
+wable energy
+100  %
+Dynamic controls for
+energy efficienc
+y
+49  %
+Impact Report 2023 Environment
+We Build Efficient Factories
+We build our factories to limit waste, water usage and
+energy consumption. With each new Gigafactory, we
+aim to manufacture our products more sustainably.
+Where we can't reduce energy consumption, we source
+renewables as much as possible.
+Reducing energy
+consumption
+%
+less energy used per vehicle
+produced in Shanghai vs. Fremont
+Dynamic controls for
+energy efficiency
+%
+•
+of total HVAC systems at Gigafactory Nevada
+run by dynamic controls (+100% YoY)
+14
+
+Rank: 7
+Chunk ID: 4319
+Page: 25
+RRF Score: 0.028958
+--------------------------------------------------------------------------------
+38Impact Report 2023
+T esla's Safety Score Be ta
+Incentivizes Safer Driving
+25
+Collision Rate
+Safer Driving, Higher Safety Scores,
+Fe
+wer Collisions
+Impact Report 2023 Product
+Tes la's Safety ScoreBeta
+lncentivizes Safer Driving
+Tesla vehicles are engineered to be some of the
+safest in the world.
+We believe the best crash is no crash and are focused
+on enhancing avoidance mitigations and active
+safety improvements in our vehicles. We also
+incentivize safe driving through our Safety ScoreBeta
+in the Tesla Insurance program. Safer driving-based
+on actual driving behavior-leads to a better score,
+fewer collisions and lower premiums.
+All our safety features come standard in all Tesla
+vehicles, and safety is enhanced when driver-assist
+technologies are engaged.
+Safer Driving, Higher Safety Scores,
+Fewer Collisions
+Safety Score 8eta
+91-100
+81-90
+71-80
+61-70
+0-60
+Collision Rate
+0
+25
+
+Rank: 8
+Chunk ID: 4322
+Page: 28
+RRF Score: 0.028790
+--------------------------------------------------------------------------------
+28Impact Report 2023
+7 .3
+T esla
+59.5
+U.S.
+Setting a High Standard
+for Fir
+e Safety​
+Vehicle Fires per Billion Miles Driven
+Learn more by reading our Vehicle Safety Report
+Impact Report 2023 Product
+Setting a High Standard
+for Fire Safety
+Ensuring that the risk of fire for EVs and energy storage
+products is as low as possible is critical for mass
+adoption. Safety is always our priority and we continue to
+review, test and update our safety requirements and
+procedures ahead of industry standards.
+Our latest data show that vehicle fires for Tesla vehicles
+are eight-times less likely than the U.S. average.
+Tesla
+7.3
+Vehicle Fires per Billion Miles Driven
+2022
+U.S.
+59.5
+28
+
+Rank: 9
+Chunk ID: 4314
+Page: 21
+RRF Score: 0.028571
+--------------------------------------------------------------------------------
+21Impact Report 2023
+Suited to Every Lifestyle
+13,768
+Average Annual Miles Driven
+Impact Report 2023 Product
+Suited to Every Lifestyle
+Our data show that our customers drive Tesla
+vehicles more than the average vehicle in the U.S.,
+suggesting our customers use their Tesla as their
+primary vehicle.
+Furthermore, Model Y was the best-selling vehicle
+of any kind globally in 2023.
+Average Annual Miles Driven
+(United States)
+13,768
+Model Y
+11,142
+Average Vehicle
+21
+
+Rank: 10
+Chunk ID: 4301
+Page: 9
+RRF Score: 0.027598
+--------------------------------------------------------------------------------
+9Impact Report 2023
+An ambitious stance on GHG emissions reduction is
+necessar
+y to continue moving the world toward a
+sustainable energy economy. While we have made
+progress in reducing our emissions intensity in the
+near term and made meaningful progress on
+building a plan to achieve net-zero emissions as
+soon as possible, there remains work to do to
+finalize this plan. Our goal is to set a target that is both meaningful
+and thoughtful. When we talk about our net-zero
+ambitions, this includes the full product lifecycle
+from mining and production through use and end-
+of-life recycling. In addition, we aim to transition our operational
+electricity load to 100% renewables well before we
+achieve our net-zero emissions goal and to continue
+matching our Supercharger electricity load annually
+with renewable electricity.
+
+====================================================================================================
+Question ID: TESLA_03
+Document: Tesla
+Question: What is Tesla's approach to sustainable manufacturing?
+====================================================================================================
+
+Rank: 1
+Chunk ID: 4310
+Page: 17
+RRF Score: 0.030835
+--------------------------------------------------------------------------------
+17Impact Report 2023
+More efficient vehicles equals less lifetime energy use.
+Tesla vehicles are among the most efficient EVs built
+to date, meaning they need to be charged less often,
+generate fewer emissions per mile driven and result in
+greater savings for customers. ​ Model Y All-Wheel
+Drive achieves 3.8 EPA miles/kWh—making it the most
+efficient electric SUV ever made. ​
+Our Supercharger network is the largest fast-charging
+network in the world. We are opening our network to
+non-Tesla drivers to further accelerate the transition to
+a sustainable energy economy.
+, achieved through a combination of
+on-site resources and annual renewable matching.
+The global Supercharger network was 100%
+renewable in 2023
+Model Y
+3.8
+EV Powertrain Efficiency
+We Make the Most
+Efficient Electric SUV
+on the Road
+
+Rank: 2
+Chunk ID: 4307
+Page: 14
+RRF Score: 0.030798
+--------------------------------------------------------------------------------
+14Impact Report 2023
+We Build Efficient Factories
+Reducing energy
+consumpt
+ion
+35  %
+Sourcing
+rene
+wable energy
+100  %
+Dynamic controls for
+energy efficienc
+y
+49  %
+Impact Report 2023 Environment
+We Build Efficient Factories
+We build our factories to limit waste, water usage and
+energy consumption. With each new Gigafactory, we
+aim to manufacture our products more sustainably.
+Where we can't reduce energy consumption, we source
+renewables as much as possible.
+Reducing energy
+consumption
+%
+less energy used per vehicle
+produced in Shanghai vs. Fremont
+Dynamic controls for
+energy efficiency
+%
+•
+of total HVAC systems at Gigafactory Nevada
+run by dynamic controls (+100% YoY)
+14
+
+Rank: 3
+Chunk ID: 4295
+Page: 2
+RRF Score: 0.029762
+--------------------------------------------------------------------------------
+Our mission is to accelerate
+the world’
+s transition to
+sustainable energy.
+Our mission is to accelerate
+the world's transition to
+sustainable energy.
+To accomplish our mission, we need to design
+products that are far superior to their fossil fuel
+alternatives in every way, source and manufacture
+them as sustainably as possible and sell as many
+of them as we can.
+We believe the best way to do this is by offering
+an ecosystem of products that comprehensively
+addresses our world's clean energy and
+transportation needs.
+To learn more, view our full 2023 Impact Report.
+
+Rank: 4
+Chunk ID: 4304
+Page: 11
+RRF Score: 0.029643
+--------------------------------------------------------------------------------
+A Sustainable Energy Economy
+Requires Less Mining and Raw
+Material Extraction
+11Impact Report 2023
+Current Mining Extraction vs. Fully Sustainable Economy
+18
+All Other Materials Fossil Fuel Extraction Sustainable Economy Materials (Peak Demand)
+50
+3
+50
+Envir:onment
+
+Rank: 5
+Chunk ID: 4301
+Page: 9
+RRF Score: 0.028850
+--------------------------------------------------------------------------------
+9Impact Report 2023
+An ambitious stance on GHG emissions reduction is
+necessar
+y to continue moving the world toward a
+sustainable energy economy. While we have made
+progress in reducing our emissions intensity in the
+near term and made meaningful progress on
+building a plan to achieve net-zero emissions as
+soon as possible, there remains work to do to
+finalize this plan. Our goal is to set a target that is both meaningful
+and thoughtful. When we talk about our net-zero
+ambitions, this includes the full product lifecycle
+from mining and production through use and end-
+of-life recycling. In addition, we aim to transition our operational
+electricity load to 100% renewables well before we
+achieve our net-zero emissions goal and to continue
+matching our Supercharger electricity load annually
+with renewable electricity.
+
+Rank: 6
+Chunk ID: 4300
+Page: 8
+RRF Score: 0.028778
+--------------------------------------------------------------------------------
+Minimizing Our
+Envir
+onmental Footprint
+Minimizing Our
+Environmental Footprint
+Unlike ICE vehicles, it is possible to fully
+decarbonize the manufacturing and lifetime use
+of EVs.
+Electric vehicles and sustainable energy
+products have a far better environmental impact
+than fossil fuel alternatives. This includes the full
+lifecycle: raw material mining, manufacturing,
+product use and disposal.
+To learn more, view the Environment section of our
+full 2023 Impact Report.
+
+Rank: 7
+Chunk ID: 4302
+Page: 9
+RRF Score: 0.028543
+--------------------------------------------------------------------------------
+T esla Strives to Achieve
+Net-Zer
+o GHG Emissions
+Impact Report 2023 Environment
+Tes la Strives to Achieve
+Net-Zero GHG Emissions
+An ambitious stance on GHG emissions reduction is
+necessary to continue moving the world toward a
+sustainable energy economy. While we have made
+progress in reducing our emissions intensity in the
+near term and made meaningful progress on
+building a plan to achieve net-zero emissions as
+soon as possible, there remains work to do to
+finalize this plan. Our goal is to set a target that is both meaningful
+and thoughtful. When we talk about our net-zero
+ambitions, this includes the full product lifecycle
+from mining and production through use and end­
+of-life recycling. In addition, we aim to transition our operational
+electricity load to 100% renewables well before we
+achieve our net-zero emissions goal and to continue
+matching our Supercharger electricity load annually
+with renewable electricity. 9
+
+Rank: 8
+Chunk ID: 4305
+Page: 12
+RRF Score: 0.028125
+--------------------------------------------------------------------------------
+12Impact Report 2023
+We Start by Sourcing
+Sustainably
+Impact Report 2023 Environment
+We Start by Sourcing
+Sustainably
+0
+We recycle as much as possible and,
+over time, recycling will increasingly
+help reduce raw material extraction
+We prioritize working with our suppliers to reduce
+supply chain emissions and other adverse impacts at
+critical hotspots.
+For the most GHG emission-intensive areas in our supply
+chain, we work directly with suppliers to develop strict
+on-site reduction plans. This includes projects like
+increasing renewable energy usage and implementing
+more efficient processes. We also collected more GHG
+data than ever before directly from suppliers to inform
+this decarbonization.
+To learn more, view the Supply Chain section of our
+full 2023 Impact Report.
+12
+
+Rank: 9
+Chunk ID: 4329
+Page: 35
+RRF Score: 0.026743
+--------------------------------------------------------------------------------
+We maintain high standards
+for human righ
+ts and dignity
+in our supply chain​
+35Impact Report 2023
+3,645156
+Impact Report 2023 People & Community
+We Maintain High Standards
+for Human Rights and Dignity
+in Our Supply Chain
+Our approach to people also applies to our suppliers
+and other partners. We take any allegations seriously
+and work diligently to uphold respect for freely
+chosen employment.
+In 2023, we invested more human and legal resources
+than ever before to combat forced and child labor in our
+supply chain. We also collaborated with suppliers to
+remedy harm in the interiors, battery, accessories and
+aluminum supply chains.
+156
+suppliers audited to identify indicators of
+forced labor or human rights abuses
+3,645
+workers interviewed
+in our supply chain
+35
+
+Rank: 10
+Chunk ID: 4313
+Page: 20
+RRF Score: 0.016393
+--------------------------------------------------------------------------------
+We Make Affordable
+Products Tha
+t People Love
+We Make Affordable
+Products That People Love
+Many people are unlikely to buy products just
+because they have a low lifetime carbon
+footprint. They need to be better in every way­
+more affordable, more reliable, safer and more
+fun. We are not just trying to build "green"
+products; we are committed to building the best
+products, period.
+We support our customers with a full ecosystem
+throughout their ownership-from sales through
+delivery and service-to ensure we provide the
+best possible experience.
+8 Connect with a Tesla Advisor to learn more.
+
+====================================================================================================
+Question ID: TESLA_04
+Document: Tesla
+Question: How does Tesla's energy storage business support the transition to sustainable energy?
+====================================================================================================
+
+Rank: 1
+Chunk ID: 4310
+Page: 17
+RRF Score: 0.032002
+--------------------------------------------------------------------------------
+17Impact Report 2023
+More efficient vehicles equals less lifetime energy use.
+Tesla vehicles are among the most efficient EVs built
+to date, meaning they need to be charged less often,
+generate fewer emissions per mile driven and result in
+greater savings for customers. ​ Model Y All-Wheel
+Drive achieves 3.8 EPA miles/kWh—making it the most
+efficient electric SUV ever made. ​
+Our Supercharger network is the largest fast-charging
+network in the world. We are opening our network to
+non-Tesla drivers to further accelerate the transition to
+a sustainable energy economy.
+, achieved through a combination of
+on-site resources and annual renewable matching.
+The global Supercharger network was 100%
+renewable in 2023
+Model Y
+3.8
+EV Powertrain Efficiency
+We Make the Most
+Efficient Electric SUV
+on the Road
+
+Rank: 2
+Chunk ID: 4295
+Page: 2
+RRF Score: 0.030886
+--------------------------------------------------------------------------------
+Our mission is to accelerate
+the world’
+s transition to
+sustainable energy.
+Our mission is to accelerate
+the world's transition to
+sustainable energy.
+To accomplish our mission, we need to design
+products that are far superior to their fossil fuel
+alternatives in every way, source and manufacture
+them as sustainably as possible and sell as many
+of them as we can.
+We believe the best way to do this is by offering
+an ecosystem of products that comprehensively
+addresses our world's clean energy and
+transportation needs.
+To learn more, view our full 2023 Impact Report.
+
+Rank: 3
+Chunk ID: 4307
+Page: 14
+RRF Score: 0.029857
+--------------------------------------------------------------------------------
+14Impact Report 2023
+We Build Efficient Factories
+Reducing energy
+consumpt
+ion
+35  %
+Sourcing
+rene
+wable energy
+100  %
+Dynamic controls for
+energy efficienc
+y
+49  %
+Impact Report 2023 Environment
+We Build Efficient Factories
+We build our factories to limit waste, water usage and
+energy consumption. With each new Gigafactory, we
+aim to manufacture our products more sustainably.
+Where we can't reduce energy consumption, we source
+renewables as much as possible.
+Reducing energy
+consumption
+%
+less energy used per vehicle
+produced in Shanghai vs. Fremont
+Dynamic controls for
+energy efficiency
+%
+•
+of total HVAC systems at Gigafactory Nevada
+run by dynamic controls (+100% YoY)
+14
+
+Rank: 4
+Chunk ID: 4333
+Page: 38
+RRF Score: 0.029727
+--------------------------------------------------------------------------------
+We’re building a world  powered
+and transported by
+batteries
+by solar energy running on
+electric vehicles.
+Give us feedback
+ImpactReport@Tesla.com
+
+Rank: 5
+Chunk ID: 4300
+Page: 8
+RRF Score: 0.029437
+--------------------------------------------------------------------------------
+Minimizing Our
+Envir
+onmental Footprint
+Minimizing Our
+Environmental Footprint
+Unlike ICE vehicles, it is possible to fully
+decarbonize the manufacturing and lifetime use
+of EVs.
+Electric vehicles and sustainable energy
+products have a far better environmental impact
+than fossil fuel alternatives. This includes the full
+lifecycle: raw material mining, manufacturing,
+product use and disposal.
+To learn more, view the Environment section of our
+full 2023 Impact Report.
+
+Rank: 6
+Chunk ID: 4323
+Page: 29
+RRF Score: 0.029324
+--------------------------------------------------------------------------------
+29Impact Report 2023
+Reliable Energy That’s
+A
+ffordable
+Our energy products can serve many purposes,
+including r
+educing emissions, helping to prevent grid
+outages and acting as backup power if the grid does
+go down. Keeping the grid up means keeping our
+economy functioning, from household appliances to
+factories to life-saving machinery at hospitals.
+We are committed to reducing the cost of our
+products to improve access and foster mass
+adoption. As costs continue to decline, more
+customers will be able to financially benefit from
+turning to renewable energy.
+
+Rank: 7
+Chunk ID: 4308
+Page: 15
+RRF Score: 0.029031
+--------------------------------------------------------------------------------
+Generating More Electricity
+Than is Consumed
+15Impact Report 2023
+In 2023, Tesla solar owners generated
+enough zero-emissions electricity to power
+all Tesla locations, including manufacturing,
+support, research, sales, service and
+delivery locations— more than three times.
+
+Rank: 8
+Chunk ID: 4304
+Page: 11
+RRF Score: 0.028814
+--------------------------------------------------------------------------------
+A Sustainable Energy Economy
+Requires Less Mining and Raw
+Material Extraction
+11Impact Report 2023
+Current Mining Extraction vs. Fully Sustainable Economy
+18
+All Other Materials Fossil Fuel Extraction Sustainable Economy Materials (Peak Demand)
+50
+3
+50
+Envir:onment
+
+Rank: 9
+Chunk ID: 4301
+Page: 9
+RRF Score: 0.028783
+--------------------------------------------------------------------------------
+9Impact Report 2023
+An ambitious stance on GHG emissions reduction is
+necessar
+y to continue moving the world toward a
+sustainable energy economy. While we have made
+progress in reducing our emissions intensity in the
+near term and made meaningful progress on
+building a plan to achieve net-zero emissions as
+soon as possible, there remains work to do to
+finalize this plan. Our goal is to set a target that is both meaningful
+and thoughtful. When we talk about our net-zero
+ambitions, this includes the full product lifecycle
+from mining and production through use and end-
+of-life recycling. In addition, we aim to transition our operational
+electricity load to 100% renewables well before we
+achieve our net-zero emissions goal and to continue
+matching our Supercharger electricity load annually
+with renewable electricity.
+
+Rank: 10
+Chunk ID: 4297
+Page: 4
+RRF Score: 0.028778
+--------------------------------------------------------------------------------
+4Impact Report 2023
+We Make Products That
+Displace Fossil Fuel Alt
+ernatives
+Impact Report 2023 Introduction
+We Make Products That
+Displace Fossil Fuel Alternatives
+We design and manufacture a fully integrated
+ecosystem for energy and transportation. Our
+products work together to maximize their impact.
+)
+Solar Energy Storage
+Autobidder
+Battery Cells
+Charging
+Maximizing Utilization
+Through Software
+4
+Electric Vehicles Robotaxi
+1
+Full Self-Driving
+
+====================================================================================================
+Question ID: TESLA_05
+Document: Tesla
+Question: What environmental benefits does Tesla associate with its electric vehicles?
+====================================================================================================
+
+Rank: 1
+Chunk ID: 4310
+Page: 17
+RRF Score: 0.032522
+--------------------------------------------------------------------------------
+17Impact Report 2023
+More efficient vehicles equals less lifetime energy use.
+Tesla vehicles are among the most efficient EVs built
+to date, meaning they need to be charged less often,
+generate fewer emissions per mile driven and result in
+greater savings for customers. ​ Model Y All-Wheel
+Drive achieves 3.8 EPA miles/kWh—making it the most
+efficient electric SUV ever made. ​
+Our Supercharger network is the largest fast-charging
+network in the world. We are opening our network to
+non-Tesla drivers to further accelerate the transition to
+a sustainable energy economy.
+, achieved through a combination of
+on-site resources and annual renewable matching.
+The global Supercharger network was 100%
+renewable in 2023
+Model Y
+3.8
+EV Powertrain Efficiency
+We Make the Most
+Efficient Electric SUV
+on the Road
+
+Rank: 2
+Chunk ID: 4303
+Page: 10
+RRF Score: 0.032002
+--------------------------------------------------------------------------------
+EV Emissions Avoided Over Time
+10Impact Report 2023
+Each T esla on the Road Avoids
+About 51 T ons o
+f CO2e
+Impact Report 2023 Environment
+Each Tesla on the Road Avoids
+About 51 Tons of C02e
+EV Emissions Avoided Over Time
+(U.S.; mt C02e)
+20
+10
+0
+-10
+-20
+-30
+-40
+-50
+-60
+Manufacturing Phase 1 2 3 4 5 6 7 8 9
+After 17 years of driving, a Tesla vehicle will avoid approximately 51
+metric tons of C02e. Charging EVs becomes greener over time as
+electricity generation becomes cleaner. By comparison, the carbon
+impact of ICE vehicles remains the same every year of use.
+This year, we updated our avoided emissions calculation methodology using a global model with more
+primary GHG emissions data collected from our suppliers.
+10
+- EV Emissions - ICE Emissions - Cumulative Emissions Avoided
+10 11 12 13 14 15 16 17 Years
+
+Rank: 3
+Chunk ID: 4308
+Page: 15
+RRF Score: 0.031545
+--------------------------------------------------------------------------------
+Generating More Electricity
+Than is Consumed
+15Impact Report 2023
+In 2023, Tesla solar owners generated
+enough zero-emissions electricity to power
+all Tesla locations, including manufacturing,
+support, research, sales, service and
+delivery locations— more than three times.
+
+Rank: 4
+Chunk ID: 4300
+Page: 8
+RRF Score: 0.031250
+--------------------------------------------------------------------------------
+Minimizing Our
+Envir
+onmental Footprint
+Minimizing Our
+Environmental Footprint
+Unlike ICE vehicles, it is possible to fully
+decarbonize the manufacturing and lifetime use
+of EVs.
+Electric vehicles and sustainable energy
+products have a far better environmental impact
+than fossil fuel alternatives. This includes the full
+lifecycle: raw material mining, manufacturing,
+product use and disposal.
+To learn more, view the Environment section of our
+full 2023 Impact Report.
+
+Rank: 5
+Chunk ID: 4309
+Page: 16
+RRF Score: 0.030090
+--------------------------------------------------------------------------------
+16Impact Report 2023
+Reducing Water
+Consumpt
+ion
+2.48
+Water Use per Vehicle Produced by Tesla
+Is
+Coming Down Over Time
+Impact Report 2023 Environment
+Reducing Water
+Consumption
+We've reduced water use per vehicle by nearly
+25% over the last five years and we achieve one of
+the lowest water withdrawals per vehicle produced
+in the industry.
+Water Use per Vehicle Produced by Tesla
+Is Coming Down Over Time
+m3 of Water per Vehicle Produced
+3.37
+Industry Avg
+(Latest)
+3.27
+Tesla
+(2018)
+2.48
+Tesla
+(2023)
+16
+
+Rank: 6
+Chunk ID: 4333
+Page: 38
+RRF Score: 0.029572
+--------------------------------------------------------------------------------
+We’re building a world  powered
+and transported by
+batteries
+by solar energy running on
+electric vehicles.
+Give us feedback
+ImpactReport@Tesla.com
+
+Rank: 7
+Chunk ID: 4314
+Page: 21
+RRF Score: 0.029469
+--------------------------------------------------------------------------------
+21Impact Report 2023
+Suited to Every Lifestyle
+13,768
+Average Annual Miles Driven
+Impact Report 2023 Product
+Suited to Every Lifestyle
+Our data show that our customers drive Tesla
+vehicles more than the average vehicle in the U.S.,
+suggesting our customers use their Tesla as their
+primary vehicle.
+Furthermore, Model Y was the best-selling vehicle
+of any kind globally in 2023.
+Average Annual Miles Driven
+(United States)
+13,768
+Model Y
+11,142
+Average Vehicle
+21
+
+Rank: 8
+Chunk ID: 4322
+Page: 28
+RRF Score: 0.029211
+--------------------------------------------------------------------------------
+28Impact Report 2023
+7 .3
+T esla
+59.5
+U.S.
+Setting a High Standard
+for Fir
+e Safety​
+Vehicle Fires per Billion Miles Driven
+Learn more by reading our Vehicle Safety Report
+Impact Report 2023 Product
+Setting a High Standard
+for Fire Safety
+Ensuring that the risk of fire for EVs and energy storage
+products is as low as possible is critical for mass
+adoption. Safety is always our priority and we continue to
+review, test and update our safety requirements and
+procedures ahead of industry standards.
+Our latest data show that vehicle fires for Tesla vehicles
+are eight-times less likely than the U.S. average.
+Tesla
+7.3
+Vehicle Fires per Billion Miles Driven
+2022
+U.S.
+59.5
+28
+
+Rank: 9
+Chunk ID: 4319
+Page: 25
+RRF Score: 0.029211
+--------------------------------------------------------------------------------
+38Impact Report 2023
+T esla's Safety Score Be ta
+Incentivizes Safer Driving
+25
+Collision Rate
+Safer Driving, Higher Safety Scores,
+Fe
+wer Collisions
+Impact Report 2023 Product
+Tes la's Safety ScoreBeta
+lncentivizes Safer Driving
+Tesla vehicles are engineered to be some of the
+safest in the world.
+We believe the best crash is no crash and are focused
+on enhancing avoidance mitigations and active
+safety improvements in our vehicles. We also
+incentivize safe driving through our Safety ScoreBeta
+in the Tesla Insurance program. Safer driving-based
+on actual driving behavior-leads to a better score,
+fewer collisions and lower premiums.
+All our safety features come standard in all Tesla
+vehicles, and safety is enhanced when driver-assist
+technologies are engaged.
+Safer Driving, Higher Safety Scores,
+Fewer Collisions
+Safety Score 8eta
+91-100
+81-90
+71-80
+61-70
+0-60
+Collision Rate
+0
+25
+
+Rank: 10
+Chunk ID: 4297
+Page: 4
+RRF Score: 0.028006
+--------------------------------------------------------------------------------
+4Impact Report 2023
+We Make Products That
+Displace Fossil Fuel Alt
+ernatives
+Impact Report 2023 Introduction
+We Make Products That
+Displace Fossil Fuel Alternatives
+We design and manufacture a fully integrated
+ecosystem for energy and transportation. Our
+products work together to maximize their impact.
+)
+Solar Energy Storage
+Autobidder
+Battery Cells
+Charging
+Maximizing Utilization
+Through Software
+4
+Electric Vehicles Robotaxi
+1
+Full Self-Driving
+
+====================================================================================================
+Question ID: MICROSOFT_01
+Document: Microsoft
+Question: What were Microsoft's major business highlights in fiscal year 2024?
+====================================================================================================
+
+Rank: 1
+Chunk ID: 4457
+Page: 24
+RRF Score: 0.030798
+--------------------------------------------------------------------------------
+Highlights from fiscal year 2024 compared with fiscal year 2023 included:
+Microsoft Cloud revenue increased 23% to $137.4 billion. Office Commercial products and cloud services revenue increased 14% driven by Office 365 Commercial growth of 16%. Office Consumer products and cloud services revenue increased 4% and Microsoft 365 Consumer subscribers grew to
+82.5 million. LinkedIn revenue increased 9%. Dynamics products and cloud services revenue increased 19% driven by Dynamics 365 growth of 24%. Server products and cloud services revenue increased 22% driven by Azure and other cloud services growth of 30%. Windows revenue increased 8% with Windows original equipment manufacturer licensing (“Windows OEM”) revenue
+growth of 7% and Windows Commercial products and cloud services revenue growth of 11%. Devices revenue decreased 15%. Xbox content and services revenue increased 50% driven by 44 points of net impact from the Activision Blizzard Inc. (“Activision Blizzard”) acquisition.
+
+Rank: 2
+Chunk ID: 4464
+Page: 25
+RRF Score: 0.029572
+--------------------------------------------------------------------------------
+The metrics are disclosed in the
+MD&A or the Notes to Financial Statements. Financial metrics are calculated based on financial results prepared in accordance
+with accounting principles generally accepted in the United States of America (“GAAP”), and growth comparisons relate to the
+corresponding period of last fiscal year. In the first quarter of fiscal year 2024, we made updates to the presentation and method of calculation for certain metrics,
+revising our Microsoft Cloud revenue metric to include revenue growth and expanding our Microsoft 365 Consumer subscribers
+metric to include Microsoft 365 Basic subscribers, aligning with how we manage our business. Commercial
+Our commercial business primarily consists of Server products and cloud services, Office Commercial, Windows Commercial, the
+commercial portion of LinkedIn, Enterprise and partner services, and Dynamics.
+
+Rank: 3
+Chunk ID: 4647
+Page: 71
+RRF Score: 0.027364
+--------------------------------------------------------------------------------
+Our Microsoft Cloud revenue, which includes Azure and other cloud services, Office 365 Commercial, the commercial portion of
+LinkedIn, Dynamics 365, and other commercial cloud properties, was $137.4 billion, $111.6 billion, and $91.4 billion in fiscal years
+(a)
+Includes billings to OEMs and certain multinational organizations because of the nature of these businesses and the
+impracticability of determining the geographic source of the revenue. (a)
+Annual Report 2024
+shareholder letter
+11/22/26, 5:43 PM Microsoft 2024 Annual Report
+https://www.microsoft.com/investor/reports/ar24/?utm_source=chatgpt.com 71/79
+
+Rank: 4
+Chunk ID: 4455
+Page: 23
+RRF Score: 0.016393
+--------------------------------------------------------------------------------
+MD&A is provided as a
+supplement to, and should be read in conjunction with, our consolidated financial statements and the accompanying Notes to
+Financial Statements. This section generally discusses the results of our operations for the year ended June 30, 2024 compared
+to the year ended June 30, 2023. For a discussion of the year ended June 30, 2023 compared to the year ended June 30, 2022,
+please refer to “Management’s Discussion and Analysis of Financial Condition and Results of Operations” in our Annual Report
+on Form 10-K for the year ended June 30, 2023. OVERVIEW
+Microsoft is a technology company committed to making digital technology and artificial intelligence (“AI”) available broadly
+and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more. We
+create platforms and tools, powered by AI, that deliver innovative solutions that meet the evolving needs of our customers.
+
+Rank: 5
+Chunk ID: 4474
+Page: 28
+RRF Score: 0.016393
+--------------------------------------------------------------------------------
+$ $
+$ $
+$ $
+Total 245,122 211,915 16%
+Operating Income
+Productivity and Business Processes 40,540 34,189 19%
+Intelligent Cloud 49,584 37,884 31%
+More Personal Computing 19,309 16,450 17%
+Total 109,433 88,523 24%
+Reportable Segments
+Fiscal Year 2024 Compared with Fiscal Year 2023
+Productivity and Business Processes
+Revenue increased $8.5 billion or 12%. Office Commercial products and cloud services revenue increased $5.8 billion or 14%. Office 365 Commercial revenue
+grew 16% with seat growth of 7%, driven by small and medium business and frontline worker offerings, as well as growth
+in revenue per user. Office Commercial products revenue declined 16% driven by continued customer shift to cloud
+offerings. Office Consumer products and cloud services revenue increased $237 million or 4%. Microsoft 365 Consumer subscribers
+grew 10% to 82.5 million.
+
+Rank: 6
+Chunk ID: 4335
+Page: 2
+RRF Score: 0.016129
+--------------------------------------------------------------------------------
+Satya Nadella
+Chairman and Chief Executive Officer
+Dear shareholders, colleagues, customers, and partners:
+Fiscal year 2024 was a pivotal year for Microsoft. We entered our 50th year as a company and the second year of the AI platform
+shift. With these milestones, I’ve found myself reflecting on how Microsoft has remained a consequential company decade after
+decade in an industry with no franchise value. And I realize that it’s because—time and time again, when tech paradigms have
+shifted—we have seized the opportunity to reinvent ourselves to stay relevant to our customers, our partners, and our
+employees. And that’s what we are doing again today. Microsoft has been a platform and tools company from the start. We were founded in 1975 with a belief in creating technology
+that would enable others to create their own. And, nearly 50 years later, this belief remains at the heart of our mission to
+empower every person and every organization on the planet to achieve more.
+
+Rank: 7
+Chunk ID: 4638
+Page: 69
+RRF Score: 0.016129
+--------------------------------------------------------------------------------
+Employer-funded retirement
+benefits for all plans were $1.7 billion, $1.6 billion, and $1.4 billion in fiscal years 2024, 2023, and 2022, respectively, and were
+expensed as contributed. NOTE 19 — SEGMENT INFORMATION AND GEOGRAPHIC DATA
+In its operation of the business, management, including our chief operating decision maker, who is also our Chief Executive
+Officer, reviews certain financial information, including segmented internal profit and loss statements prepared on a basis not
+consistent with GAAP. During the periods presented, we reported our financial performance based on the following segments:
+Productivity and Business Processes, Intelligent Cloud, and More Personal Computing. Our reportable segments are described below. Productivity and Business Processes
+(a)
+Includes 1 million of PSUs granted at target and performance adjustments above target levels for each of the fiscal years
+2024, 2023, and 2022.
+
+Rank: 8
+Chunk ID: 4373
+Page: 9
+RRF Score: 0.015625
+--------------------------------------------------------------------------------
+Fiscal year ending June 30.*
+Annual Report 2024
+shareholder letter
+11/22/26, 5:43 PM Microsoft 2024 Annual Report
+https://www.microsoft.com/investor/reports/ar24/?utm_source=chatgpt.com 9/79
+
+Rank: 9
+Chunk ID: 4622
+Page: 65
+RRF Score: 0.015625
+--------------------------------------------------------------------------------
+These operating and finance leases will commence between fiscal year 2025 and
+fiscal year 2030 with lease terms of 1 year to 20 years. NOTE 15 — CONTINGENCIES
+U.S. Cell Phone Litigation
+Microsoft Mobile Oy, a subsidiary of Microsoft, along with other handset manufacturers and network operators, is a defendant
+in 45 lawsuits filed in the Superior Court for the District of Columbia by individual plaintiffs who allege that radio emissions from
+cellular handsets caused their brain tumors and other adverse health effects. We assumed responsibility for these claims in our
+agreement to acquire Nokia’s Devices and Services business and have been substituted for the Nokia defendants. Twelve of
+these cases were consolidated for certain pre-trial proceedings; the remaining cases are stayed. In a separate 2009 decision, the
+Court of Appeals for the District of Columbia held that adverse health effect claims arising from the use of cellular handsets that
+operate within the U.S.
+
+Rank: 10
+Chunk ID: 4403
+Page: 14
+RRF Score: 0.015385
+--------------------------------------------------------------------------------
+Additional information on our operating segments and geographic and product information is contained in Note 19 – Segment
+Information and Geographic Data of the Notes to Financial Statements. Our reportable segments are described below. Productivity and Business Processes
+Our Productivity and Business Processes segment consists of products and services in our portfolio of productivity,
+communication, and information services, spanning a variety of devices and platforms. This segment primarily comprises:
+Annual Report 2024
+shareholder letter
+11/22/26, 5:43 PM Microsoft 2024 Annual Report
+https://www.microsoft.com/investor/reports/ar24/?utm_source=chatgpt.com 14/79
+
+====================================================================================================
+Question ID: MICROSOFT_02
+Document: Microsoft
+Question: What role did AI play in Microsoft's business strategy?
+====================================================================================================
+
+Rank: 1
+Chunk ID: 4377
+Page: 10
+RRF Score: 0.032258
+--------------------------------------------------------------------------------
+Microsoft’s AI offerings, including Copilot and our
+Copilot stack, are already orchestrating a new era of AI transformation, driving better business outcomes across every role and
+industry. As a company, we believe we can be the democratizing force for this new generation of technology and the
+opportunity it will help unlock for every country, community, and individual. We believe AI should be as empowering across communities as it is powerful, and we’re committed to ensuring it is responsibly
+designed and built with safety and security from the outset. What We Offer
+Founded in 1975, we develop and support software, services, devices, and solutions that deliver new value for customers and
+help people and businesses realize their full potential. We offer an array of services, including cloud-based solutions that provide customers with software, services, platforms, and
+content, and we provide solution support and consulting services.
+
+Rank: 2
+Chunk ID: 4376
+Page: 10
+RRF Score: 0.029670
+--------------------------------------------------------------------------------
+GENERAL
+Embracing Our Future
+Microsoft is a technology company committed to making digital technology and artificial intelligence (“AI”) available broadly
+and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more. We
+create platforms and tools, powered by AI, that deliver innovative solutions that meet the evolving needs of our customers. From
+infrastructure and data, to business applications and collaboration, we provide unique, differentiated value to customers. We
+strive to create local opportunity, growth, and impact in every country around the world. We have entered a new age of AI that will fundamentally transform productivity for every individual, organization, and industry
+on earth, while helping us address some of our most pressing challenges.
+
+Rank: 3
+Chunk ID: 4389
+Page: 12
+RRF Score: 0.029274
+--------------------------------------------------------------------------------
+Microsoft is expanding how billions of people globally access and play video games on PC, console, mobile, and cloud. We put
+game development front and center, backed by innovative hardware, experiences, and a subscription service, Xbox Game Pass,
+that allows those games to reach more players across more devices. Activision Blizzard, Inc. (“Activision Blizzard”), a leader in
+game development and an interactive entertainment content publisher, joined Microsoft in October 2023. Our Future Opportunity
+We are focused on helping customers use the breadth and depth of the Microsoft Cloud to get the most value out of their
+digital spend while leading the AI platform wave across our solution areas. We continue to develop complete, intelligent
+solutions for our customers that empower people to be productive and collaborate, while safeguarding businesses and
+simplifying IT management.
+
+Rank: 4
+Chunk ID: 4432
+Page: 19
+RRF Score: 0.029199
+--------------------------------------------------------------------------------
+Cloud and AI – focuses on making IT professionals, developers, partners, independent software vendors, and their
+systems more productive and efficient through development of Azure AI platform and cloud infrastructure, server,
+database, CRM, ERP, software development tools and services, AI cognitive services, and other business process
+applications and services for enterprises. Strategic Missions and Technologies – focuses on incubating technical products and support solutions with
+transformative potential for the future of cloud computing and continued company growth, such as quantum computing
+and advanced AI for science. Experiences and Devices – focuses on delivering high value end-user experiences across our products, services, and
+devices, including Microsoft 365, Windows, Microsoft Teams, and the Surface line of devices.
+
+Rank: 5
+Chunk ID: 4341
+Page: 3
+RRF Score: 0.029010
+--------------------------------------------------------------------------------
+Microsoft has built three leading platforms to help our customers maximize their opportunity in this emerging agentic era:
+Copilot, which you can think of as the new UI for AI—the human interface for this agentic world; the Copilot stack, which brings
+together infrastructure, data, and app services to help customers build their own copilots and agents for their own business
+processes; and a new category of Copilot devices that are purpose-built for this new era, including the Copilot+ PCs we
+introduced this year. OUR OPPORTUNITY
+The innovation we have driven over the past year matters only if we translate it into enduring value for our customers. That’s
+why, across our tech stack, we are focused on helping people and organizations realize the benefits of AI. Infrastructure
+This year, we expanded our cloud and AI capacity, announcing new investments across five continents.
+
+Rank: 6
+Chunk ID: 4347
+Page: 4
+RRF Score: 0.028694
+--------------------------------------------------------------------------------
+You can ideate with AI and then easily share what you create for collaboration with other
+people. And with Copilot Studio, customers can extend Copilot with agents and build their own agents that proactively respond to data
+and events from their own first- and third-party business data. To date, 50,000 organizations have used it. And, just this week, we
+announced new capabilities that will make it possible for customers to build autonomous agents using Copilot Studio. Microsoft Teams remains essential to how hundreds of millions of people meet, call, chat, collaborate, and do business. This year,
+we rolled out to all customers a new version that is up to two times faster while using 50 percent less memory. And Teams
+Premium surpassed 3 million seats, up nearly 400 percent year-over-year, as organizations chose it for advanced features like
+end-to-end encryption and real-time translation.
+
+Rank: 7
+Chunk ID: 4379
+Page: 10
+RRF Score: 0.028125
+--------------------------------------------------------------------------------
+Our growth depends on securely delivering continuous innovation and advancing our leading productivity and collaboration
+tools and services, including Microsoft 365, LinkedIn, and Dynamics 365. Microsoft 365 is an AI first platform that brings
+together Office, Windows, Copilot, and Enterprise Mobility + Security to help organizations empower their employees. Copilot
+for Microsoft 365 combines AI with business data in the Microsoft Graph and Microsoft 365 applications. Microsoft Teams is a
+Annual Report 2024
+shareholder letter
+11/22/26, 5:43 PM Microsoft 2024 Annual Report
+https://www.microsoft.com/investor/reports/ar24/?utm_source=chatgpt.com 10/79
+
+Rank: 8
+Chunk ID: 4381
+Page: 11
+RRF Score: 0.027652
+--------------------------------------------------------------------------------
+Copilot Studio allows customers to
+customize Copilot for Microsoft 365 or build their own Copilot. Microsoft Power Platform helps domain experts drive
+productivity gains with low-code/no-code tools, robotic process automation, virtual agents, and business intelligence. Copilot
+Pro is a consumer subscription service that offers faster and more powerful AI assistance in Microsoft 365 apps and on the web. LinkedIn combines our unique data with this new generation of AI to transform the way professionals learn, sell, market, and get
+hired. Build the Intelligent Cloud and Intelligent Edge Platform
+Digital transformation and adoption of AI continues to revolutionize more business workstreams for organizations in every
+sector across the globe. For enterprises, digital technology empowers employees, optimizes operations, engages customers, and
+in some cases, changes the very core of products and services.
+
+Rank: 9
+Chunk ID: 4382
+Page: 11
+RRF Score: 0.027032
+--------------------------------------------------------------------------------
+We continue to invest in high performance and sustainable
+computing to meet the growing demand for fast access to Microsoft services provided by our network of cloud computing and
+AI infrastructure and datacenters. Our cloud business benefits from three economies of scale: datacenters that deploy computational resources at significantly
+lower cost per unit than smaller ones; datacenters that coordinate and aggregate diverse customer, geographic, and application
+demand patterns, improving the utilization of computing, storage, and network resources; and multi-tenancy locations that
+lower application maintenance labor costs. The Microsoft Cloud provides the best integration across the technology stack while offering openness, improving time to value,
+reducing costs, and increasing agility. As the foundation of the Microsoft Cloud, Azure uniquely offers hybrid consistency,
+developer productivity, data and AI capabilities, and trusted security and compliance.
+
+Rank: 10
+Chunk ID: 4344
+Page: 3
+RRF Score: 0.025992
+--------------------------------------------------------------------------------
+Our Microsoft Intelligent Data Platform provides customers with the
+broadest capabilities spanning databases, analytics, business intelligence, and governance—along with seamless integration with
+all our AI services. And Microsoft Fabric, our AI-powered, next-generation data platform we made generally available this year,
+now has over 14,000 paid customers who can go from data, to insights, to action—all within the same unified SaaS solution. Digital & app innovation
+From GitHub to Visual Studio, we have the most comprehensive developer tools. GitHub Copilot had a breakout year, as it
+became standard issue for developers in every industry. We now have more than 1.8 million paid subscribers and over 77,000
+enterprise customers, up 180 percent year-over-year. They are realizing productivity gains of up to 55 percent while staying in
+their flow and bringing the joy back to coding.
+
+====================================================================================================
+Question ID: MICROSOFT_03
+Document: Microsoft
+Question: What are Microsoft's main operating segments?
+====================================================================================================
+
+Rank: 1
+Chunk ID: 4472
+Page: 27
+RRF Score: 0.027313
+--------------------------------------------------------------------------------
+Microsoft Cloud gross margin percentage decreased slightly to 71%. Excluding the impact of the change in accounting
+estimate, Microsoft Cloud gross margin percentage increased slightly driven by improvements in Azure and Office 365
+Commercial, inclusive of scaling our AI infrastructure, offset in part by sales mix shift to Azure. Operating expenses increased $4.0 billion or 7% driven by Gaming, with 7 points of growth from the Activision Blizzard
+acquisition, and investments in cloud engineering, offset in part by the prior year Q2 charge. Operating income increased $20.9 billion or 24% driven by growth across each of our segments. Prior year gross margin, operating income, net income, and diluted EPS were negatively impacted by the Q2 charge, which
+resulted in decreases of $152 million, $1.2 billion, $946 million, and $0.13, respectively.
+
+Rank: 2
+Chunk ID: 4455
+Page: 23
+RRF Score: 0.026743
+--------------------------------------------------------------------------------
+MD&A is provided as a
+supplement to, and should be read in conjunction with, our consolidated financial statements and the accompanying Notes to
+Financial Statements. This section generally discusses the results of our operations for the year ended June 30, 2024 compared
+to the year ended June 30, 2023. For a discussion of the year ended June 30, 2023 compared to the year ended June 30, 2022,
+please refer to “Management’s Discussion and Analysis of Financial Condition and Results of Operations” in our Annual Report
+on Form 10-K for the year ended June 30, 2023. OVERVIEW
+Microsoft is a technology company committed to making digital technology and artificial intelligence (“AI”) available broadly
+and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more. We
+create platforms and tools, powered by AI, that deliver innovative solutions that meet the evolving needs of our customers.
+
+Rank: 3
+Chunk ID: 4403
+Page: 14
+RRF Score: 0.016393
+--------------------------------------------------------------------------------
+Additional information on our operating segments and geographic and product information is contained in Note 19 – Segment
+Information and Geographic Data of the Notes to Financial Statements. Our reportable segments are described below. Productivity and Business Processes
+Our Productivity and Business Processes segment consists of products and services in our portfolio of productivity,
+communication, and information services, spanning a variety of devices and platforms. This segment primarily comprises:
+Annual Report 2024
+shareholder letter
+11/22/26, 5:43 PM Microsoft 2024 Annual Report
+https://www.microsoft.com/investor/reports/ar24/?utm_source=chatgpt.com 14/79
+
+Rank: 4
+Chunk ID: 4438
+Page: 20
+RRF Score: 0.016393
+--------------------------------------------------------------------------------
+Based on our assessment of key technology
+trends, we maintain our long-term commitment to research and development across a wide spectrum of technologies, tools,
+and platforms spanning digital work and life experiences, cloud computing, AI, devices, and operating systems. While our main product research and development facilities are located in Redmond, Washington, we also operate research and
+development facilities in other parts of the U.S. and around the world. This global approach helps us remain competitive in local
+markets and enables us to continue to attract top talent from across the world. We plan to continue to make significant investments in a broad range of product research and development activities, and as
+appropriate we will coordinate our research and development across operating segments and leverage the results across the
+company.
+
+Rank: 5
+Chunk ID: 4441
+Page: 21
+RRF Score: 0.016129
+--------------------------------------------------------------------------------
+The second broad category of OEMs are system builders consisting of lower-volume PC manufacturers, which
+source Microsoft software for pre-installation and local redistribution primarily through the Microsoft distributor channel rather
+than through a direct agreement or relationship with Microsoft. Direct
+Many organizations that license our products and services transact directly with us through Enterprise Agreements and
+Enterprise Services contracts, with sales support from system integrators, independent software vendors, web agencies, and
+partners that advise organizations on licensing our products and services (“Enterprise Agreement Software Advisors” or “ESA”). Microsoft offers direct sales programs targeted to reach small, medium, and corporate customers, in addition to those offered
+through the reseller channel. A large network of partner advisors support many of these sales.
+
+Rank: 6
+Chunk ID: 4414
+Page: 16
+RRF Score: 0.016129
+--------------------------------------------------------------------------------
+With Azure’s purpose-built, AI-optimized infrastructure, customers can use a variety of large language models and
+developer tools to create the next generation of AI apps and services. Our server products are designed to make IT professionals, developers, and their systems more productive and efficient. Server
+software is integrated server infrastructure and middleware designed to support software applications built on the Windows
+Server operating system. This includes the server platform, database, business intelligence, storage, management and
+operations, virtualization, service-oriented architecture platform, security, and identity software. We also license standalone and
+software development lifecycle tools for software architects, developers, testers, and project managers. Server products revenue
+is mainly affected by purchases through volume licensing programs, licenses sold to original equipment manufacturers (“OEM”),
+and retail packaged products.
+
+Rank: 7
+Chunk ID: 4640
+Page: 70
+RRF Score: 0.015873
+--------------------------------------------------------------------------------
+Our Productivity and Business Processes segment consists of products and services in our portfolio of productivity,
+communication, and information services, spanning a variety of devices and platforms. This segment primarily comprises:
+Office Commercial (Office 365 subscriptions, the Office 365 portion of Microsoft 365 Commercial subscriptions, and
+Office licensed on-premises), comprising Office, Exchange, SharePoint, Microsoft Teams, Office 365 Security and
+Compliance, Microsoft Viva, and Copilot for Microsoft 365. Office Consumer, including Microsoft 365 Consumer and Copilot Pro subscriptions, Office licensed on-premises, and
+other Office services. LinkedIn, including Talent Solutions, Marketing Solutions, Premium Subscriptions, and Sales Solutions. Dynamics business solutions, including Dynamics 365, comprising a set of intelligent, cloud-based applications across
+ERP, CRM, Power Apps, and Power Automate; and on-premises ERP and CRM applications.
+
+Rank: 8
+Chunk ID: 4442
+Page: 21
+RRF Score: 0.015873
+--------------------------------------------------------------------------------
+We also sell commercial and consumer products and services directly to customers, such as cloud services, search, and gaming,
+through our digital marketplaces and online stores. Additionally, our Microsoft Experience Centers are designed to facilitate
+deeper engagement with our partners and customers across industries. Distributors and Resellers
+Organizations also license our products and services indirectly, primarily through licensing solution partners (“LSP”), distributors,
+value-added resellers (“VAR”), and retailers. Although each type of reselling partner may reach organizations of all sizes, LSPs are
+primarily engaged with large organizations, distributors resell primarily to VARs, and VARs typically reach small and medium
+organizations. ESAs are also typically authorized as LSPs and operate as resellers for our other volume licensing programs. Microsoft Cloud Solution Provider is our main partner program for reselling cloud services.
+
+Rank: 9
+Chunk ID: 4641
+Page: 70
+RRF Score: 0.015625
+--------------------------------------------------------------------------------
+Intelligent Cloud
+Our Intelligent Cloud segment consists of our public, private, and hybrid server products and cloud services that can power
+modern business and developers. This segment primarily comprises:
+Server products and cloud services, including Azure and other cloud services; SQL Server, Windows Server, Visual Studio,
+System Center, and related Client Access Licenses (“CALs”); and Nuance and GitHub. Enterprise and partner services, including Enterprise Support Services, Industry Solutions, Nuance professional services,
+Microsoft Partner Network, and Learning Experience. More Personal Computing
+Our More Personal Computing segment consists of products and services that put customers at the center of the experience
+with our technology.
+
+Rank: 10
+Chunk ID: 4428
+Page: 19
+RRF Score: 0.015625
+--------------------------------------------------------------------------------
+Competition
+Windows faces competition from various software products and from alternative platforms and devices, mainly from Apple and
+Google, and Microsoft Defender for Endpoint competes with CrowdStrike on endpoint security solutions. We believe Windows
+competes effectively by giving customers choice, value, flexibility, security, an easy-to-use interface, and compatibility with a
+broad range of hardware and software applications, including those that enable productivity. Devices face competition from various computer, tablet, and hardware manufacturers who offer a unique combination of high-
+quality industrial design and innovative technologies across various price points. These manufacturers, many of which are also
+current or potential partners and customers, include Apple and our Windows OEMs. Xbox and our cloud gaming services face competition from various online gaming ecosystems and game streaming services,
+including those operated by Amazon, Apple, Meta, and Tencent.
+
+====================================================================================================
+Question ID: MICROSOFT_04
+Document: Microsoft
+Question: How did Microsoft's cloud business contribute to its performance?
+====================================================================================================
+
+Rank: 1
+Chunk ID: 4382
+Page: 11
+RRF Score: 0.030092
+--------------------------------------------------------------------------------
+We continue to invest in high performance and sustainable
+computing to meet the growing demand for fast access to Microsoft services provided by our network of cloud computing and
+AI infrastructure and datacenters. Our cloud business benefits from three economies of scale: datacenters that deploy computational resources at significantly
+lower cost per unit than smaller ones; datacenters that coordinate and aggregate diverse customer, geographic, and application
+demand patterns, improving the utilization of computing, storage, and network resources; and multi-tenancy locations that
+lower application maintenance labor costs. The Microsoft Cloud provides the best integration across the technology stack while offering openness, improving time to value,
+reducing costs, and increasing agility. As the foundation of the Microsoft Cloud, Azure uniquely offers hybrid consistency,
+developer productivity, data and AI capabilities, and trusted security and compliance.
+
+Rank: 2
+Chunk ID: 4465
+Page: 25
+RRF Score: 0.029287
+--------------------------------------------------------------------------------
+Our commercial metrics allow management and
+investors to assess the overall health of our commercial business and include leading indicators of future performance. Commercial remaining performance obligation Commercial portion of revenue allocated to remaining performance
+obligations, which includes unearned revenue and amounts that will be
+invoiced and recognized as revenue in future periods
+Microsoft Cloud revenue and revenue growth Revenue from Azure and other cloud services, Office 365 Commercial, the
+commercial portion of LinkedIn, Dynamics 365, and other commercial cloud
+properties
+Microsoft Cloud gross margin percentage Gross margin percentage for our Microsoft Cloud business
+Productivity and Business Processes and Intelligent Cloud
+Metrics related to our Productivity and Business Processes and Intelligent Cloud segments assess the health of our core
+businesses within these segments. The metrics reflect our cloud and on-premises product strategies and trends.
+
+Rank: 3
+Chunk ID: 4459
+Page: 24
+RRF Score: 0.028814
+--------------------------------------------------------------------------------
+At Microsoft, we push the boundaries of what is possible through a broad range of research and development
+activities that seek to identify and address the changing demands of customers and users, industry trends, and competitive
+forces. Economic Conditions, Challenges, and Risks
+The markets for software, devices, and cloud-based services are dynamic and highly competitive. Our competitors are
+developing new software and devices, while also deploying competing cloud-based services for consumers and businesses. The
+devices and form factors customers prefer evolve rapidly, influencing how users access services in the cloud and, in some cases,
+the user’s choice of which suite of cloud-based services to use. Aggregate demand for our software, services, and devices is also
+correlated to global macroeconomic and geopolitical factors, which remain dynamic. We must continue to evolve and adapt
+over an extended time in pace with this changing environment.
+
+Rank: 4
+Chunk ID: 4412
+Page: 16
+RRF Score: 0.028446
+--------------------------------------------------------------------------------
+Marketing Solutions competes with online and offline
+outlets that generate revenue from advertisers and marketers, and Sales Solutions competes with online and offline outlets for
+companies with lead generation and customer intelligence and insights. Dynamics competes with cloud-based and on-premises business solution providers such as Oracle, Salesforce, SAP, Service Now,
+UI Path, and WorkDay. Intelligent Cloud
+Our Intelligent Cloud segment consists of our public, private, and hybrid server products and cloud services that can power
+modern business and developers. This segment primarily comprises:
+Server products and cloud services, including Azure and other cloud services; SQL Server, Windows Server, Visual Studio,
+System Center, and related Client Access Licenses (“CALs”); and Nuance and GitHub. Enterprise and partner services, including Enterprise Support Services, Industry Solutions, Nuance professional services,
+Microsoft Partner Network, and Learning Experience.
+
+Rank: 5
+Chunk ID: 4647
+Page: 71
+RRF Score: 0.028125
+--------------------------------------------------------------------------------
+Our Microsoft Cloud revenue, which includes Azure and other cloud services, Office 365 Commercial, the commercial portion of
+LinkedIn, Dynamics 365, and other commercial cloud properties, was $137.4 billion, $111.6 billion, and $91.4 billion in fiscal years
+(a)
+Includes billings to OEMs and certain multinational organizations because of the nature of these businesses and the
+impracticability of determining the geographic source of the revenue. (a)
+Annual Report 2024
+shareholder letter
+11/22/26, 5:43 PM Microsoft 2024 Annual Report
+https://www.microsoft.com/investor/reports/ar24/?utm_source=chatgpt.com 71/79
+
+Rank: 6
+Chunk ID: 4432
+Page: 19
+RRF Score: 0.026876
+--------------------------------------------------------------------------------
+Cloud and AI – focuses on making IT professionals, developers, partners, independent software vendors, and their
+systems more productive and efficient through development of Azure AI platform and cloud infrastructure, server,
+database, CRM, ERP, software development tools and services, AI cognitive services, and other business process
+applications and services for enterprises. Strategic Missions and Technologies – focuses on incubating technical products and support solutions with
+transformative potential for the future of cloud computing and continued company growth, such as quantum computing
+and advanced AI for science. Experiences and Devices – focuses on delivering high value end-user experiences across our products, services, and
+devices, including Microsoft 365, Windows, Microsoft Teams, and the Surface line of devices.
+
+Rank: 7
+Chunk ID: 4638
+Page: 69
+RRF Score: 0.016393
+--------------------------------------------------------------------------------
+Employer-funded retirement
+benefits for all plans were $1.7 billion, $1.6 billion, and $1.4 billion in fiscal years 2024, 2023, and 2022, respectively, and were
+expensed as contributed. NOTE 19 — SEGMENT INFORMATION AND GEOGRAPHIC DATA
+In its operation of the business, management, including our chief operating decision maker, who is also our Chief Executive
+Officer, reviews certain financial information, including segmented internal profit and loss statements prepared on a basis not
+consistent with GAAP. During the periods presented, we reported our financial performance based on the following segments:
+Productivity and Business Processes, Intelligent Cloud, and More Personal Computing. Our reportable segments are described below. Productivity and Business Processes
+(a)
+Includes 1 million of PSUs granted at target and performance adjustments above target levels for each of the fiscal years
+2024, 2023, and 2022.
+
+Rank: 8
+Chunk ID: 4457
+Page: 24
+RRF Score: 0.016129
+--------------------------------------------------------------------------------
+Highlights from fiscal year 2024 compared with fiscal year 2023 included:
+Microsoft Cloud revenue increased 23% to $137.4 billion. Office Commercial products and cloud services revenue increased 14% driven by Office 365 Commercial growth of 16%. Office Consumer products and cloud services revenue increased 4% and Microsoft 365 Consumer subscribers grew to
+82.5 million. LinkedIn revenue increased 9%. Dynamics products and cloud services revenue increased 19% driven by Dynamics 365 growth of 24%. Server products and cloud services revenue increased 22% driven by Azure and other cloud services growth of 30%. Windows revenue increased 8% with Windows original equipment manufacturer licensing (“Windows OEM”) revenue
+growth of 7% and Windows Commercial products and cloud services revenue growth of 11%. Devices revenue decreased 15%. Xbox content and services revenue increased 50% driven by 44 points of net impact from the Activision Blizzard Inc. (“Activision Blizzard”) acquisition.
+
+Rank: 9
+Chunk ID: 4473
+Page: 27
+RRF Score: 0.015873
+--------------------------------------------------------------------------------
+SEGMENT RESULTS OF OPERATIONS
+(In millions, except percentages) 2024 2023
+Percentage
+Change
+Revenue
+Productivity and Business Processes 77,728 69,274 12%
+Intelligent Cloud 105,362 87,907 20%
+More Personal Computing 62,032 54,734 13%
+Annual Report 2024
+shareholder letter
+11/22/26, 5:43 PM Microsoft 2024 Annual Report
+https://www.microsoft.com/investor/reports/ar24/?utm_source=chatgpt.com 27/79
+
+Rank: 10
+Chunk ID: 4474
+Page: 28
+RRF Score: 0.015873
+--------------------------------------------------------------------------------
+$ $
+$ $
+$ $
+Total 245,122 211,915 16%
+Operating Income
+Productivity and Business Processes 40,540 34,189 19%
+Intelligent Cloud 49,584 37,884 31%
+More Personal Computing 19,309 16,450 17%
+Total 109,433 88,523 24%
+Reportable Segments
+Fiscal Year 2024 Compared with Fiscal Year 2023
+Productivity and Business Processes
+Revenue increased $8.5 billion or 12%. Office Commercial products and cloud services revenue increased $5.8 billion or 14%. Office 365 Commercial revenue
+grew 16% with seat growth of 7%, driven by small and medium business and frontline worker offerings, as well as growth
+in revenue per user. Office Commercial products revenue declined 16% driven by continued customer shift to cloud
+offerings. Office Consumer products and cloud services revenue increased $237 million or 4%. Microsoft 365 Consumer subscribers
+grew 10% to 82.5 million.
+
+====================================================================================================
+Question ID: MICROSOFT_05
+Document: Microsoft
+Question: What were Microsoft's major financial performance highlights?
+====================================================================================================
+
+Rank: 1
+Chunk ID: 4638
+Page: 69
+RRF Score: 0.030777
+--------------------------------------------------------------------------------
+Employer-funded retirement
+benefits for all plans were $1.7 billion, $1.6 billion, and $1.4 billion in fiscal years 2024, 2023, and 2022, respectively, and were
+expensed as contributed. NOTE 19 — SEGMENT INFORMATION AND GEOGRAPHIC DATA
+In its operation of the business, management, including our chief operating decision maker, who is also our Chief Executive
+Officer, reviews certain financial information, including segmented internal profit and loss statements prepared on a basis not
+consistent with GAAP. During the periods presented, we reported our financial performance based on the following segments:
+Productivity and Business Processes, Intelligent Cloud, and More Personal Computing. Our reportable segments are described below. Productivity and Business Processes
+(a)
+Includes 1 million of PSUs granted at target and performance adjustments above target levels for each of the fiscal years
+2024, 2023, and 2022.
+
+Rank: 2
+Chunk ID: 4463
+Page: 25
+RRF Score: 0.029762
+--------------------------------------------------------------------------------
+This change in accounting estimate was effective beginning fiscal year 2023. Reportable Segments
+We report our financial performance based on the following segments: Productivity and Business Processes, Intelligent Cloud,
+and More Personal Computing. The segment amounts included in MD&A are presented on a basis consistent with our internal
+management reporting. Additional information on our reportable segments is contained in Note 19 – Segment Information and Geographic Data of the
+Notes to Financial Statements. Metrics
+We use metrics in assessing the performance of our business and to make informed decisions regarding the allocation of
+resources. We disclose metrics to enable investors to evaluate progress against our ambitions, provide transparency into
+performance trends, and reflect the continued evolution of our products and services. Our commercial and other business
+metrics are fundamentally connected based on how customers use our products and services.
+
+Rank: 3
+Chunk ID: 4335
+Page: 2
+RRF Score: 0.016393
+--------------------------------------------------------------------------------
+Satya Nadella
+Chairman and Chief Executive Officer
+Dear shareholders, colleagues, customers, and partners:
+Fiscal year 2024 was a pivotal year for Microsoft. We entered our 50th year as a company and the second year of the AI platform
+shift. With these milestones, I’ve found myself reflecting on how Microsoft has remained a consequential company decade after
+decade in an industry with no franchise value. And I realize that it’s because—time and time again, when tech paradigms have
+shifted—we have seized the opportunity to reinvent ourselves to stay relevant to our customers, our partners, and our
+employees. And that’s what we are doing again today. Microsoft has been a platform and tools company from the start. We were founded in 1975 with a belief in creating technology
+that would enable others to create their own. And, nearly 50 years later, this belief remains at the heart of our mission to
+empower every person and every organization on the planet to achieve more.
+
+Rank: 4
+Chunk ID: 4651
+Page: 72
+RRF Score: 0.016393
+--------------------------------------------------------------------------------
+Our responsibility is to express an opinion on
+the Company’s financial statements based on our audits. We are a public accounting firm registered with the PCAOB and are
+required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable
+rules and regulations of the Securities and Exchange Commission and the PCAOB. We conducted our audits in accordance with the standards of the PCAOB. Those standards require that we plan and perform the
+audit to obtain reasonable assurance about whether the financial statements are free of material misstatement, whether due to
+error or fraud. Our audits included performing procedures to assess the risks of material misstatement of the financial
+statements, whether due to error or fraud, and performing procedures that respond to those risks. Such procedures included
+examining, on a test basis, evidence regarding the amounts and disclosures in the financial statements.
+
+Rank: 5
+Chunk ID: 4464
+Page: 25
+RRF Score: 0.016129
+--------------------------------------------------------------------------------
+The metrics are disclosed in the
+MD&A or the Notes to Financial Statements. Financial metrics are calculated based on financial results prepared in accordance
+with accounting principles generally accepted in the United States of America (“GAAP”), and growth comparisons relate to the
+corresponding period of last fiscal year. In the first quarter of fiscal year 2024, we made updates to the presentation and method of calculation for certain metrics,
+revising our Microsoft Cloud revenue metric to include revenue growth and expanding our Microsoft 365 Consumer subscribers
+metric to include Microsoft 365 Basic subscribers, aligning with how we manage our business. Commercial
+Our commercial business primarily consists of Server products and cloud services, Office Commercial, Windows Commercial, the
+commercial portion of LinkedIn, Enterprise and partner services, and Dynamics.
+
+Rank: 6
+Chunk ID: 4489
+Page: 31
+RRF Score: 0.016129
+--------------------------------------------------------------------------------
+We believe these non-GAAP
+measures aid investors by providing additional insight into our operational performance and help clarify trends affecting our
+business. For comparability of reporting, management considers non-GAAP measures in conjunction with GAAP financial results
+in evaluating business performance. These non-GAAP financial measures presented should not be considered a substitute for, or
+superior to, the measures of financial performance prepared in accordance with GAAP.
+
+Rank: 7
+Chunk ID: 4681
+Page: 79
+RRF Score: 0.015873
+--------------------------------------------------------------------------------
+In advancing
+this work and our mission, Microsoft’s management benefits from the oversight and diverse perspectives offered by the Board
+of Directors and its committees, including key environmental and social matters listed in the charter of the Board’s
+Environmental, Social, and Public Policy Committee. To learn more about Microsoft’s corporate governance and our environmental and social practices, please see our reporting at
+Microsoft.com/transparency. Annual Report 2024
+shareholder letter
+11/22/26, 5:43 PM Microsoft 2024 Annual Report
+https://www.microsoft.com/investor/reports/ar24/?utm_source=chatgpt.com 79/79
+
+Rank: 8
+Chunk ID: 4455
+Page: 23
+RRF Score: 0.015625
+--------------------------------------------------------------------------------
+MD&A is provided as a
+supplement to, and should be read in conjunction with, our consolidated financial statements and the accompanying Notes to
+Financial Statements. This section generally discusses the results of our operations for the year ended June 30, 2024 compared
+to the year ended June 30, 2023. For a discussion of the year ended June 30, 2023 compared to the year ended June 30, 2022,
+please refer to “Management’s Discussion and Analysis of Financial Condition and Results of Operations” in our Annual Report
+on Form 10-K for the year ended June 30, 2023. OVERVIEW
+Microsoft is a technology company committed to making digital technology and artificial intelligence (“AI”) available broadly
+and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more. We
+create platforms and tools, powered by AI, that deliver innovative solutions that meet the evolving needs of our customers.
+
+Rank: 9
+Chunk ID: 4472
+Page: 27
+RRF Score: 0.015385
+--------------------------------------------------------------------------------
+Microsoft Cloud gross margin percentage decreased slightly to 71%. Excluding the impact of the change in accounting
+estimate, Microsoft Cloud gross margin percentage increased slightly driven by improvements in Azure and Office 365
+Commercial, inclusive of scaling our AI infrastructure, offset in part by sales mix shift to Azure. Operating expenses increased $4.0 billion or 7% driven by Gaming, with 7 points of growth from the Activision Blizzard
+acquisition, and investments in cloud engineering, offset in part by the prior year Q2 charge. Operating income increased $20.9 billion or 24% driven by growth across each of our segments. Prior year gross margin, operating income, net income, and diluted EPS were negatively impacted by the Q2 charge, which
+resulted in decreases of $152 million, $1.2 billion, $946 million, and $0.13, respectively.
+
+Rank: 10
+Chunk ID: 4671
+Page: 76
+RRF Score: 0.015385
+--------------------------------------------------------------------------------
+Basis for Opinion
+The Company’s management is responsible for maintaining effective internal control over financial reporting and for its
+assessment of the effectiveness of internal control over financial reporting, included in the accompanying Report of
+Management on Internal Control over Financial Reporting. Our responsibility is to express an opinion on the Company’s internal
+control over financial reporting based on our audit. We are a public accounting firm registered with the PCAOB and are required
+to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and
+regulations of the Securities and Exchange Commission and the PCAOB. We conducted our audit in accordance with the standards of the PCAOB. Those standards require that we plan and perform the
+audit to obtain reasonable assurance about whether effective internal control over financial reporting was maintained in all
+material respects.

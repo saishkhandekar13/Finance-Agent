@@ -1,0 +1,17 @@
+streamlit>=1.40
+plotly>=5.24
+pandas>=2.2
+pytest>=8.0
+python-dotenv>=1.0
+requests>=2.32
+pypdf>=5.0
+sentence-transformers>=3.0
+psycopg[binary]>=3.2
+pgvector>=0.3
+langchain-core>=0.3
+langchain-groq>=0.2
+langgraph>=0.2
+ddgs>=9.0
+newspaper3k>=0.2.8
+lxml_html_clean>=0.4
+yfinance>=0.2.50

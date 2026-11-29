@@ -1,0 +1,95 @@
+==========================================================================================
+APPLE_04: What progress has Apple made in using recycled materials?
+==========================================================================================
+
+LABELED RELEVANT:
+  [3825] (baseline top5: True, rerank top5: False)
+      MacBook Air is our first product made with more than 50 percent recycled material, and we’re making important strides across all of our products. The iPhone 15 lineup, Apple Watch Series 9, and Apple Watch Ultra 2 use 100 percent recycled cobalt in their batteries. More than 99 percent of the tungsten in our products comes from recycled sources. An
+  [3876] (baseline top5: True, rerank top5: False)
+      • We’re committed to using 100 percent recycled gold plating in all Apple-designed rigid and flexible printed circuit boards by 2025.36 All gold in Apple products is responsibly sourced, whether it’s primary or recycled. For more information, see our Conflict Minerals Report. Lithium Regulatory barriers Availability and access Scale • In 2023, 24 p
+  [3881] (baseline top5: True, rerank top5: False)
+      Increasing recycled content in our products We’re progressing toward our goal of relying solely on responsibly sourced recycled or renewable materials for our products and packaging. The source of the materials we rely on matters to us — we value materials that don’t deplete the earth’s resources. In 2023 we accomplished the following first-time ma
+  [3867] (baseline top5: True, rerank top5: True)
+      Prioritizing our efforts We’re making progress toward our goal of sourcing only recycled or renewable materials in our products: In 2023, 22 percent of the materials contained in products that were shipped to stores and customers came from recycled or renewable sources.28 And we’re on track to meet our key material goals. By 2025, we plan to: • Use
+  [3869] (baseline top5: False, rerank top5: False)
+      This process allows us to scale our use of materials that are better for the environment and safer for use in our products. Recycled material is certified by third parties to a recycled content standard that conforms with ISO 14021. Total recycled content numbers also include supplier reported recycled content checked by Apple but not third-party c
+  [3827] (baseline top5: False, rerank top5: False)
+      Report highlights Introduced our most significant product emissions reductions to-date Innovations in design and clean energy drove dramatic reductions in greenhouse gas emissions for the fall Apple Watch lineup — the most significant from our business-as-usual scenario.2 This included 100 percent clean energy for manufacturing and product use, 30 
+
+RERANKER TOP 5:
+  #1 [3829] not labeled
+      We estimate that we’ve avoided 31 million metric tons of emissions through reduction efforts like transitioning our supply chain to renewable electricity and sourcing recycled content. Read more on page 14. Increased our use of recycled materials We’re making steady progress on our journey toward using only recycled and renewable materials in our p
+  #2 [3874] not labeled
+      • In 2023, Apple committed to using 100 percent recycled cobalt in all Apple-designed batteries by 2025.35 Material and key challenges Progress Copper T echnical properties Supply chains Scale • In 2023, we introduced 100 percent recycled copper in the fin stack of the heat sink for 16-inch MacBook Pro, which helps regulate thermal performance. For
+  #3 [3861] not labeled
+      Prioritizing less carbon-intensive materials and components Focusing on those that account for significant portions of our greenhouse gas emissions Designing products for material efficiency Incorporating carbon emission profiles of the materials that go into our products Increasing the use of recycled and renewable materials Ensuring their use acr
+  #4 [3831] not labeled
+      These suppliers account for 95 percent of Apple’s direct spend for materials, manufacturing, and assembly of our products worldwide.8 Goals Progress Highlight Use only recycled and renewable materials in our products and packaging, and enhance material recovery.
+  #5 [3867] RELEVANT
+      Prioritizing our efforts We’re making progress toward our goal of sourcing only recycled or renewable materials in our products: In 2023, 22 percent of the materials contained in products that were shipped to stores and customers came from recycled or renewable sources.28 And we’re on track to meet our key material goals. By 2025, we plan to: • Use
+
+==========================================================================================
+APPLE_05: How does Apple address emissions across its supply chain?
+==========================================================================================
+
+LABELED RELEVANT:
+  [3947] (baseline top5: True, rerank top5: False)
+      We continue to launch supplier programs targeted at addressing direct emissions from energy and processes that produce Apple products. The manufacturing of Apple products accounts for 59 percent of our gross carbon footprint. This includes emissions from fuel combustion; heating, ventilation, and air conditioning (HVAC); refrigeration; fluorinated 
+  [3839] (baseline top5: True, rerank top5: True)
+      Apple 2030 Resources Smarter Chemistry Decarbonizing our value chain Electricity Electricity for manufacturing and charging devices represents the largest source of Apple’s emissions across all product lines. Achieving carbon neutrality for our entire carbon footprint requires a transition to 100 percent clean energy and significant energy reductio
+  [3840] (baseline top5: True, rerank top5: False)
+      To rapidly scale and accelerate the progress of the Supplier Clean Energy Program, Apple updated the Supplier Code of Conduct to require all direct suppliers to transition to renewable energy in the manufacturing of Apple products. The codification of this requirement is the next step in our decarbonization journey and a sign of our commitment to i
+  [3823] (baseline top5: True, rerank top5: False)
+      Reflections Apple’s commitment to climate action has never been more clear. Thanks to the hard work of teams across our company, we’ve reduced our emissions by over 55 percent since 2015. We’ve crossed key milestones on our environmental journey. And we’re rising to the generational challenge of climate change by working with companies and communit
+  [3907] (baseline top5: True, rerank top5: False)
+      Improving energy efficiency in our supply chain The manufacturing of Apple products accounts for 59 percent of our gross carbon footprint. To address this impact, we collaborate closely with our suppliers to prioritize energy reductions. Together, we work to use clean energy as efficiently as possible at every point in our supply chain, supporting 
+  [3849] (baseline top5: False, rerank top5: True)
+      Design and materials Designing products and manufacturing processes to be less carbon intensive through thoughtful material selection, increased material efficiency, greater product energy efficiency, the use of recycled and renewable materials in our products and packaging, and enhanced material recovery Electricity Increasing energy efficiency at
+  [3843] (baseline top5: False, rerank top5: False)
+      Our approach is to identify process emissions across our supply chain, like the use of fluorinated gases in display and semiconductor manufacturing, and launch targeted programs to address these emissions in partnership with our suppliers, governments, and industry stakeholders. We continue to launch supplier programs targeting emissions from manuf
+
+RERANKER TOP 5:
+  #1 [3839] RELEVANT
+      Apple 2030 Resources Smarter Chemistry Decarbonizing our value chain Electricity Electricity for manufacturing and charging devices represents the largest source of Apple’s emissions across all product lines. Achieving carbon neutrality for our entire carbon footprint requires a transition to 100 percent clean energy and significant energy reductio
+  #2 [3849] RELEVANT
+      Design and materials Designing products and manufacturing processes to be less carbon intensive through thoughtful material selection, increased material efficiency, greater product energy efficiency, the use of recycled and renewable materials in our products and packaging, and enhanced material recovery Electricity Increasing energy efficiency at
+  #3 [4224] not labeled
+      Apple currently sets an operational boundary for its emissions and excludes the following scope 3 categories, as defined by the GHG Protocol, which collectively make up less than 10 percent of our 2015 base year scope 3 emissions currently: “capital goods” due to limited data availability, which limits our ability to influence these emissions, and 
+  #4 [4119] not labeled
+      • Totals might not add up due to rounding. 1 Apple’s carbon footprint boundary is aligned with the Greenhouse Gas (GHG) Protocol framework and includes emissions that are material and relevant to Apple, where data is available. Apple’s carbon footprint includes direct scope 1 emissions; indirect scope 2 emissions from purchased electricity, steam, 
+  #5 [4165] not labeled
+      Appendix B Apple’s life cycle assessment methodology When conducting a product life cycle assessment (LCA), we calculate greenhouse gas emissions using the 100-year time horizon global warming potentials (GWP100) from the 2023 IPCC Sixth Assessment Report (AR6),1 including biogenic carbon. There is inherent uncertainty in modeling greenhouse gas em
+
+==========================================================================================
+MICROSOFT_02: What role did AI play in Microsoft's business strategy?
+==========================================================================================
+
+LABELED RELEVANT:
+  [4377] (baseline top5: True, rerank top5: True)
+      Microsoft’s AI offerings, including Copilot and our Copilot stack, are already orchestrating a new era of AI transformation, driving better business outcomes across every role and industry. As a company, we believe we can be the democratizing force for this new generation of technology and the opportunity it will help unlock for every country, comm
+  [4376] (baseline top5: True, rerank top5: True)
+      GENERAL Embracing Our Future Microsoft is a technology company committed to making digital technology and artificial intelligence (“AI”) available broadly and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more. We create platforms and tools, powered by AI, that deliver innovative soluti
+  [4341] (baseline top5: True, rerank top5: False)
+      Microsoft has built three leading platforms to help our customers maximize their opportunity in this emerging agentic era: Copilot, which you can think of as the new UI for AI—the human interface for this agentic world; the Copilot stack, which brings together infrastructure, data, and app services to help customers build their own copilots and age
+  [4347] (baseline top5: False, rerank top5: False)
+      You can ideate with AI and then easily share what you create for collaboration with other people. And with Copilot Studio, customers can extend Copilot with agents and build their own agents that proactively respond to data and events from their own first- and third-party business data. To date, 50,000 organizations have used it. And, just this wee
+  [4379] (baseline top5: False, rerank top5: False)
+      Our growth depends on securely delivering continuous innovation and advancing our leading productivity and collaboration tools and services, including Microsoft 365, LinkedIn, and Dynamics 365. Microsoft 365 is an AI first platform that brings together Office, Windows, Copilot, and Enterprise Mobility + Security to help organizations empower their 
+  [4381] (baseline top5: False, rerank top5: False)
+      Copilot Studio allows customers to customize Copilot for Microsoft 365 or build their own Copilot. Microsoft Power Platform helps domain experts drive productivity gains with low-code/no-code tools, robotic process automation, virtual agents, and business intelligence. Copilot Pro is a consumer subscription service that offers faster and more power
+  [4432] (baseline top5: True, rerank top5: False)
+      Cloud and AI – focuses on making IT professionals, developers, partners, independent software vendors, and their systems more productive and efficient through development of Azure AI platform and cloud infrastructure, server, database, CRM, ERP, software development tools and services, AI cognitive services, and other business process applications 
+  [4344] (baseline top5: False, rerank top5: False)
+      Our Microsoft Intelligent Data Platform provides customers with the broadest capabilities spanning databases, analytics, business intelligence, and governance—along with seamless integration with all our AI services. And Microsoft Fabric, our AI-powered, next-generation data platform we made generally available this year, now has over 14,000 paid c
+
+RERANKER TOP 5:
+  #1 [4433] not labeled
+      Microsoft AI – focuses on delivering online experiences targeted at consumers (including Bing, Copilot, Start/MSN, and other advertising-based services) and developing advanced AI models. Microsoft Security – focuses on delivering a comprehensive portfolio of services that protect our customers’ digital infrastructure through cloud platform and app
+  #2 [4376] RELEVANT
+      GENERAL Embracing Our Future Microsoft is a technology company committed to making digital technology and artificial intelligence (“AI”) available broadly and doing so responsibly, with a mission to empower every person and every organization on the planet to achieve more. We create platforms and tools, powered by AI, that deliver innovative soluti
+  #3 [4377] RELEVANT
+      Microsoft’s AI offerings, including Copilot and our Copilot stack, are already orchestrating a new era of AI transformation, driving better business outcomes across every role and industry. As a company, we believe we can be the democratizing force for this new generation of technology and the opportunity it will help unlock for every country, comm
+  #4 [4382] not labeled
+      We continue to invest in high performance and sustainable computing to meet the growing demand for fast access to Microsoft services provided by our network of cloud computing and AI infrastructure and datacenters. Our cloud business benefits from three economies of scale: datacenters that deploy computational resources at significantly lower cost 
+  #5 [4348] not labeled
+      Business applications We’re using this AI moment to redefine our role in business applications, too. Dynamics 365 once again took share, as organizations use our AI-powered apps to transform their marketing, sales, service, finance, and supply chain functions. And we are expanding our total addressable market by integrating Copilot into third-party

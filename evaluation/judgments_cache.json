@@ -1,0 +1,1382 @@
+{
+ "APPLE_01|3822": {
+  "grade": 1,
+  "reason": "Only table of contents, no actual highlights provided"
+ },
+ "APPLE_01|3823": {
+  "grade": 2,
+  "reason": "Provides specific progress metrics and milestones"
+ },
+ "APPLE_01|3824": {
+  "grade": 2,
+  "reason": "Lists specific 2023 environmental initiatives and metrics"
+ },
+ "APPLE_01|3827": {
+  "grade": 2,
+  "reason": "Lists specific environmental progress highlights"
+ },
+ "APPLE_01|3828": {
+  "grade": 2,
+  "reason": "lists major environmental achievements"
+ },
+ "APPLE_01|3835": {
+  "grade": 1,
+  "reason": "Lists initiatives, lacks actual progress data"
+ },
+ "APPLE_01|3853": {
+  "grade": 1,
+  "reason": "Mentions reports but lacks specific highlights"
+ },
+ "APPLE_01|3867": {
+  "grade": 2,
+  "reason": "Provides specific progress metrics and targets"
+ },
+ "APPLE_01|3900": {
+  "grade": 2,
+  "reason": "Lists specific environmental progress highlights"
+ },
+ "APPLE_01|3919": {
+  "grade": 1,
+  "reason": "Mentions supplier renewable electricity progress"
+ },
+ "APPLE_01|3931": {
+  "grade": 1,
+  "reason": "Provides some progress highlights but not comprehensive"
+ },
+ "APPLE_01|3988": {
+  "grade": 1,
+  "reason": "Provides recycling highlight, not full answer"
+ },
+ "APPLE_01|4040": {
+  "grade": 2,
+  "reason": "Lists certifications and sustainable design achievements"
+ },
+ "APPLE_01|4079": {
+  "grade": 1,
+  "reason": "Only mentions a single endorsement, lacks key progress details"
+ },
+ "APPLE_01|4082": {
+  "grade": 0,
+  "reason": "No environmental progress data provided"
+ },
+ "APPLE_01|4092": {
+  "grade": 1,
+  "reason": "Only mentions policy actions, not progress highlights"
+ },
+ "APPLE_01|4102": {
+  "grade": 0,
+  "reason": "Only policy advocacy, no progress highlights"
+ },
+ "APPLE_01|4112": {
+  "grade": 0,
+  "reason": "Irrelevant to environmental progress highlights"
+ },
+ "APPLE_01|4114": {
+  "grade": 0,
+  "reason": "No progress data, only program description"
+ },
+ "APPLE_01|4119": {
+  "grade": 1,
+  "reason": "Mentions carbon neutrality and scope expansion"
+ },
+ "APPLE_01|4172": {
+  "grade": 0,
+  "reason": "No environmental progress data provided"
+ },
+ "APPLE_01|4174": {
+  "grade": 0,
+  "reason": "No specific progress highlights mentioned"
+ },
+ "APPLE_01|4206": {
+  "grade": 0,
+  "reason": "Only policy, no progress highlights provided"
+ },
+ "APPLE_01|4215": {
+  "grade": 0,
+  "reason": "No environmental progress highlights mentioned"
+ },
+ "APPLE_01|4222": {
+  "grade": 0,
+  "reason": "No environmental progress highlights provided"
+ },
+ "APPLE_02|3823": {
+  "grade": 2,
+  "reason": "Provides exact reduction percentage"
+ },
+ "APPLE_02|3827": {
+  "grade": 0,
+  "reason": "No 2015 emissions reduction figure provided"
+ },
+ "APPLE_02|3828": {
+  "grade": 2,
+  "reason": "States >55% reduction vs 2015"
+ },
+ "APPLE_02|3829": {
+  "grade": 1,
+  "reason": "Provides avoided emissions figure, but no 2015 comparison"
+ },
+ "APPLE_02|3835": {
+  "grade": 2,
+  "reason": "Provides 75% reduction figure"
+ },
+ "APPLE_02|3849": {
+  "grade": 2,
+  "reason": "Provides exact reduction figure"
+ },
+ "APPLE_02|3855": {
+  "grade": 2,
+  "reason": "Gives 55% emissions reduction since 2015"
+ },
+ "APPLE_02|3865": {
+  "grade": 1,
+  "reason": "Only aluminum-related reduction, not overall emissions"
+ },
+ "APPLE_02|3938": {
+  "grade": 1,
+  "reason": "Mentions reductions but not 2015 comparison"
+ },
+ "APPLE_02|3939": {
+  "grade": 1,
+  "reason": "Mentions emission cuts but not 2015 baseline"
+ },
+ "APPLE_02|3940": {
+  "grade": 0,
+  "reason": "No data on emissions reduction since 2015"
+ },
+ "APPLE_02|3949": {
+  "grade": 1,
+  "reason": "Mentions 75% target, not actual reduction"
+ },
+ "APPLE_02|4099": {
+  "grade": 0,
+  "reason": "No emission reduction figures mentioned"
+ },
+ "APPLE_02|4102": {
+  "grade": 0,
+  "reason": "No emission reduction figures mentioned"
+ },
+ "APPLE_02|4119": {
+  "grade": 1,
+  "reason": "No specific reduction figure provided"
+ },
+ "APPLE_02|4162": {
+  "grade": 0,
+  "reason": "No reduction figure provided"
+ },
+ "APPLE_02|4165": {
+  "grade": 0,
+  "reason": "No emission reduction figures provided"
+ },
+ "APPLE_02|4172": {
+  "grade": 0,
+  "reason": "No emission reduction figures provided"
+ },
+ "APPLE_02|4175": {
+  "grade": 1,
+  "reason": "Provides emissions data but no 2015 comparison"
+ },
+ "APPLE_02|4224": {
+  "grade": 1,
+  "reason": "No reduction figure provided"
+ },
+ "APPLE_02|4229": {
+  "grade": 0,
+  "reason": "No emission reduction data mentioned"
+ },
+ "APPLE_03|3823": {
+  "grade": 2,
+  "reason": "Directly states carbon neutral by 2030"
+ },
+ "APPLE_03|3830": {
+  "grade": 2,
+  "reason": "directly states 2030 carbon neutrality goal"
+ },
+ "APPLE_03|3835": {
+  "grade": 2,
+  "reason": "directly states commitment and targets"
+ },
+ "APPLE_03|3837": {
+  "grade": 2,
+  "reason": "States 2030 carbon\u2011neutral goal and 75% reduction target"
+ },
+ "APPLE_03|3839": {
+  "grade": 2,
+  "reason": "Directly states 2030 carbon\u2011neutral supply chain goal"
+ },
+ "APPLE_03|3846": {
+  "grade": 2,
+  "reason": "Directly states 2030 carbon\u2011neutral commitment"
+ },
+ "APPLE_03|3847": {
+  "grade": 2,
+  "reason": "states 2030 carbon neutrality and 75% reduction target"
+ },
+ "APPLE_03|3850": {
+  "grade": 1,
+  "reason": "Mentions Apple 2030 but lacks commitment details"
+ },
+ "APPLE_03|3852": {
+  "grade": 2,
+  "reason": "States 2030 carbon neutral goal"
+ },
+ "APPLE_03|3863": {
+  "grade": 1,
+  "reason": "Mentions 2030 pledge, but only for aluminum"
+ },
+ "APPLE_03|3899": {
+  "grade": 1,
+  "reason": "Mentions 2030 goal but lacks specific commitment details"
+ },
+ "APPLE_03|3925": {
+  "grade": 0,
+  "reason": "No mention of 2030 carbon neutrality commitment"
+ },
+ "APPLE_03|3949": {
+  "grade": 1,
+  "reason": "Mentions 2030 emissions reduction target"
+ },
+ "APPLE_03|3960": {
+  "grade": 2,
+  "reason": "Directly states 2030 carbon\u2011neutral goal"
+ },
+ "APPLE_03|4098": {
+  "grade": 0,
+  "reason": "No mention of 2030 carbon neutrality commitment"
+ },
+ "APPLE_03|4099": {
+  "grade": 0,
+  "reason": "No mention of Apple's 2030 commitment"
+ },
+ "APPLE_03|4102": {
+  "grade": 0,
+  "reason": "No mention of Apple's 2030 carbon neutrality pledge"
+ },
+ "APPLE_03|4114": {
+  "grade": 2,
+  "reason": "states commitment to carbon neutrality by 2030"
+ },
+ "APPLE_03|4119": {
+  "grade": 0,
+  "reason": "No mention of 2030 commitment"
+ },
+ "APPLE_03|4225": {
+  "grade": 1,
+  "reason": "Mentions 2030 goal but lacks commitment details"
+ },
+ "APPLE_04|3825": {
+  "grade": 2,
+  "reason": "Gives specific recycled material usage figures"
+ },
+ "APPLE_04|3827": {
+  "grade": 2,
+  "reason": "Provides specific recycled material percentages and examples"
+ },
+ "APPLE_04|3829": {
+  "grade": 2,
+  "reason": "Provides specific recycled material percentages"
+ },
+ "APPLE_04|3831": {
+  "grade": 1,
+  "reason": "Mentions goal, lacks specific progress data"
+ },
+ "APPLE_04|3832": {
+  "grade": 2,
+  "reason": "Provides specific recycled material percentages and goals"
+ },
+ "APPLE_04|3841": {
+  "grade": 2,
+  "reason": "Lists specific recycled material goals and achievements"
+ },
+ "APPLE_04|3849": {
+  "grade": 1,
+  "reason": "Mentions recycled materials but lacks specific progress data"
+ },
+ "APPLE_04|3861": {
+  "grade": 2,
+  "reason": "Provides specific recycled material percentages"
+ },
+ "APPLE_04|3866": {
+  "grade": 2,
+  "reason": "Shows 100% recycled aluminum in Mac Studio"
+ },
+ "APPLE_04|3867": {
+  "grade": 2,
+  "reason": "Provides 2023 recycled material percentage and targets"
+ },
+ "APPLE_04|3869": {
+  "grade": 2,
+  "reason": "Details Apple\u2019s recycled material advances"
+ },
+ "APPLE_04|3874": {
+  "grade": 2,
+  "reason": "Lists specific recycled material achievements"
+ },
+ "APPLE_04|3875": {
+  "grade": 2,
+  "reason": "Provides specific recycled material usage stats"
+ },
+ "APPLE_04|3876": {
+  "grade": 2,
+  "reason": "Gives specific recycled material progress figures"
+ },
+ "APPLE_04|3878": {
+  "grade": 2,
+  "reason": "Provides specific recycled material usage stats"
+ },
+ "APPLE_04|3879": {
+  "grade": 2,
+  "reason": "Provides specific recycled material percentages and examples"
+ },
+ "APPLE_04|3881": {
+  "grade": 2,
+  "reason": "Provides specific 2023 recycled material achievements"
+ },
+ "APPLE_04|4049": {
+  "grade": 0,
+  "reason": "No specific progress or data provided"
+ },
+ "APPLE_04|4216": {
+  "grade": 1,
+  "reason": "Provides limited recycled content figure"
+ },
+ "APPLE_04|4226": {
+  "grade": 2,
+  "reason": "Gives recycled content percentage for FY2023"
+ },
+ "APPLE_05|3823": {
+  "grade": 2,
+  "reason": "Shows renewable energy commitments and emission reductions"
+ },
+ "APPLE_05|3835": {
+  "grade": 1,
+  "reason": "Mentions scope 3 emission reduction target"
+ },
+ "APPLE_05|3839": {
+  "grade": 2,
+  "reason": "Details supplier clean energy program and renewable targets"
+ },
+ "APPLE_05|3840": {
+  "grade": 2,
+  "reason": "Directly describes supply\u2011chain emission actions"
+ },
+ "APPLE_05|3843": {
+  "grade": 2,
+  "reason": "Describes programs and strategies to cut supply\u2011chain emissions"
+ },
+ "APPLE_05|3849": {
+  "grade": 2,
+  "reason": "Directly outlines Apple's supply\u2011chain emission strategies"
+ },
+ "APPLE_05|3899": {
+  "grade": 1,
+  "reason": "Mentions clean electricity for supply chain emissions"
+ },
+ "APPLE_05|3900": {
+  "grade": 2,
+  "reason": "Directly describes supply\u2011chain renewable energy actions"
+ },
+ "APPLE_05|3907": {
+  "grade": 2,
+  "reason": "Describes supplier energy efficiency program"
+ },
+ "APPLE_05|3916": {
+  "grade": 2,
+  "reason": "Shows renewable energy program and emissions reductions"
+ },
+ "APPLE_05|3922": {
+  "grade": 2,
+  "reason": "Details Apple\u2019s supplier clean\u2011energy training and procurement initiatives"
+ },
+ "APPLE_05|3937": {
+  "grade": 2,
+  "reason": "Directly describes Apple's supply chain emission actions"
+ },
+ "APPLE_05|3947": {
+  "grade": 2,
+  "reason": "Directly describes Apple\u2019s supply\u2011chain emission programs"
+ },
+ "APPLE_05|3949": {
+  "grade": 2,
+  "reason": "Directly describes supply chain emission actions"
+ },
+ "APPLE_05|4119": {
+  "grade": 1,
+  "reason": "Mentions supply\u2011chain emissions scope, lacks mitigation details"
+ },
+ "APPLE_05|4165": {
+  "grade": 1,
+  "reason": "Describes emission modeling, not supply chain actions"
+ },
+ "APPLE_05|4189": {
+  "grade": 1,
+  "reason": "Provides metrics, not direct approach details"
+ },
+ "APPLE_05|4223": {
+  "grade": 1,
+  "reason": "Mentions scope 3 methodology only"
+ },
+ "APPLE_05|4224": {
+  "grade": 1,
+  "reason": "Mentions scope\u202f3 handling, but not full supply\u2011chain strategy"
+ },
+ "APPLE_05|4227": {
+  "grade": 1,
+  "reason": "Provides some supply\u2011chain emission mitigation details"
+ },
+ "TESLA_01|4296": {
+  "grade": 0,
+  "reason": "No CO2e avoidance figure provided"
+ },
+ "TESLA_01|4299": {
+  "grade": 2,
+  "reason": "Directly states 20\u202fmillion metric tons avoided"
+ },
+ "TESLA_01|4300": {
+  "grade": 0,
+  "reason": "No CO2e figure provided"
+ },
+ "TESLA_01|4302": {
+  "grade": 0,
+  "reason": "No CO2e avoidance figure provided"
+ },
+ "TESLA_01|4303": {
+  "grade": 1,
+  "reason": "Provides per\u2011vehicle avoidance, not 2023 total."
+ },
+ "TESLA_01|4305": {
+  "grade": 0,
+  "reason": "No mention of customer CO2e avoidance"
+ },
+ "TESLA_01|4308": {
+  "grade": 0,
+  "reason": "No CO2e emissions data provided"
+ },
+ "TESLA_01|4309": {
+  "grade": 0,
+  "reason": "No CO2e data, only water usage"
+ },
+ "TESLA_01|4310": {
+  "grade": 0,
+  "reason": "No CO2e avoidance figure provided"
+ },
+ "TESLA_01|4312": {
+  "grade": 0,
+  "reason": "No mention of Tesla or emissions avoided"
+ },
+ "TESLA_01|4313": {
+  "grade": 0,
+  "reason": "No CO2e data or relevant information"
+ },
+ "TESLA_01|4314": {
+  "grade": 0,
+  "reason": "No CO2e emissions figure provided"
+ },
+ "TESLA_01|4319": {
+  "grade": 0,
+  "reason": "No CO2e emissions data mentioned"
+ },
+ "TESLA_01|4322": {
+  "grade": 0,
+  "reason": "No CO2e emissions data mentioned"
+ },
+ "TESLA_01|4323": {
+  "grade": 0,
+  "reason": "No emission figure provided"
+ },
+ "TESLA_02|4295": {
+  "grade": 1,
+  "reason": "General mission, no specific emission data"
+ },
+ "TESLA_02|4296": {
+  "grade": 1,
+  "reason": "Mentions Tesla-related sectors but no contribution details"
+ },
+ "TESLA_02|4297": {
+  "grade": 1,
+  "reason": "Mentions products displacing fossil fuels, relevant but vague"
+ },
+ "TESLA_02|4300": {
+  "grade": 1,
+  "reason": "Provides general but no specific details"
+ },
+ "TESLA_02|4301": {
+  "grade": 2,
+  "reason": "Describes Tesla's emissions reduction actions and goals"
+ },
+ "TESLA_02|4302": {
+  "grade": 2,
+  "reason": "Describes Tesla's net-zero and renewable initiatives."
+ },
+ "TESLA_02|4303": {
+  "grade": 2,
+  "reason": "Shows Tesla EVs avoid ~51\u202ft CO2e over 17\u202fyears"
+ },
+ "TESLA_02|4304": {
+  "grade": 0,
+  "reason": "No Tesla info, unrelated content"
+ },
+ "TESLA_02|4305": {
+  "grade": 2,
+  "reason": "Details Tesla's emission-reduction actions"
+ },
+ "TESLA_02|4307": {
+  "grade": 2,
+  "reason": "Provides specific actions and metrics on energy reduction and renewables"
+ },
+ "TESLA_02|4308": {
+  "grade": 1,
+  "reason": "Shows Tesla's solar electricity reduces emissions"
+ },
+ "TESLA_02|4309": {
+  "grade": 0,
+  "reason": "Focuses on water use, not emissions"
+ },
+ "TESLA_02|4310": {
+  "grade": 2,
+  "reason": "Shows efficient EVs and renewable charging reduce emissions"
+ },
+ "TESLA_02|4314": {
+  "grade": 0,
+  "reason": "No emission info, just usage stats"
+ },
+ "TESLA_02|4319": {
+  "grade": 0,
+  "reason": "Irrelevant to emissions reduction"
+ },
+ "TESLA_02|4322": {
+  "grade": 0,
+  "reason": "No mention of emissions reduction efforts"
+ },
+ "TESLA_02|4330": {
+  "grade": 0,
+  "reason": "Doesn't address emissions reduction"
+ },
+ "TESLA_02|4333": {
+  "grade": 1,
+  "reason": "Generic claim, lacks specific details"
+ },
+ "TESLA_03|4295": {
+  "grade": 1,
+  "reason": "Briefly mentions sustainable manufacturing approach"
+ },
+ "TESLA_03|4296": {
+  "grade": 0,
+  "reason": "No mention of manufacturing approach"
+ },
+ "TESLA_03|4300": {
+  "grade": 1,
+  "reason": "Mentions decarbonizing manufacturing and footprint reduction"
+ },
+ "TESLA_03|4301": {
+  "grade": 1,
+  "reason": "Mentions emissions goals, renewable power, not detailed manufacturing."
+ },
+ "TESLA_03|4302": {
+  "grade": 1,
+  "reason": "Mentions net\u2011zero, renewable power, lifecycle manufacturing"
+ },
+ "TESLA_03|4303": {
+  "grade": 0,
+  "reason": "No info on manufacturing approach"
+ },
+ "TESLA_03|4304": {
+  "grade": 1,
+  "reason": "Mentions sustainability focus, lacks specific approach details"
+ },
+ "TESLA_03|4305": {
+  "grade": 1,
+  "reason": "Shows sustainable sourcing and supplier emission reductions"
+ },
+ "TESLA_03|4307": {
+  "grade": 2,
+  "reason": "Details efficient factories, renewable sourcing, energy reduction"
+ },
+ "TESLA_03|4308": {
+  "grade": 1,
+  "reason": "Shows renewable electricity powering manufacturing"
+ },
+ "TESLA_03|4309": {
+  "grade": 1,
+  "reason": "Shows water-use reduction in manufacturing"
+ },
+ "TESLA_03|4310": {
+  "grade": 1,
+  "reason": "Mentions sustainability but not manufacturing approach"
+ },
+ "TESLA_03|4312": {
+  "grade": 1,
+  "reason": "Shows use of less-toxic reagents in production"
+ },
+ "TESLA_03|4313": {
+  "grade": 1,
+  "reason": "Mentions low carbon footprint, lacks manufacturing details"
+ },
+ "TESLA_03|4319": {
+  "grade": 0,
+  "reason": "Irrelevant; discusses safety, not manufacturing sustainability"
+ },
+ "TESLA_03|4322": {
+  "grade": 0,
+  "reason": "No mention of sustainable manufacturing approach"
+ },
+ "TESLA_03|4324": {
+  "grade": 0,
+  "reason": "Focuses on employees, not sustainable manufacturing"
+ },
+ "TESLA_03|4325": {
+  "grade": 0,
+  "reason": "No info on sustainable manufacturing approach"
+ },
+ "TESLA_03|4329": {
+  "grade": 0,
+  "reason": "Focuses on labor rights, not sustainability"
+ },
+ "TESLA_03|4333": {
+  "grade": 0,
+  "reason": "Lacks manufacturing details, only generic tagline"
+ },
+ "TESLA_04|4295": {
+  "grade": 0,
+  "reason": "No mention of energy storage business specifics"
+ },
+ "TESLA_04|4297": {
+  "grade": 1,
+  "reason": "Mentions storage but lacks supporting details"
+ },
+ "TESLA_04|4300": {
+  "grade": 0,
+  "reason": "No mention of energy storage business"
+ },
+ "TESLA_04|4301": {
+  "grade": 0,
+  "reason": "No mention of energy storage business."
+ },
+ "TESLA_04|4302": {
+  "grade": 0,
+  "reason": "No mention of energy storage business"
+ },
+ "TESLA_04|4303": {
+  "grade": 0,
+  "reason": "Irrelevant; discusses EV emissions, not energy storage."
+ },
+ "TESLA_04|4304": {
+  "grade": 0,
+  "reason": "No mention of Tesla energy storage business"
+ },
+ "TESLA_04|4305": {
+  "grade": 0,
+  "reason": "No mention of energy storage business."
+ },
+ "TESLA_04|4307": {
+  "grade": 0,
+  "reason": "No mention of energy storage business"
+ },
+ "TESLA_04|4308": {
+  "grade": 0,
+  "reason": "Irrelevant to energy storage business"
+ },
+ "TESLA_04|4310": {
+  "grade": 0,
+  "reason": "No mention of energy storage business."
+ },
+ "TESLA_04|4313": {
+  "grade": 0,
+  "reason": "No mention of energy storage or sustainability transition"
+ },
+ "TESLA_04|4322": {
+  "grade": 0,
+  "reason": "Irrelevant to energy storage business"
+ },
+ "TESLA_04|4323": {
+  "grade": 2,
+  "reason": "Highlights emission cuts, grid reliability, affordability for renewables"
+ },
+ "TESLA_04|4325": {
+  "grade": 0,
+  "reason": "Irrelevant to energy storage business"
+ },
+ "TESLA_04|4330": {
+  "grade": 1,
+  "reason": "Mentions cobalt\u2011free batteries for energy storage"
+ },
+ "TESLA_04|4333": {
+  "grade": 0,
+  "reason": "No specific info on energy storage business"
+ },
+ "TESLA_05|4295": {
+  "grade": 1,
+  "reason": "Vague claim of superiority, no specific benefits"
+ },
+ "TESLA_05|4296": {
+  "grade": 1,
+  "reason": "Only sector emission data, no explicit EV benefits"
+ },
+ "TESLA_05|4297": {
+  "grade": 1,
+  "reason": "Mentions displacing fossil fuels, no specifics"
+ },
+ "TESLA_05|4300": {
+  "grade": 2,
+  "reason": "States decarbonization and better lifecycle impact"
+ },
+ "TESLA_05|4301": {
+  "grade": 1,
+  "reason": "Mentions emissions reduction and renewable electricity"
+ },
+ "TESLA_05|4302": {
+  "grade": 1,
+  "reason": "Mentions emissions reduction, not specific EV benefits"
+ },
+ "TESLA_05|4303": {
+  "grade": 2,
+  "reason": "Provides CO2e avoidance figures and greener electricity claim"
+ },
+ "TESLA_05|4308": {
+  "grade": 0,
+  "reason": "Doesn't address EV environmental benefits"
+ },
+ "TESLA_05|4309": {
+  "grade": 1,
+  "reason": "Mentions water reduction per vehicle, not EV benefits"
+ },
+ "TESLA_05|4310": {
+  "grade": 2,
+  "reason": "Lists lower emissions and energy use benefits"
+ },
+ "TESLA_05|4313": {
+  "grade": 1,
+  "reason": "Only vague mention of low carbon footprint"
+ },
+ "TESLA_05|4314": {
+  "grade": 0,
+  "reason": "No environmental benefit information provided"
+ },
+ "TESLA_05|4319": {
+  "grade": 0,
+  "reason": "No environmental benefits mentioned"
+ },
+ "TESLA_05|4322": {
+  "grade": 0,
+  "reason": "Irrelevant to environmental benefits"
+ },
+ "TESLA_05|4330": {
+  "grade": 0,
+  "reason": "No environmental benefits discussed"
+ },
+ "TESLA_05|4333": {
+  "grade": 1,
+  "reason": "Vague, no specific environmental benefits mentioned"
+ },
+ "MICROSOFT_01|4335": {
+  "grade": 0,
+  "reason": "No specific highlights mentioned"
+ },
+ "MICROSOFT_01|4373": {
+  "grade": 0,
+  "reason": "No highlights provided"
+ },
+ "MICROSOFT_01|4403": {
+  "grade": 1,
+  "reason": "Mentions segment info, not actual FY2024 highlights"
+ },
+ "MICROSOFT_01|4455": {
+  "grade": 0,
+  "reason": "No business highlights mentioned"
+ },
+ "MICROSOFT_01|4456": {
+  "grade": 0,
+  "reason": "No specific FY2024 highlights provided"
+ },
+ "MICROSOFT_01|4457": {
+  "grade": 2,
+  "reason": "lists FY24 business highlights with figures"
+ },
+ "MICROSOFT_01|4463": {
+  "grade": 0,
+  "reason": "No FY2024 highlights mentioned"
+ },
+ "MICROSOFT_01|4464": {
+  "grade": 0,
+  "reason": "No major highlights listed"
+ },
+ "MICROSOFT_01|4471": {
+  "grade": 2,
+  "reason": "Provides key FY2024 financial highlights"
+ },
+ "MICROSOFT_01|4473": {
+  "grade": 1,
+  "reason": "Provides segment revenue data, but not full highlights"
+ },
+ "MICROSOFT_01|4474": {
+  "grade": 1,
+  "reason": "Provides partial segment revenue highlights"
+ },
+ "MICROSOFT_01|4480": {
+  "grade": 1,
+  "reason": "Partial financial highlights, lacks full overview"
+ },
+ "MICROSOFT_01|4534": {
+  "grade": 0,
+  "reason": "No business highlights mentioned"
+ },
+ "MICROSOFT_01|4591": {
+  "grade": 2,
+  "reason": "Provides FY24 revenue, net income, EPS figures"
+ },
+ "MICROSOFT_01|4594": {
+  "grade": 0,
+  "reason": "Irrelevant financial allocation data"
+ },
+ "MICROSOFT_01|4596": {
+  "grade": 0,
+  "reason": "No business highlights provided"
+ },
+ "MICROSOFT_01|4599": {
+  "grade": 0,
+  "reason": "Irrelevant financial detail"
+ },
+ "MICROSOFT_01|4613": {
+  "grade": 0,
+  "reason": "Tax loss details, not business highlights"
+ },
+ "MICROSOFT_01|4618": {
+  "grade": 0,
+  "reason": "Irrelevant financial note, no highlights"
+ },
+ "MICROSOFT_01|4622": {
+  "grade": 0,
+  "reason": "Irrelevant content, no business highlights mentioned"
+ },
+ "MICROSOFT_01|4638": {
+  "grade": 0,
+  "reason": "Irrelevant content"
+ },
+ "MICROSOFT_01|4645": {
+  "grade": 1,
+  "reason": "Provides FY2024 segment revenue and income data"
+ },
+ "MICROSOFT_01|4647": {
+  "grade": 1,
+  "reason": "Only cloud revenue figures, not full highlights"
+ },
+ "MICROSOFT_01|4681": {
+  "grade": 0,
+  "reason": "No business highlights mentioned"
+ },
+ "MICROSOFT_02|4335": {
+  "grade": 1,
+  "reason": "Mentions AI shift but lacks strategic detail"
+ },
+ "MICROSOFT_02|4336": {
+  "grade": 2,
+  "reason": "Shows AI as core strategic focus"
+ },
+ "MICROSOFT_02|4340": {
+  "grade": 1,
+  "reason": "Describes AI vision, not explicit strategy"
+ },
+ "MICROSOFT_02|4341": {
+  "grade": 2,
+  "reason": "Shows AI central to strategy via Copilot platforms"
+ },
+ "MICROSOFT_02|4344": {
+  "grade": 2,
+  "reason": "Shows AI integrated into strategy and products"
+ },
+ "MICROSOFT_02|4347": {
+  "grade": 1,
+  "reason": "Provides supporting AI product details, not full strategy"
+ },
+ "MICROSOFT_02|4348": {
+  "grade": 2,
+  "reason": "Shows AI central to strategy via apps"
+ },
+ "MICROSOFT_02|4376": {
+  "grade": 2,
+  "reason": "Shows AI central to Microsoft's strategy"
+ },
+ "MICROSOFT_02|4377": {
+  "grade": 2,
+  "reason": "Shows AI central to strategy"
+ },
+ "MICROSOFT_02|4378": {
+  "grade": 0,
+  "reason": "No mention of AI role"
+ },
+ "MICROSOFT_02|4379": {
+  "grade": 2,
+  "reason": "Shows AI as core to product strategy"
+ },
+ "MICROSOFT_02|4380": {
+  "grade": 2,
+  "reason": "Shows AI integrated into products as strategic focus"
+ },
+ "MICROSOFT_02|4381": {
+  "grade": 1,
+  "reason": "Shows AI integrated into products and strategy"
+ },
+ "MICROSOFT_02|4382": {
+  "grade": 1,
+  "reason": "Mentions AI as cloud capability, not explicit role"
+ },
+ "MICROSOFT_02|4384": {
+  "grade": 2,
+  "reason": "Shows AI central to Microsoft strategy"
+ },
+ "MICROSOFT_02|4389": {
+  "grade": 1,
+  "reason": "Brief AI mention, lacks detail"
+ },
+ "MICROSOFT_02|4390": {
+  "grade": 2,
+  "reason": "Directly describes AI's strategic role"
+ },
+ "MICROSOFT_02|4391": {
+  "grade": 0,
+  "reason": "No mention of AI in the passage"
+ },
+ "MICROSOFT_02|4408": {
+  "grade": 1,
+  "reason": "Mentions AI in offerings, partially relevant"
+ },
+ "MICROSOFT_02|4432": {
+  "grade": 1,
+  "reason": "Shows AI as strategic focus"
+ },
+ "MICROSOFT_02|4433": {
+  "grade": 2,
+  "reason": "Shows AI as consumer experience driver"
+ },
+ "MICROSOFT_02|4434": {
+  "grade": 1,
+  "reason": "Mentions AI as strategic focus"
+ },
+ "MICROSOFT_03|4379": {
+  "grade": 0,
+  "reason": "No operating segment information provided"
+ },
+ "MICROSOFT_03|4382": {
+  "grade": 0,
+  "reason": "No operating segment information provided"
+ },
+ "MICROSOFT_03|4385": {
+  "grade": 0,
+  "reason": "No mention of operating segments"
+ },
+ "MICROSOFT_03|4402": {
+  "grade": 2,
+  "reason": "Lists the three operating segments"
+ },
+ "MICROSOFT_03|4403": {
+  "grade": 1,
+  "reason": "Only mentions one segment, not full list"
+ },
+ "MICROSOFT_03|4414": {
+  "grade": 0,
+  "reason": "No segment names mentioned"
+ },
+ "MICROSOFT_03|4421": {
+  "grade": 2,
+  "reason": "Directly lists main operating segments"
+ },
+ "MICROSOFT_03|4422": {
+  "grade": 0,
+  "reason": "No operating segment information provided"
+ },
+ "MICROSOFT_03|4423": {
+  "grade": 0,
+  "reason": "No operating segment information provided"
+ },
+ "MICROSOFT_03|4428": {
+  "grade": 0,
+  "reason": "No operating segment information provided"
+ },
+ "MICROSOFT_03|4430": {
+  "grade": 0,
+  "reason": "No operating segment information provided"
+ },
+ "MICROSOFT_03|4433": {
+  "grade": 1,
+  "reason": "Mentions segment-like areas but not main operating segments"
+ },
+ "MICROSOFT_03|4438": {
+  "grade": 0,
+  "reason": "No mention of operating segments"
+ },
+ "MICROSOFT_03|4441": {
+  "grade": 0,
+  "reason": "Does not mention operating segments"
+ },
+ "MICROSOFT_03|4442": {
+  "grade": 0,
+  "reason": "No operating segment information provided"
+ },
+ "MICROSOFT_03|4455": {
+  "grade": 0,
+  "reason": "No operating segment information provided"
+ },
+ "MICROSOFT_03|4463": {
+  "grade": 2,
+  "reason": "Lists the three main operating segments"
+ },
+ "MICROSOFT_03|4472": {
+  "grade": 0,
+  "reason": "No segment list provided"
+ },
+ "MICROSOFT_03|4473": {
+  "grade": 2,
+  "reason": "Lists all main operating segments"
+ },
+ "MICROSOFT_03|4526": {
+  "grade": 0,
+  "reason": "No operating segment information provided"
+ },
+ "MICROSOFT_03|4613": {
+  "grade": 0,
+  "reason": "Irrelevant tax details, no segment info"
+ },
+ "MICROSOFT_03|4620": {
+  "grade": 0,
+  "reason": "No operating segment information provided"
+ },
+ "MICROSOFT_03|4621": {
+  "grade": 0,
+  "reason": "No operating segment information provided"
+ },
+ "MICROSOFT_03|4640": {
+  "grade": 1,
+  "reason": "Only describes one segment, not all main segments"
+ },
+ "MICROSOFT_03|4641": {
+  "grade": 1,
+  "reason": "Lists two segments, missing full set"
+ },
+ "MICROSOFT_03|4642": {
+  "grade": 2,
+  "reason": "Lists main operating segments directly"
+ },
+ "MICROSOFT_04|4342": {
+  "grade": 1,
+  "reason": "Supports cloud growth, lacks direct performance figures."
+ },
+ "MICROSOFT_04|4379": {
+  "grade": 0,
+  "reason": "No cloud business contribution details provided"
+ },
+ "MICROSOFT_04|4382": {
+  "grade": 1,
+  "reason": "Describes cloud benefits but lacks performance impact data"
+ },
+ "MICROSOFT_04|4385": {
+  "grade": 0,
+  "reason": "No performance contribution details provided"
+ },
+ "MICROSOFT_04|4389": {
+  "grade": 0,
+  "reason": "No data on cloud's performance impact"
+ },
+ "MICROSOFT_04|4390": {
+  "grade": 0,
+  "reason": "No performance contribution details provided"
+ },
+ "MICROSOFT_04|4391": {
+  "grade": 1,
+  "reason": "Mentions cloud business but lacks performance details"
+ },
+ "MICROSOFT_04|4412": {
+  "grade": 1,
+  "reason": "Mentions cloud segment but lacks performance contribution data"
+ },
+ "MICROSOFT_04|4416": {
+  "grade": 1,
+  "reason": "Mentions Azure but lacks performance contribution details"
+ },
+ "MICROSOFT_04|4432": {
+  "grade": 0,
+  "reason": "No performance contribution details provided"
+ },
+ "MICROSOFT_04|4456": {
+  "grade": 1,
+  "reason": "Mentions cloud services but lacks performance details"
+ },
+ "MICROSOFT_04|4457": {
+  "grade": 2,
+  "reason": "Shows cloud revenue growth and impact"
+ },
+ "MICROSOFT_04|4459": {
+  "grade": 0,
+  "reason": "No data on cloud contribution"
+ },
+ "MICROSOFT_04|4464": {
+  "grade": 1,
+  "reason": "Mentions cloud metric but lacks performance impact details"
+ },
+ "MICROSOFT_04|4465": {
+  "grade": 1,
+  "reason": "Only defines cloud metrics, no contribution data"
+ },
+ "MICROSOFT_04|4467": {
+  "grade": 1,
+  "reason": "Mentions cloud services revenue but lacks performance details"
+ },
+ "MICROSOFT_04|4473": {
+  "grade": 2,
+  "reason": "Shows cloud revenue and 20% growth"
+ },
+ "MICROSOFT_04|4474": {
+  "grade": 2,
+  "reason": "Provides cloud revenue growth figures"
+ },
+ "MICROSOFT_04|4475": {
+  "grade": 2,
+  "reason": "Provides cloud revenue growth figures"
+ },
+ "MICROSOFT_04|4638": {
+  "grade": 0,
+  "reason": "No cloud performance details provided"
+ },
+ "MICROSOFT_04|4641": {
+  "grade": 0,
+  "reason": "No performance data or impact mentioned"
+ },
+ "MICROSOFT_04|4645": {
+  "grade": 2,
+  "reason": "Shows cloud revenue and operating income figures"
+ },
+ "MICROSOFT_04|4647": {
+  "grade": 2,
+  "reason": "Provides cloud revenue figures showing contribution"
+ },
+ "MICROSOFT_05|4335": {
+  "grade": 0,
+  "reason": "No financial performance data provided"
+ },
+ "MICROSOFT_05|4369": {
+  "grade": 0,
+  "reason": "Only share repurchase info, no performance highlights"
+ },
+ "MICROSOFT_05|4402": {
+  "grade": 0,
+  "reason": "No financial performance data provided"
+ },
+ "MICROSOFT_05|4403": {
+  "grade": 0,
+  "reason": "No financial performance data provided"
+ },
+ "MICROSOFT_05|4455": {
+  "grade": 0,
+  "reason": "No financial performance data provided"
+ },
+ "MICROSOFT_05|4457": {
+  "grade": 2,
+  "reason": "directly lists key financial highlights"
+ },
+ "MICROSOFT_05|4463": {
+  "grade": 0,
+  "reason": "No financial performance data provided"
+ },
+ "MICROSOFT_05|4464": {
+  "grade": 0,
+  "reason": "No financial highlights provided"
+ },
+ "MICROSOFT_05|4465": {
+  "grade": 0,
+  "reason": "No actual performance figures provided"
+ },
+ "MICROSOFT_05|4471": {
+  "grade": 2,
+  "reason": "Provides key revenue and margin highlights"
+ },
+ "MICROSOFT_05|4472": {
+  "grade": 1,
+  "reason": "Provides some key financial figures but not full highlights"
+ },
+ "MICROSOFT_05|4473": {
+  "grade": 2,
+  "reason": "Provides key revenue and growth figures"
+ },
+ "MICROSOFT_05|4474": {
+  "grade": 2,
+  "reason": "Provides key revenue and growth figures"
+ },
+ "MICROSOFT_05|4489": {
+  "grade": 0,
+  "reason": "No performance data, just methodology"
+ },
+ "MICROSOFT_05|4516": {
+  "grade": 0,
+  "reason": "No financial performance data provided"
+ },
+ "MICROSOFT_05|4530": {
+  "grade": 0,
+  "reason": "No financial performance data provided"
+ },
+ "MICROSOFT_05|4531": {
+  "grade": 0,
+  "reason": "No financial highlights mentioned"
+ },
+ "MICROSOFT_05|4591": {
+  "grade": 2,
+  "reason": "Provides revenue, net income, EPS figures"
+ },
+ "MICROSOFT_05|4638": {
+  "grade": 0,
+  "reason": "No financial performance highlights mentioned"
+ },
+ "MICROSOFT_05|4647": {
+  "grade": 1,
+  "reason": "Only cloud revenue figures, partial highlight"
+ },
+ "MICROSOFT_05|4649": {
+  "grade": 0,
+  "reason": "No performance highlights, just asset data"
+ },
+ "MICROSOFT_05|4650": {
+  "grade": 0,
+  "reason": "No financial performance data provided"
+ },
+ "MICROSOFT_05|4651": {
+  "grade": 0,
+  "reason": "No financial performance information provided"
+ },
+ "MICROSOFT_05|4662": {
+  "grade": 0,
+  "reason": "No financial performance data provided"
+ },
+ "MICROSOFT_05|4671": {
+  "grade": 0,
+  "reason": "Irrelevant audit methodology"
+ },
+ "MICROSOFT_05|4672": {
+  "grade": 0,
+  "reason": "Irrelevant audit details, no performance data"
+ },
+ "MICROSOFT_05|4681": {
+  "grade": 0,
+  "reason": "No financial performance information provided"
+ },
+ "APPLE_01|3831": {
+  "grade": 1,
+  "reason": "Provides related sustainability goal, not actual highlights"
+ },
+ "APPLE_01|3874": {
+  "grade": 2,
+  "reason": "Lists recycled material milestones"
+ },
+ "APPLE_01|4149": {
+  "grade": 2,
+  "reason": "Provides specific environmental progress figures"
+ },
+ "APPLE_01|4171": {
+  "grade": 0,
+  "reason": "No environmental progress details provided"
+ },
+ "APPLE_01|4188": {
+  "grade": 0,
+  "reason": "No environmental progress details provided"
+ },
+ "APPLE_02|3830": {
+  "grade": 2,
+  "reason": "Gives 55% reduction figure since 2015"
+ },
+ "APPLE_02|3907": {
+  "grade": 1,
+  "reason": "Relevant context but no reduction figure provided"
+ },
+ "APPLE_04|3886": {
+  "grade": 1,
+  "reason": "General commitment, no specific progress data"
+ },
+ "APPLE_05|3838": {
+  "grade": 2,
+  "reason": "Directly describes supply chain decarbonization actions"
+ },
+ "APPLE_05|3913": {
+  "grade": 2,
+  "reason": "Directly explains Apple's supply\u2011chain emission strategy"
+ },
+ "TESLA_02|4313": {
+  "grade": 0,
+  "reason": "No specific details on emissions reduction"
+ },
+ "TESLA_02|4323": {
+  "grade": 1,
+  "reason": "Mentions emission reduction via renewable energy products"
+ },
+ "MICROSOFT_01|4371": {
+  "grade": 0,
+  "reason": "Only dividend details, no business highlights."
+ },
+ "MICROSOFT_01|4372": {
+  "grade": 0,
+  "reason": "No FY2024 business highlights mentioned"
+ },
+ "MICROSOFT_01|4451": {
+  "grade": 0,
+  "reason": "No business highlights mentioned"
+ },
+ "MICROSOFT_01|4484": {
+  "grade": 0,
+  "reason": "Irrelevant tax details"
+ },
+ "MICROSOFT_01|4486": {
+  "grade": 0,
+  "reason": "Only tax figures, no business highlights."
+ },
+ "MICROSOFT_01|4615": {
+  "grade": 0,
+  "reason": "Irrelevant tax expense details"
+ },
+ "MICROSOFT_01|4657": {
+  "grade": 0,
+  "reason": "No business highlights mentioned"
+ },
+ "MICROSOFT_02|4387": {
+  "grade": 1,
+  "reason": "Shows AI integrated into products, supporting strategy"
+ },
+ "MICROSOFT_02|4502": {
+  "grade": 1,
+  "reason": "Mentions AI investment in strategy"
+ },
+ "MICROSOFT_03|4334": {
+  "grade": 1,
+  "reason": "Only a contents list, no segment details"
+ },
+ "MICROSOFT_03|4380": {
+  "grade": 0,
+  "reason": "No operating segment information provided"
+ },
+ "MICROSOFT_03|4387": {
+  "grade": 1,
+  "reason": "Mentions one segment but not full list"
+ },
+ "MICROSOFT_03|4474": {
+  "grade": 2,
+  "reason": "Lists the three main operating segments"
+ },
+ "MICROSOFT_03|4564": {
+  "grade": 0,
+  "reason": "No operating segment information provided"
+ },
+ "MICROSOFT_04|4387": {
+  "grade": 0,
+  "reason": "No performance contribution details provided"
+ },
+ "MICROSOFT_04|4472": {
+  "grade": 2,
+  "reason": "Gives cloud margin and growth details"
+ },
+ "MICROSOFT_05|4337": {
+  "grade": 2,
+  "reason": "Provides revenue and operating income figures"
+ },
+ "MICROSOFT_05|4382": {
+  "grade": 0,
+  "reason": "No financial performance data provided"
+ },
+ "MICROSOFT_05|4454": {
+  "grade": 0,
+  "reason": "No financial performance data provided"
+ }
+}

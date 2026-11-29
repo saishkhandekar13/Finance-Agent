@@ -1,0 +1,47 @@
+{
+  "APPLE_01": {
+    "relevant_chunk_ids": [3827, 3828, 3823, 3824, 3867, 3900]
+  },
+  "APPLE_02": {
+    "relevant_chunk_ids": [3823, 3855]
+  },
+  "APPLE_03": {
+    "relevant_chunk_ids": [3847, 3835, 3830, 3850]
+  },
+  "APPLE_04": {
+    "relevant_chunk_ids": [3825, 3876, 3881, 3867, 3869, 3827]
+  },
+  "APPLE_05": {
+    "relevant_chunk_ids": [3947, 3839, 3840, 3823, 3907, 3849, 3843]
+  },
+  "TESLA_01": {
+    "relevant_chunk_ids": [4299]
+  },
+  "TESLA_02": {
+    "relevant_chunk_ids": [4303, 4307, 4308, 4301, 4296, 4304]
+  },
+  "TESLA_03": {
+    "relevant_chunk_ids": [4307, 4304, 4309, 4308, 4301, 4300]
+  },
+  "TESLA_04": {
+    "relevant_chunk_ids": [4323, 4297, 4308, 4295]
+  },
+  "TESLA_05": {
+    "relevant_chunk_ids": [4310, 4303, 4300, 4308, 4297]
+  },
+  "MICROSOFT_01": {
+    "relevant_chunk_ids": [4457, 4473, 4474, 4647, 4335]
+  },
+  "MICROSOFT_02": {
+    "relevant_chunk_ids": [4377, 4376, 4341, 4347, 4379, 4381, 4432, 4344]
+  },
+  "MICROSOFT_03": {
+    "relevant_chunk_ids": [4403, 4640, 4641, 4463]
+  },
+  "MICROSOFT_04": {
+    "relevant_chunk_ids": [4647, 4457, 4382, 4465, 4473, 4474, 4432]
+  },
+  "MICROSOFT_05": {
+    "relevant_chunk_ids": [4457, 4473, 4474, 4647, 4472, 4455]
+  }
+}

@@ -1,0 +1,226 @@
+Embedding model initialized successfully!
+
+=================================================================
+QUERY: Report highlights
+
+Result 1
+Page: 102
+Similarity: 0.5917
+
+
+
+
+
+
+Result 2
+Page: 111
+Similarity: 0.2891
+Forward-looking statements
+The report is provided voluntarily, and does not cover all information
+about our business. References in this report to information should
+not be construed as a characterization regarding the materiality
+of such information to our financial results or for purposes of the
+U.S. securities, or any other, laws or requirements. While certain
+matters discussed in this report may be significant, any significance
+should not be read as necessarily rising to the level of materia
+
+Result 3
+Page: 69
+Similarity: 0.2367
+To learn more about our work with our suppliers,
+see our People and Environment in Our Supply Chain
+2024 Annual Progress Report. Industry engagement
+Through partnerships and coalitions, we contribute
+to various industries by sharing proprietary tools and
+standards and pursuing policy objectives that drive
+toward our shared goals. We regularly evaluate our
+engagement with U.S. federal trade associations. As part of this process, we’re assessing relevant
+trade association positions on climate and 
+
+Result 4
+Page: 86
+Similarity: 0.236
+We used a 1978 federal
+law called the Public Utility Regulatory Policies Act
+(PURPA) to structure the project. We then applied
+this same structure to two more large solar PV and
+biogas fuel cell projects in North Carolina and two
+microhydro projects in Oregon. This was a landmark
+moment in corporate renewable energy development
+and led to an increased use of PURPA in these states. 2012
+Direct Access: In California and Oregon, we’ve
+used a program called Direct Access to bypass the
+default electr
+
+Result 5
+Page: 103
+Similarity: 0.2342
+Review of internal and external documentary evidence produced by Apple;
+3. Audit of environmental performance data presented in the Report, including a detailed review
+of a sample of data against source data; and
+4. Review of Apple information systems for  collection, aggregation, analysis and internal
+verification and review of environmental data. Apex Companies, LLC
+Page 2 of 2
+The work was planned and carried out to provide limited assurance for all indicators and we believe it
+provides an ap
+
+=================================================================
+QUERY: Goals and progress
+
+Result 1
+Page: 70
+Similarity: 0.4143
+Collaborative impact
+We make public commitments alongside our partners
+to clarify our support and signal the change we’re
+working to create. We’re transparent about the
+progress we make against these commitments so
+that we and our partners can be accountable for
+results. The work we do with others yields tangible
+outcomes across our environmental goals — and it
+encourages broader action. An example of these collaborative efforts is our
+participation in RE100 — an energy initiative aimed
+at scali
+
+Result 2
+Page: 73
+Similarity: 0.3962
+Supporting communities worldwide
+Through our engagement efforts,
+we work directly with groups and
+individuals who are addressing
+environmental injustice in their
+communities. We evaluate each
+opportunity based on the potential
+to scale a proven environmental
+approach, test or pilot an
+innovation, or take steps to improve
+equity in communities that are
+disproportionately impacted by
+climate change and environmental
+dangers. When we partner with
+another organization, our success
+hinges on close co
+
+Result 3
+Page: 13
+Similarity: 0.3913
+Environmental progress can and should be good
+for business. We underpin our climate strategy with
+strong business principles and innovation while
+harnessing the power of markets to replicate our
+solutions at scale — aiming to create the impact
+necessary to meet global reduction targets. We’re
+also working to accelerate the global transition
+toward decarbonization while exploring the next
+generation of solutions and advocating for stronger
+policies. These efforts include fostering new
+and strengt
+
+Result 4
+Page: 102
+Similarity: 0.3912
+
+
+
+
+
+
+Result 5
+Page: 3
+Similarity: 0.3846
+And that progress is
+sorely needed, because the impacts of climate change are all around
+us. Its frontlines are not in boardrooms or government buildings —
+they’re in communities. And we owe it to our global community
+to rise to the challenge of climate change with all the innovation,
+empathy, and commitment we can muster. Lisa Jackson
+VP, Environment, Policy and Social Initiatives
+
+=================================================================
+QUERY: Apple reduced greenhouse gas emissions by more than 55 percent
+
+Result 1
+Page: 35
+Similarity: 0.7054
+Carbon removal
+Science shows that limiting the
+planet’s warming to 1.5° C will
+require both deeply decarbonizing
+industrial emissions over the
+next 30 years and significantly
+ramping up carbon removal to
+address the surplus carbon dioxide
+(CO2) already in the atmosphere. To catalyze efforts to reach a 1.5° C
+pathway, Apple is scaling up carbon
+removal solutions, beginning with
+those that are available today,
+while exploring the solutions
+of the future. Approach
+Apple is unequivocal in our priori
+
+Result 2
+Page: 14
+Similarity: 0.6802
+In 2023, we estimate that our
+environmental programs avoided
+31 million metric tons of emissions across
+all scopes. Initiatives that we’ve been
+growing for years continue to yield clear
+results, including sourcing 100 percent
+renewable energy for our facilities,
+transitioning suppliers to renewable
+energy, and using low-carbon materials
+in products.26 While our revenue has grown
+by more than 64 percent since 2015, our
+gross emissions have decreased by more
+than 55 percent. * Net greenhouse gas e
+
+Result 3
+Page: 77
+Similarity: 0.6555
+• Totals might not add up due to rounding. 1 Apple’s carbon footprint boundary is aligned
+with the Greenhouse Gas (GHG) Protocol
+framework and includes emissions that are
+material and relevant to Apple, where data is
+available. Apple’s carbon footprint includes
+direct scope 1 emissions; indirect scope 2
+emissions from purchased electricity, steam,
+heating, and cooling; and indirect scope 3
+emissions from purchased goods and services,
+transportation and distribution, business travel,
+employee com
+
+Result 4
+Page: 95
+Similarity: 0.6464
+Appendix B
+Apple’s life cycle assessment methodology
+When conducting a product life cycle assessment
+(LCA), we calculate greenhouse gas emissions using
+the 100-year time horizon global warming potentials
+(GWP100) from the 2023 IPCC Sixth Assessment
+Report (AR6),1 including biogenic carbon. There is inherent uncertainty in modeling greenhouse
+gas emissions due primarily to data limitations. For the top component contributors to Apple’s
+greenhouse gas emissions, Apple addresses
+this uncertainty by
+
+Result 5
+Page: 7
+Similarity: 0.6441
+Apple 2030
+Apple 2030 is our commitment to be carbon
+neutral for our entire carbon footprint. Our
+journey to 2030 is focused on first reducing
+our scope 1, 2, and 3 greenhouse gas emissions
+by 75 percent compared with 2015, and
+investing in high-quality carbon removal
+solutions for the remaining emissions.
+Design and materials
+Electricity17
+Direct emissions
+Carbon removal
+Resources
+We aim to make durable, long-lasting products
+and enhance material recovery. And we’re
+committed to stewarding wate

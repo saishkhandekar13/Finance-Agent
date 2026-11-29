@@ -1,0 +1,159 @@
+class VectorStore:
+    """PostgreSQL + pgvector storage and similarity search."""
+
+    def __init__(self, table_name: str = "documents"):
+        load_dotenv(dotenv_path=Path(__file__).resolve().parent.parent / ".env")
+
+        if not table_name.isidentifier():
+            raise ValueError("Invalid table name")
+
+        self.table_name = table_name
+
+        self.connection_params = {
+            "host": os.getenv("DB_HOST"),
+            "port": os.getenv("DB_PORT"),
+            "dbname": os.getenv("DB_NAME"),
+            "user": os.getenv("DB_USER"),
+            "password": os.getenv("DB_PASSWORD")
+        }
+
+        self._initialize_table()
+
+    def _get_connection(self):
+        conn = psycopg.connect(**self.connection_params)
+        register_vector(conn)
+        return conn
+
+    def _initialize_table(self):
+        with self._get_connection() as conn:
+            with conn.cursor() as cur:
+                cur.execute("CREATE EXTENSION IF NOT EXISTS vector")
+                cur.execute(f"""
+                    CREATE TABLE IF NOT EXISTS {self.table_name} (
+                        id BIGSERIAL PRIMARY KEY,
+                        content TEXT NOT NULL,
+                        embedding VECTOR(384) NOT NULL,
+                        metadata JSONB DEFAULT '{{}}'::jsonb,
+                        created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+                    )
+                """)
+
+    def add_documents(self, chunks: list[dict], embedder: EmbeddingModel):
+        """Generate embeddings and insert document chunks."""
+
+        texts = [chunk["content"] for chunk in chunks]
+        embeddings = embedder.get_embedding(texts)
+
+        records = [
+            (
+                chunk["content"],
+                embedding,
+                Jsonb({
+                    "page": chunk["page"],
+                    "source": chunk.get("source", "")
+                })
+            )
+            for chunk, embedding in zip(chunks, embeddings)
+        ]
+
+        with self._get_connection() as conn:
+            with conn.cursor() as cur:
+                cur.executemany(
+                    f"""
+                    INSERT INTO {self.table_name}
+                        (content, embedding, metadata)
+                    VALUES (%s, %s, %s)
+                    """,
+                    records
+                )
+
+        print(f"Successfully stored {len(records)} document chunks.")
+
+    def similarity_search(self, query: str, embedder: EmbeddingModel, k: int = 5):
+        """Retrieve the most relevant document chunks using cosine distance."""
+
+        query_embedding = embedder.get_embedding(query)
+
+        with self._get_connection() as conn:
+            with conn.cursor() as cur:
+                cur.execute(
+                    f"""
+                    SELECT content, metadata,
+                           1 - (embedding <=> %s::vector) AS similarity
+                    FROM {self.table_name}
+                    ORDER BY embedding <=> %s::vector
+                    LIMIT %s
+                    """,
+                    (query_embedding, query_embedding, k)
+                )
+
+                rows = cur.fetchall()
+
+        return [
+            {
+                "content": row[0],
+                "metadata": row[1],
+                "similarity": float(row[2])
+            }
+            for row in rows
+        ]
+
+
+    def delete_by_source(self, source: str):
+        """Delete existing chunks belonging to a specific PDF source."""
+
+        with self._get_connection() as conn:
+            with conn.cursor() as cur:
+                cur.execute(
+                    f"""
+                    DELETE FROM {self.table_name}
+                    WHERE metadata->>'source' = %s
+                    """,
+                    (source,)
+                )
+
+                deleted_count = cur.rowcount
+
+        print(f"Deleted {deleted_count} existing chunks for this source.")
+        return deleted_count
+
+    def ingest_pdf(
+        self,
+        url: str,
+        embedder: EmbeddingModel,
+        chunk_size: int = 1000,
+        chunk_overlap: int = 200
+    ):
+        """Download, extract, chunk, embed and store a PDF."""
+
+        print("Downloading PDF...")
+
+        pages = load_pdf(url)
+        print(f"Extracted {len(pages)} pages.")
+
+        chunks = chunk_pages(
+            pages,
+            chunk_size=chunk_size,
+            chunk_overlap=chunk_overlap
+        )
+
+        print(f"Generated {len(chunks)} chunks.")
+
+        # Attach the source URL to each chunk
+        for chunk in chunks:
+            chunk["source"] = url
+
+        # Replace only chunks belonging to this PDF
+        self.delete_by_source(url)
+
+        # Generate embeddings and store chunks
+        self.add_documents(chunks, embedder)
+
+        print("PDF ingestion completed successfully!")
+
+        return {
+            "pages": len(pages),
+            "chunks": len(chunks),
+            "source": url
+        }
+

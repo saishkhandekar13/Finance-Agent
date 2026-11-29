@@ -1,0 +1,1161 @@
+{
+  "configuration": {
+    "mode": "rewrite",
+    "top_k": 20,
+    "candidate_limit": 20,
+    "rrf_constant": 60,
+    "vector_weight": 1.0,
+    "keyword_weight": 1.0,
+    "question_count": 15,
+    "label_sets": [
+      "original",
+      "pooled"
+    ]
+  },
+  "summary": {
+    "original": {
+      "recall@5": {
+        "mean": 0.49007936507936506,
+        "ci_low": 0.36507936507936506,
+        "ci_high": 0.6092857142857143
+      },
+      "precision@5": {
+        "mean": 0.5066666666666667,
+        "ci_low": 0.37333333333333335,
+        "ci_high": 0.6266666666666667
+      },
+      "ndcg@5": {
+        "mean": 0.5839276064298732,
+        "ci_low": 0.4370044019090293,
+        "ci_high": 0.7162609308598207
+      },
+      "recall@10": {
+        "mean": 0.7207936507936508,
+        "ci_low": 0.6001587301587301,
+        "ci_high": 0.8182539682539682
+      },
+      "precision@10": {
+        "mean": 0.35333333333333333,
+        "ci_low": 0.2733333333333333,
+        "ci_high": 0.43333333333333335
+      },
+      "ndcg@10": {
+        "mean": 0.64667671823375,
+        "ci_low": 0.5376366066662548,
+        "ci_high": 0.7468019914074149
+      },
+      "recall@20": {
+        "mean": 0.9253968253968254,
+        "ci_low": 0.8396825396825397,
+        "ci_high": 0.9888888888888889
+      },
+      "precision@20": {
+        "mean": 0.23333333333333334,
+        "ci_low": 0.19,
+        "ci_high": 0.27666666666666667
+      },
+      "ndcg@20": {
+        "mean": 0.7373133399753341,
+        "ci_low": 0.6370754120274805,
+        "ci_high": 0.8267624737036112
+      },
+      "mrr": {
+        "mean": 0.788888888888889,
+        "ci_low": 0.611111111111111,
+        "ci_high": 0.9222222222222223
+      }
+    },
+    "pooled": {
+      "recall@5": {
+        "mean": 0.3605122655122655,
+        "ci_low": 0.27997354497354493,
+        "ci_high": 0.43577681577681576
+      },
+      "precision@5": {
+        "mean": 0.6266666666666667,
+        "ci_low": 0.4666666666666667,
+        "ci_high": 0.76
+      },
+      "ndcg@5": {
+        "mean": 0.653224599344048,
+        "ci_low": 0.4983525858017364,
+        "ci_high": 0.7962763058689758
+      },
+      "recall@10": {
+        "mean": 0.610913900913901,
+        "ci_low": 0.4966931216931217,
+        "ci_high": 0.7274074074074074
+      },
+      "precision@10": {
+        "mean": 0.4666666666666667,
+        "ci_low": 0.36666666666666664,
+        "ci_high": 0.56
+      },
+      "ndcg@10": {
+        "mean": 0.6275385159548592,
+        "ci_low": 0.5373847592132871,
+        "ci_high": 0.7122436940031532
+      },
+      "recall@20": {
+        "mean": 0.842931697931698,
+        "ci_low": 0.7377152477152477,
+        "ci_high": 0.9288047138047139
+      },
+      "precision@20": {
+        "mean": 0.33999999999999997,
+        "ci_low": 0.26999999999999996,
+        "ci_high": 0.4066666666666666
+      },
+      "ndcg@20": {
+        "mean": 0.7187707391262285,
+        "ci_low": 0.6270813329220157,
+        "ci_high": 0.8067512636617366
+      },
+      "mrr": {
+        "mean": 0.8333333333333334,
+        "ci_low": 0.6666666666666666,
+        "ci_high": 0.9666666666666667
+      }
+    }
+  },
+  "question_results": [
+    {
+      "question_id": "APPLE_01",
+      "document": "Apple",
+      "question": "What are Apple's key environmental progress highlights?",
+      "retrieved_count": 20,
+      "retrieved_chunk_ids": [
+        3823,
+        3822,
+        3835,
+        4172,
+        4102,
+        4215,
+        4119,
+        3824,
+        3955,
+        3925,
+        4171,
+        4017,
+        3855,
+        3952,
+        3867,
+        4136,
+        4040,
+        3853,
+        3847,
+        4174
+      ],
+      "search_queries": [
+        "What are Apple's key environmental progress highlights?",
+        "Conceptual query – “Apple’s overall environmental sustainability achievements and milestones”",
+        "Evidence‑focused query – “Apple carbon‑neutral targets reached, renewable‑energy percentages, waste‑reduction metrics, and recycled‑material usage figures”",
+        "Terminology‑focused query – “Apple green initiatives, climate‑impact reduction programs, circular‑economy efforts, e‑waste recycling rates”"
+      ],
+      "phrase_queries": [
+        "“carbon‑neutral operations”",
+        "“100 % renewable energy”",
+        "“recycled material usage”",
+        "“closed‑loop supply chain”",
+        "“environmental progress report”"
+      ],
+      "metrics": {
+        "original": {
+          "relevant_count": 6,
+          "recall@5": 0.16666666666666666,
+          "precision@5": 0.2,
+          "ndcg@5": 0.3391602052736161,
+          "recall@10": 0.3333333333333333,
+          "precision@10": 0.2,
+          "ndcg@10": 0.39806284658828084,
+          "recall@20": 0.5,
+          "precision@20": 0.15,
+          "ndcg@20": 0.47371344996298426,
+          "mrr": 1.0
+        },
+        "pooled": {
+          "relevant_count": 8,
+          "recall@5": 0.125,
+          "precision@5": 0.2,
+          "ndcg@5": 0.3391602052736161,
+          "recall@10": 0.25,
+          "precision@10": 0.2,
+          "ndcg@10": 0.33273724133010535,
+          "recall@20": 0.375,
+          "precision@20": 0.15,
+          "ndcg@20": 0.39597291702201964,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "APPLE_02",
+      "document": "Apple",
+      "question": "How much has Apple reduced its greenhouse gas emissions compared with 2015?",
+      "retrieved_count": 20,
+      "retrieved_chunk_ids": [
+        3823,
+        3855,
+        4224,
+        3835,
+        3949,
+        4172,
+        4119,
+        4165,
+        4189,
+        4102,
+        3822,
+        3847,
+        4196,
+        3938,
+        4162,
+        3828,
+        3849,
+        4175,
+        4223,
+        3852
+      ],
+      "search_queries": [
+        "How much has Apple reduced its greenhouse gas emissions compared with 2015?",
+        "Conceptual query: Apple’s overall progress in lowering its carbon emissions since the 2015 baseline.",
+        "Evidence‑focused query: Quantitative change (percentage or absolute reduction) in Apple’s Scope 1, 2 and 3 greenhouse‑gas emissions from 2015 to the most recent reporting year.",
+        "Terminology‑focused query: Apple carbon‑footprint reduction, emissions intensity, GHG mitigation metrics, renewable‑energy procurement, climate‑action reporting."
+      ],
+      "phrase_queries": [
+        "“reduced greenhouse gas emissions since 2015”",
+        "“Apple’s carbon footprint compared with 2015 baseline”",
+        "“Scope 1, 2 and 3 emissions data”",
+        "“percentage decline in Apple’s emissions”",
+        "“Apple climate report emissions reduction”"
+      ],
+      "metrics": {
+        "original": {
+          "relevant_count": 2,
+          "recall@5": 1.0,
+          "precision@5": 0.4,
+          "ndcg@5": 1.0,
+          "recall@10": 1.0,
+          "precision@10": 0.2,
+          "ndcg@10": 1.0,
+          "recall@20": 1.0,
+          "precision@20": 0.1,
+          "ndcg@20": 1.0,
+          "mrr": 1.0
+        },
+        "pooled": {
+          "relevant_count": 6,
+          "recall@5": 0.5,
+          "precision@5": 0.6,
+          "ndcg@5": 0.6992148198508501,
+          "recall@10": 0.5,
+          "precision@10": 0.3,
+          "ndcg@10": 0.6238470455881189,
+          "recall@20": 0.8333333333333334,
+          "precision@20": 0.25,
+          "ndcg@20": 0.7704467212675072,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "APPLE_03",
+      "document": "Apple",
+      "question": "What is Apple's 2030 carbon neutrality commitment?",
+      "retrieved_count": 20,
+      "retrieved_chunk_ids": [
+        3847,
+        3835,
+        3823,
+        3830,
+        3949,
+        3852,
+        4099,
+        4119,
+        3839,
+        3953,
+        4225,
+        3836,
+        3846,
+        4224,
+        4102,
+        3952,
+        3955,
+        3850,
+        4165,
+        4114
+      ],
+      "search_queries": [
+        "What is Apple's 2030 carbon neutrality commitment?",
+        "Conceptual query: Apple’s overall strategy and roadmap for reaching carbon neutrality by 2030.",
+        "Evidence‑focused query: Specific 2030 carbon‑neutrality targets, milestones, and measurable results announced by Apple.",
+        "Terminology‑focused query: Apple net‑zero 2030 plan, greenhouse‑gas (GHG) emissions reductions, Scope 1/2/3 commitments, science‑based targets."
+      ],
+      "phrase_queries": [
+        "“carbon neutral by 2030”",
+        "“Apple climate roadmap”",
+        "“100 % renewable energy for operations”",
+        "“Scope 3 emissions reduction”",
+        "“science‑based target”"
+      ],
+      "metrics": {
+        "original": {
+          "relevant_count": 4,
+          "recall@5": 0.75,
+          "precision@5": 0.6,
+          "ndcg@5": 0.8048099750039491,
+          "recall@10": 0.75,
+          "precision@10": 0.3,
+          "ndcg@10": 0.8048099750039491,
+          "recall@20": 1.0,
+          "precision@20": 0.2,
+          "ndcg@20": 0.8967089183726038,
+          "mrr": 1.0
+        },
+        "pooled": {
+          "relevant_count": 11,
+          "recall@5": 0.36363636363636365,
+          "precision@5": 0.8,
+          "ndcg@5": 0.8687949224876582,
+          "recall@10": 0.5454545454545454,
+          "precision@10": 0.6,
+          "ndcg@10": 0.7084409501232899,
+          "recall@20": 0.8181818181818182,
+          "precision@20": 0.45,
+          "ndcg@20": 0.817951337175714,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "APPLE_04",
+      "document": "Apple",
+      "question": "What progress has Apple made in using recycled materials?",
+      "retrieved_count": 20,
+      "retrieved_chunk_ids": [
+        4049,
+        3867,
+        3825,
+        3881,
+        3827,
+        3869,
+        3846,
+        4226,
+        3831,
+        4216,
+        3991,
+        3876,
+        3829,
+        4231,
+        3883,
+        3964,
+        3866,
+        3987,
+        3841,
+        4097
+      ],
+      "search_queries": [
+        "What progress has Apple made in using recycled materials?",
+        "Apple’s overall strategy and recent advancements in integrating recycled materials across its product portfolio.",
+        "Quantitative data on the proportion of recycled content (e.g., aluminum, plastics, rare‑earth elements) used in Apple devices and accessories since 2020.",
+        "Terminology such as “circular economy,” “reclaimed materials,” “recycled aluminum,” “Apple Supplier Clean Materials Program,” and “Daisy recycling robot.”"
+      ],
+      "phrase_queries": [
+        "“recycled aluminum enclosure”",
+        "“100 % recycled rare‑earth magnets”",
+        "“Apple Daisy recycling robot”",
+        "“circular material usage goal 2025”",
+        "“environmental progress report 2023”"
+      ],
+      "metrics": {
+        "original": {
+          "relevant_count": 6,
+          "recall@5": 0.6666666666666666,
+          "precision@5": 0.8,
+          "ndcg@5": 0.6608397947263839,
+          "recall@10": 0.8333333333333334,
+          "precision@10": 0.5,
+          "ndcg@10": 0.6973975865011866,
+          "recall@20": 1.0,
+          "precision@20": 0.3,
+          "ndcg@20": 0.7791723042503585,
+          "mrr": 0.5
+        },
+        "pooled": {
+          "relevant_count": 16,
+          "recall@5": 0.25,
+          "precision@5": 0.8,
+          "ndcg@5": 0.6608397947263839,
+          "recall@10": 0.375,
+          "precision@10": 0.6,
+          "ndcg@10": 0.576669299949219,
+          "recall@20": 0.625,
+          "precision@20": 0.5,
+          "ndcg@20": 0.5935490367620003,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "question_id": "APPLE_05",
+      "document": "Apple",
+      "question": "How does Apple address emissions across its supply chain?",
+      "retrieved_count": 20,
+      "retrieved_chunk_ids": [
+        3839,
+        3907,
+        3823,
+        3916,
+        3947,
+        3835,
+        4165,
+        4102,
+        3855,
+        4119,
+        4224,
+        3949,
+        4189,
+        3913,
+        4196,
+        3849,
+        3900,
+        4223,
+        3952,
+        4193
+      ],
+      "search_queries": [
+        "How does Apple address emissions across its supply chain?",
+        "Conceptual query: Apple’s overall strategy for reducing greenhouse‑gas emissions throughout its global supply chain.",
+        "Evidence‑focused query: Quantitative data on Apple’s supplier‑level carbon‑intensity, renewable‑energy procurement percentages, and emissions‑reduction milestones.",
+        "Terminology‑focused query: Apple “Scope 3” emissions, Supplier Clean Energy Program, carbon‑neutral manufacturing initiatives, and greenhouse‑gas inventory methodology."
+      ],
+      "phrase_queries": [
+        "“Apple Supplier Clean Energy Program”",
+        "“carbon‑neutral supply chain”",
+        "“Scope 3 emissions reduction target”",
+        "“renewable energy procurement for suppliers”",
+        "“GHG emissions metrics for Apple’s manufacturing partners”"
+      ],
+      "metrics": {
+        "original": {
+          "relevant_count": 7,
+          "recall@5": 0.5714285714285714,
+          "precision@5": 0.8,
+          "ndcg@5": 0.8539316501572937,
+          "recall@10": 0.5714285714285714,
+          "precision@10": 0.4,
+          "ndcg@10": 0.6920788373899057,
+          "recall@20": 0.7142857142857143,
+          "precision@20": 0.25,
+          "ndcg@20": 0.7593274812528569,
+          "mrr": 1.0
+        },
+        "pooled": {
+          "relevant_count": 14,
+          "recall@5": 0.35714285714285715,
+          "precision@5": 1.0,
+          "ndcg@5": 1.0,
+          "recall@10": 0.35714285714285715,
+          "precision@10": 0.5,
+          "ndcg@10": 0.6489315753318465,
+          "recall@20": 0.6428571428571429,
+          "precision@20": 0.45,
+          "ndcg@20": 0.7055556540432453,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "TESLA_01",
+      "document": "Tesla",
+      "question": "How much CO2e emissions did Tesla customers avoid in 2023?",
+      "retrieved_count": 20,
+      "retrieved_chunk_ids": [
+        4303,
+        4310,
+        4308,
+        4309,
+        4314,
+        4299,
+        4296,
+        4322,
+        4319,
+        4311,
+        4301,
+        4313,
+        4306,
+        4302,
+        4297,
+        4323,
+        4307,
+        4316,
+        4300,
+        4305
+      ],
+      "search_queries": [
+        "How much CO2e emissions did Tesla customers avoid in 2023?",
+        "Total CO2e emissions avoided by Tesla vehicle owners in 2023",
+        "Tesla customer CO2e emissions reduction metric",
+        "Tesla fleet 2023 avoided greenhouse gas emissions (CO2e)"
+      ],
+      "phrase_queries": [
+        "“CO2e emissions avoided in 2023”",
+        "“Tesla customers avoided emissions”",
+        "“2023 emissions reduction by Tesla owners”",
+        "“avoided greenhouse gas emissions”",
+        "“Tesla vehicle emissions savings 2023”"
+      ],
+      "metrics": {
+        "original": {
+          "relevant_count": 1,
+          "recall@5": 0.0,
+          "precision@5": 0.0,
+          "ndcg@5": 0.0,
+          "recall@10": 1.0,
+          "precision@10": 0.1,
+          "ndcg@10": 0.3562071871080222,
+          "recall@20": 1.0,
+          "precision@20": 0.05,
+          "ndcg@20": 0.3562071871080222,
+          "mrr": 0.16666666666666666
+        },
+        "pooled": {
+          "relevant_count": 1,
+          "recall@5": 0.0,
+          "precision@5": 0.0,
+          "ndcg@5": 0.0,
+          "recall@10": 1.0,
+          "precision@10": 0.1,
+          "ndcg@10": 0.3562071871080222,
+          "recall@20": 1.0,
+          "precision@20": 0.05,
+          "ndcg@20": 0.3562071871080222,
+          "mrr": 0.16666666666666666
+        }
+      }
+    },
+    {
+      "question_id": "TESLA_02",
+      "document": "Tesla",
+      "question": "How does Tesla contribute to reducing greenhouse gas emissions?",
+      "retrieved_count": 20,
+      "retrieved_chunk_ids": [
+        4303,
+        4310,
+        4296,
+        4301,
+        4302,
+        4322,
+        4308,
+        4323,
+        4314,
+        4305,
+        4300,
+        4297,
+        4307,
+        4309,
+        4311,
+        4319,
+        4313,
+        4295,
+        4333,
+        4306
+      ],
+      "search_queries": [
+        "How does Tesla contribute to reducing greenhouse gas emissions?",
+        "How Tesla’s products, manufacturing processes, and energy initiatives contribute to the mitigation of greenhouse gas emissions.",
+        "Quantitative data on Tesla’s carbon‑intensity reductions, such as lifecycle emissions of its vehicles, renewable energy usage, and reported CO₂ savings.",
+        "Terminology related to electric‑vehicle carbon footprints, battery‑production emissions, renewable energy integration, and zero‑emission transportation."
+      ],
+      "phrase_queries": [
+        "“electric vehicle fleet emissions”",
+        "“lifecycle carbon emissions”",
+        "“renewable energy sourcing”",
+        "“battery recycling program”",
+        "“zero‑emission vehicle target”"
+      ],
+      "metrics": {
+        "original": {
+          "relevant_count": 6,
+          "recall@5": 0.5,
+          "precision@5": 0.6,
+          "ndcg@5": 0.6548086577531307,
+          "recall@10": 0.6666666666666666,
+          "precision@10": 0.4,
+          "ndcg@10": 0.6850948573248621,
+          "recall@20": 0.8333333333333334,
+          "precision@20": 0.25,
+          "ndcg@20": 0.7645732405314579,
+          "mrr": 1.0
+        },
+        "pooled": {
+          "relevant_count": 9,
+          "recall@5": 0.5555555555555556,
+          "precision@5": 1.0,
+          "ndcg@5": 1.0,
+          "recall@10": 0.7777777777777778,
+          "precision@10": 0.7,
+          "ndcg@10": 0.8393141109129422,
+          "recall@20": 0.8888888888888888,
+          "precision@20": 0.4,
+          "ndcg@20": 0.9010487151792185,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "TESLA_03",
+      "document": "Tesla",
+      "question": "What is Tesla's approach to sustainable manufacturing?",
+      "retrieved_count": 20,
+      "retrieved_chunk_ids": [
+        4310,
+        4303,
+        4308,
+        4313,
+        4309,
+        4322,
+        4301,
+        4302,
+        4307,
+        4297,
+        4314,
+        4300,
+        4319,
+        4304,
+        4305,
+        4296,
+        4323,
+        4295,
+        4333,
+        4330
+      ],
+      "search_queries": [
+        "What is Tesla's approach to sustainable manufacturing?",
+        "Conceptual query: Tesla's sustainable manufacturing strategy and guiding principles",
+        "Evidence‑focused query: Tesla metrics on renewable energy usage, waste reduction, and carbon‑emission reductions in its factories",
+        "Terminology‑focused query: Tesla circular‑economy practices, closed‑loop recycling, and green production processes"
+      ],
+      "phrase_queries": [
+        "“zero‑emission vehicle production”",
+        "“Gigafactory renewable energy integration”",
+        "“material recycling and reuse program”",
+        "“carbon‑neutral manufacturing goal”",
+        "“energy‑efficient assembly line design”"
+      ],
+      "metrics": {
+        "original": {
+          "relevant_count": 6,
+          "recall@5": 0.3333333333333333,
+          "precision@5": 0.4,
+          "ndcg@5": 0.30078518014914984,
+          "recall@10": 0.6666666666666666,
+          "precision@10": 0.4,
+          "ndcg@10": 0.4603236742770995,
+          "recall@20": 1.0,
+          "precision@20": 0.3,
+          "ndcg@20": 0.6195519080881109,
+          "mrr": 0.3333333333333333
+        },
+        "pooled": {
+          "relevant_count": 6,
+          "recall@5": 0.3333333333333333,
+          "precision@5": 0.4,
+          "ndcg@5": 0.30078518014914984,
+          "recall@10": 0.6666666666666666,
+          "precision@10": 0.4,
+          "ndcg@10": 0.4603236742770995,
+          "recall@20": 1.0,
+          "precision@20": 0.3,
+          "ndcg@20": 0.6195519080881109,
+          "mrr": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "question_id": "TESLA_04",
+      "document": "Tesla",
+      "question": "How does Tesla's energy storage business support the transition to sustainable energy?",
+      "retrieved_count": 20,
+      "retrieved_chunk_ids": [
+        4322,
+        4297,
+        4309,
+        4303,
+        4295,
+        4300,
+        4314,
+        4310,
+        4313,
+        4308,
+        4323,
+        4307,
+        4296,
+        4311,
+        4301,
+        4333,
+        4306,
+        4330,
+        4319,
+        4302
+      ],
+      "search_queries": [
+        "How does Tesla's energy storage business support the transition to sustainable energy?",
+        "How do Tesla’s energy‑storage solutions enable a broader transition to sustainable energy systems?",
+        "What deployment figures, capacity growth statistics, and measurable impacts does Tesla report for its Powerwall, Powerpack, and Megapack products?",
+        "Tesla Powerwall / Powerpack / Megapack terminology, grid‑scale battery storage, virtual power plant concepts, and related alternative terms."
+      ],
+      "phrase_queries": [
+        "“grid‑scale battery installations”",
+        "“renewable energy curtailment reduction”",
+        "“Tesla Megapack capacity expansion”",
+        "“behind‑the‑meter storage adoption”",
+        "“virtual power plant aggregation”"
+      ],
+      "metrics": {
+        "original": {
+          "relevant_count": 4,
+          "recall@5": 0.5,
+          "precision@5": 0.4,
+          "ndcg@5": 0.3973220069685352,
+          "recall@10": 0.75,
+          "precision@10": 0.3,
+          "ndcg@10": 0.5101671483174705,
+          "recall@20": 1.0,
+          "precision@20": 0.2,
+          "ndcg@20": 0.6190609093857027,
+          "mrr": 0.5
+        },
+        "pooled": {
+          "relevant_count": 4,
+          "recall@5": 0.5,
+          "precision@5": 0.4,
+          "ndcg@5": 0.3973220069685352,
+          "recall@10": 0.75,
+          "precision@10": 0.3,
+          "ndcg@10": 0.5101671483174705,
+          "recall@20": 1.0,
+          "precision@20": 0.2,
+          "ndcg@20": 0.6190609093857027,
+          "mrr": 0.5
+        }
+      }
+    },
+    {
+      "question_id": "TESLA_05",
+      "document": "Tesla",
+      "question": "What environmental benefits does Tesla associate with its electric vehicles?",
+      "retrieved_count": 20,
+      "retrieved_chunk_ids": [
+        4310,
+        4303,
+        4322,
+        4309,
+        4314,
+        4319,
+        4308,
+        4296,
+        4300,
+        4307,
+        4311,
+        4306,
+        4333,
+        4316,
+        4301,
+        4297,
+        4302,
+        4315,
+        4330,
+        4305
+      ],
+      "search_queries": [
+        "What environmental benefits does Tesla associate with its electric vehicles?",
+        "Conceptual query: environmental advantages of Tesla electric vehicles",
+        "Evidence‑focused query: Tesla reported reductions in CO₂ emissions per vehicle compared with internal‑combustion models",
+        "Terminology‑focused query: Tesla sustainability metrics, zero‑tailpipe emissions, lifecycle greenhouse‑gas impact"
+      ],
+      "phrase_queries": [
+        "“zero tailpipe emissions”",
+        "“reduced carbon footprint”",
+        "“energy efficiency improvements”",
+        "“renewable energy integration”",
+        "“lifecycle emissions analysis”"
+      ],
+      "metrics": {
+        "original": {
+          "relevant_count": 5,
+          "recall@5": 0.4,
+          "precision@5": 0.4,
+          "ndcg@5": 0.5531464700081437,
+          "recall@10": 0.8,
+          "precision@10": 0.4,
+          "ndcg@10": 0.7682972668889274,
+          "recall@20": 1.0,
+          "precision@20": 0.25,
+          "ndcg@20": 0.8512729949740463,
+          "mrr": 1.0
+        },
+        "pooled": {
+          "relevant_count": 5,
+          "recall@5": 0.4,
+          "precision@5": 0.4,
+          "ndcg@5": 0.5531464700081437,
+          "recall@10": 0.8,
+          "precision@10": 0.4,
+          "ndcg@10": 0.7682972668889274,
+          "recall@20": 1.0,
+          "precision@20": 0.25,
+          "ndcg@20": 0.8512729949740463,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "MICROSOFT_01",
+      "document": "Microsoft",
+      "question": "What were Microsoft's major business highlights in fiscal year 2024?",
+      "retrieved_count": 20,
+      "retrieved_chunk_ids": [
+        4457,
+        4464,
+        4647,
+        4471,
+        4335,
+        4474,
+        4455,
+        4591,
+        4456,
+        4473,
+        4618,
+        4534,
+        4596,
+        4465,
+        4646,
+        4467,
+        4372,
+        4469,
+        4373,
+        4638
+      ],
+      "search_queries": [
+        "What were Microsoft's major business highlights in fiscal year 2024?",
+        "Conceptual query: Microsoft fiscal year 2024 business highlights and overall performance overview",
+        "Evidence‑focused query: Microsoft FY 2024 revenue, operating income, and segment results (Azure, Office, LinkedIn, Gaming) figures",
+        "Terminology‑focused query: Microsoft FY 2024 financial summary, cloud services growth, enterprise software earnings, digital advertising revenue"
+      ],
+      "phrase_queries": [
+        "“Fiscal year 2024 revenue”",
+        "“Azure cloud services revenue growth”",
+        "“Gaming segment performance FY 2024”",
+        "“LinkedIn revenue FY 2024”",
+        "“Operating income increased year‑over‑year”"
+      ],
+      "metrics": {
+        "original": {
+          "relevant_count": 5,
+          "recall@5": 0.6,
+          "precision@5": 0.6,
+          "ndcg@5": 0.639945385422766,
+          "recall@10": 1.0,
+          "precision@10": 0.5,
+          "ndcg@10": 0.8587959739536172,
+          "recall@20": 1.0,
+          "precision@20": 0.25,
+          "ndcg@20": 0.8587959739536172,
+          "mrr": 1.0
+        },
+        "pooled": {
+          "relevant_count": 7,
+          "recall@5": 0.5714285714285714,
+          "precision@5": 0.8,
+          "ndcg@5": 0.7860137352654724,
+          "recall@10": 1.0,
+          "precision@10": 0.7,
+          "ndcg@10": 0.9011178066338841,
+          "recall@20": 1.0,
+          "precision@20": 0.35,
+          "ndcg@20": 0.9011178066338841,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "MICROSOFT_02",
+      "document": "Microsoft",
+      "question": "What role did AI play in Microsoft's business strategy?",
+      "retrieved_count": 20,
+      "retrieved_chunk_ids": [
+        4376,
+        4381,
+        4432,
+        4379,
+        4344,
+        4377,
+        4378,
+        4389,
+        4382,
+        4433,
+        4341,
+        4380,
+        4471,
+        4465,
+        4502,
+        4335,
+        4347,
+        4467,
+        4641,
+        4336
+      ],
+      "search_queries": [
+        "What role did AI play in Microsoft's business strategy?",
+        "How Microsoft incorporated artificial intelligence into its overarching business strategy.",
+        "Specific AI initiatives, investments, and measurable outcomes (e.g., revenue, market share) reported by Microsoft.",
+        "Terminology such as “AI‑driven product roadmap,” “machine‑learning services,” “cognitive computing strategy,” and related synonyms used by Microsoft."
+      ],
+      "phrase_queries": [
+        "“AI‑powered cloud services”",
+        "“Microsoft AI research investments”",
+        "“integration of AI into Office suite”",
+        "“strategic AI partnerships”",
+        "“AI revenue contribution”"
+      ],
+      "metrics": {
+        "original": {
+          "relevant_count": 8,
+          "recall@5": 0.625,
+          "precision@5": 1.0,
+          "ndcg@5": 1.0,
+          "recall@10": 0.75,
+          "precision@10": 0.6,
+          "ndcg@10": 0.8358912271816661,
+          "recall@20": 1.0,
+          "precision@20": 0.4,
+          "ndcg@20": 0.9671066232237562,
+          "mrr": 1.0
+        },
+        "pooled": {
+          "relevant_count": 14,
+          "recall@5": 0.35714285714285715,
+          "precision@5": 1.0,
+          "ndcg@5": 1.0,
+          "recall@10": 0.5,
+          "precision@10": 0.7,
+          "ndcg@10": 0.7909506325094736,
+          "recall@20": 0.7857142857142857,
+          "precision@20": 0.55,
+          "ndcg@20": 0.8216198584156131,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "MICROSOFT_03",
+      "document": "Microsoft",
+      "question": "What are Microsoft's main operating segments?",
+      "retrieved_count": 20,
+      "retrieved_chunk_ids": [
+        4473,
+        4402,
+        4403,
+        4472,
+        4640,
+        4642,
+        4474,
+        4441,
+        4467,
+        4465,
+        4644,
+        4638,
+        4641,
+        4334,
+        4335,
+        4421,
+        4387,
+        4382,
+        4463,
+        4681
+      ],
+      "search_queries": [
+        "What are Microsoft's main operating segments?",
+        "Conceptual query: Microsoft corporate structure and primary operating segments",
+        "Evidence‑focused query: Microsoft segment revenue and performance metrics by operating division",
+        "Terminology‑focused query: Microsoft “Productivity and Business Processes”, “Intelligent Cloud”, “More Personal Computing” segment definitions"
+      ],
+      "phrase_queries": [
+        "“operating segments”",
+        "“Productivity and Business Processes”",
+        "“Intelligent Cloud”",
+        "“More Personal Computing”",
+        "“segment revenue breakdown”"
+      ],
+      "metrics": {
+        "original": {
+          "relevant_count": 4,
+          "recall@5": 0.5,
+          "precision@5": 0.4,
+          "ndcg@5": 0.34620964322385606,
+          "recall@10": 0.5,
+          "precision@10": 0.2,
+          "ndcg@10": 0.34620964322385606,
+          "recall@20": 1.0,
+          "precision@20": 0.2,
+          "ndcg@20": 0.5390682202624679,
+          "mrr": 0.3333333333333333
+        },
+        "pooled": {
+          "relevant_count": 9,
+          "recall@5": 0.4444444444444444,
+          "precision@5": 0.8,
+          "ndcg@5": 0.8539316501572937,
+          "recall@10": 0.6666666666666666,
+          "precision@10": 0.6,
+          "ndcg@10": 0.7538670157815447,
+          "recall@20": 1.0,
+          "precision@20": 0.45,
+          "ndcg@20": 0.9274900603692287,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "MICROSOFT_04",
+      "document": "Microsoft",
+      "question": "How did Microsoft's cloud business contribute to its performance?",
+      "retrieved_count": 20,
+      "retrieved_chunk_ids": [
+        4382,
+        4432,
+        4457,
+        4647,
+        4471,
+        4465,
+        4412,
+        4473,
+        4464,
+        4342,
+        4472,
+        4467,
+        4416,
+        4413,
+        4474,
+        4456,
+        4387,
+        4385,
+        4641,
+        4337
+      ],
+      "search_queries": [
+        "How did Microsoft's cloud business contribute to its performance?",
+        "Conceptual query: Impact of Microsoft’s cloud services on the company’s overall financial performance.",
+        "Evidence‑focused query: Microsoft Azure revenue growth and its proportion of total earnings in recent fiscal periods.",
+        "Terminology‑focused query: Contribution of the cloud computing segment (Azure, Microsoft Cloud, cloud operating income) to Microsoft’s results."
+      ],
+      "phrase_queries": [
+        "“Azure revenue increased”",
+        "“cloud segment accounted for”",
+        "“cloud services drove earnings”",
+        "“growth in cloud operating margin”",
+        "“cloud business contributed to total revenue”"
+      ],
+      "metrics": {
+        "original": {
+          "relevant_count": 7,
+          "recall@5": 0.5714285714285714,
+          "precision@5": 0.8,
+          "ndcg@5": 0.8687949224876582,
+          "recall@10": 0.8571428571428571,
+          "precision@10": 0.6,
+          "ndcg@10": 0.8887517031591262,
+          "recall@20": 1.0,
+          "precision@20": 0.35,
+          "ndcg@20": 0.957470786387699,
+          "mrr": 1.0
+        },
+        "pooled": {
+          "relevant_count": 10,
+          "recall@5": 0.4,
+          "precision@5": 0.8,
+          "ndcg@5": 0.8687949224876582,
+          "recall@10": 0.6,
+          "precision@10": 0.6,
+          "ndcg@10": 0.7116179486056782,
+          "recall@20": 0.8,
+          "precision@20": 0.4,
+          "ndcg@20": 0.8280339357849448,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "question_id": "MICROSOFT_05",
+      "document": "Microsoft",
+      "question": "What were Microsoft's major financial performance highlights?",
+      "retrieved_count": 20,
+      "retrieved_chunk_ids": [
+        4455,
+        4464,
+        4463,
+        4335,
+        4591,
+        4638,
+        4403,
+        4457,
+        4454,
+        4465,
+        4471,
+        4540,
+        4473,
+        4662,
+        4649,
+        4600,
+        4596,
+        4472,
+        4337,
+        4647
+      ],
+      "search_queries": [
+        "What were Microsoft's major financial performance highlights?",
+        "Conceptual query describing the information requested:",
+        "“Microsoft’s overall financial performance summary for the most recent fiscal year”",
+        "Evidence‑focused query targeting relevant facts, metrics, achievements, results, or outcomes:",
+        "“Microsoft revenue, net income, and earnings‑per‑share figures for FY2023 (or latest fiscal year)”",
+        "Terminology‑focused query using important subject concepts and alternative terminology:",
+        "“Microsoft fiscal results, operating margin, cloud segment growth, GAAP earnings, and free cash flow”"
+      ],
+      "phrase_queries": [
+        "“record revenue”",
+        "“net income of $X billion”",
+        "“earnings per share (EPS) of $X”",
+        "“cloud services revenue growth”",
+        "“operating margin improvement”"
+      ],
+      "metrics": {
+        "original": {
+          "relevant_count": 6,
+          "recall@5": 0.16666666666666666,
+          "precision@5": 0.2,
+          "ndcg@5": 0.3391602052736161,
+          "recall@10": 0.3333333333333333,
+          "precision@10": 0.2,
+          "ndcg@10": 0.39806284658828084,
+          "recall@20": 0.8333333333333334,
+          "precision@20": 0.25,
+          "ndcg@20": 0.6176701018763278,
+          "mrr": 1.0
+        },
+        "pooled": {
+          "relevant_count": 8,
+          "recall@5": 0.25,
+          "precision@5": 0.4,
+          "ndcg@5": 0.4703652827859579,
+          "recall@10": 0.375,
+          "precision@10": 0.3,
+          "ndcg@10": 0.4305888359652658,
+          "recall@20": 0.875,
+          "precision@20": 0.35,
+          "ndcg@20": 0.6726820446841693,
+          "mrr": 1.0
+        }
+      }
+    }
+  ]
+}
